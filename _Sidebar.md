@@ -1,10 +1,8 @@
-* [Django](#getting-started)
+* **Python**
+* **Django**
   + [Start a new Django project](https://github.com/zamaniamin/python-family/wiki/Start-a-new-Django-project)
-* [Manual Method](#manual-method)
-* [Build from Scratch](#build-from-scratch)
-  + [Create the URL Shortener](#create-the-url-shortener)
-  + [Create the Form](#create-the-form)
-  + [Add Docker Compose](#add-docker-compose)
-  + [Create Database Models](#create-database-models)
-  + [Use PostgreSQL](#use-postgresql)
-  + [Make it Pretty](#make-it-pretty)
+  + [Migration](https://github.com/zamaniamin/python-family/wiki/Migration)
+  + [Start server](https://github.com/zamaniamin/python-family/wiki/Start-server)
+* **Django Rest Framework**
+* **Git**
+* **Docker** 
