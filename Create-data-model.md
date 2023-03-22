@@ -100,5 +100,54 @@ url patterns = [
     path('posts/<int:id>/', views.show, name='posts.show'),
     path('posts/<int:id>/edit/', views.edit, name='posts.edit'),
     path('posts/<int:id>/delete/', views.delete, name='posts.delete'),
-] 
+]
+```
+### Static route
+```python
+from django.conf import settings
+from django.conf.urls.static import static
+urlpatterns += static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)
+```
+### Function Based Views
+```python
+# views.py
+from django.shortcuts import render, redirect
+from .models import Post
+from .forms import PostForm
+
+def index(request):
+    # Get all Posts
+    posts = Post.objects.all()
+
+    # Render app template with context
+    return render(request, 'appfolder/index.html', {'posts': posts})
+
+def show(request, id):
+    post = Post.objects.get(id=id)
+    return render(request, 'appfolder/show.html', {'post': post})
+
+def create(request):
+    form = PostForm(request.POST or None)
+    if form.is_valid():
+        # optionally we can access form data with form.cleaned_data['first_name']
+        post = form.save(commit=False)
+        post.user = request.user
+        post.save()
+        return redirect('/posts')
+
+    return render(request, 'appfolder/create.html', {'form': form)
+
+def edit(request, id):
+    post = Post.objects.get(id=id)
+    form = PostForm(request.POST or None, instance=post)
+    if form.is_valid():
+        form.save()
+        return redirect('/posts')
+
+    return render(request, 'appfolder/edit.html', {'form': form)
+
+def delete(request, id):
+    post = Post.objects.get(id=id)
+    post.delete()
+    return redirect('/posts')
 ```
