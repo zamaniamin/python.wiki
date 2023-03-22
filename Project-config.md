@@ -1,4 +1,4 @@
-`
+```
 # Add app to settings.py
 INSTALLED_APPS = [ … , 'app_name' ]
 
@@ -35,4 +35,4 @@ DATABASE = {
         'HOST': 'localhost',
         'PORT': '5432'
 
-`
+```
