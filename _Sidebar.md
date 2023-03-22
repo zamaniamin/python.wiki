@@ -1,6 +1,6 @@
 * ### Python
   + [Introduction](https://github.com/zamaniamin/python-family/wiki/Introduction)
-  + []()
+  + [Variables](https://github.com/zamaniamin/python-family/wiki/Variables)
   + []()
   + []()
   + []()
