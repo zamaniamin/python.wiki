@@ -1,4 +1,4 @@
-```
+```python
 # Add app to settings.py
 INSTALLED_APPS = [ … , 'app_name' ]
 
