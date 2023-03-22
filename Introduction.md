@@ -33,3 +33,42 @@ Comments start with a #, and Python will render the rest of the line as a commen
 # print("Hello, World!")
 print("Cheers, Mate!")
 ```
+
+### Multi Line Comments 
+> Python does not really have a syntax for multi line comments.
+> To add a multiline comment you could insert a # for each line:
+```python
+# This is a comment
+# written in
+# more than just one line
+print("Hello, World!")
+
+# Or, not quite as intended, you can use a multiline string.
+# Since Python will ignore string literals that are not assigned to a variable, you can add a
+# multiline string (triple quotes) in your code, and place your comment inside it:
+
+"""
+This is a comment
+written in
+more than just one line
+"""
+print("Hello, World!")
+```
+### In Python, everything is an object
+> In the Python programming language, everything can be regarded as an object comprising lists, integers, and functions.
+> This feature can be verified using a Python interpreter as shown below:
+```python
+def my_func():
+    return "guru99"
+
+print("This is a function example and regarded as an object in Python:", isinstance(my_func, object))
+# output: This is a function example and regarded as an object in Python: True
+
+print("The following instance is an object:", isinstance(3, object))
+# output: The following instance is an object: True
+
+print("Another instance for object", isinstance(True, object))
+# output: Another instance for object True
+```
+### id
+> Python provides a built-in function named id that returns the object’s address as present in the memory of the Python programming language.
