@@ -17,13 +17,12 @@ create a directori in `app_name/templates/app_name`
 ### Project templates directory:
 
 create directory `project_name/templates` and in settings.py for template config. do this:
-Project templates settings.py: 
 ```python
-    TEMPLATES = [
-        { …
-                'DIRS': [BASE_DIR / 'templates', ],
-        … }
-
+TEMPLATES = [
+  { …
+        'DIRS': [BASE_DIR / 'templates', ],
+   … }
+]
 # Create Static folder: 
 project_name\static\
 
