@@ -1,6 +1,7 @@
 Theses `models` can be created as `database tables` with the _**migrations commands**_.
 
-create new model class in `models.py`
+### Create new model
+add model class in `models.py`
 ```python
 # The id fields is automaticly created by Django for each model that why it's not show below
 
