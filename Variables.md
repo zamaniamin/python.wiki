@@ -52,15 +52,17 @@ A = "Sally"
 ### Variable Names 
 > A variable can have a short name (like x and y) or a more descriptive name (age, car_name, total_volume).
 > Rules for Python variables:
-* A variable name must start with a letter or the underscore character.
-* A variable name cannot start with a number.
-* A variable name can only contain alpha-numeric characters and underscores (A-z, 0-9, and _ ).
-* Variable names are case-sensitive (age, Age and AGE are three different variables).
-* Don't use camelCase in variable names.
-* Use underscore in names (pythonic).
-* Don't use python keywords as variable names, see keywords using this command in interactive: help('keywords')
-* use lowercase letters in variable names (PEP8)
-Legal variable names:
+> * A variable name must start with a letter or the underscore character.
+> * A variable name cannot start with a number.
+> * A variable name can only contain alpha-numeric characters and underscores (A-z, 0-9, and _ ).
+> * Variable names are case-sensitive (age, Age and AGE are three different variables).
+> * Don't use camelCase in variable names.
+> * Use underscore in names (pythonic).
+> * Don't use python keywords as variable names, see keywords using this command in interactive: help('keywords')
+> * use lowercase letters in variable names (PEP8)
+
+Legal variable names
+
 ```python
 myvar = "John"
 my_var = "John"
@@ -69,10 +71,10 @@ myVar = "John"
 MYVAR = "John"
 myvar2 = "John"
 ```
-# __ Multi Words Variable Names __
-# Variable names with more than one word can be difficult to read.
-# There are several techniques you can use to make them more readable:
-
+### Multi Words Variable Names 
+> Variable names with more than one word can be difficult to read.
+> There are several techniques you can use to make them more readable:
+```python
 # Camel Case
 myVariableName = "John"
 
@@ -81,38 +83,39 @@ MyVariableName = "John"
 
 # Snake Case
 my_variable_name = "John"
-
-# __ Many Values to Multiple Variables __
-# Python allows you to assign values to multiple variables in one line:
-# Note: Make sure the number of variables matches the number of values, or else you will get an error.
-
+```
+### Many Values to Multiple Variables 
+> Python allows you to assign values to multiple variables in one line:
+> Note: Make sure the number of variables matches the number of values, or else you will get an error.
+```python
 x4, y4, z4 = "Orange", "Banana", "Cherry"
 print(x4)
 print(y4)
 print(z4)
-
-# __ One Value to Multiple Variables __
-# And you can assign the same value to multiple variables in one line:
-
+```
+### One Value to Multiple Variables
+> And you can assign the same value to multiple variables in one line:
+```python
 x6 = y6 = z6 = "Orange"
 print(x6)
 print(y6)
 print(z6)
-
-# __ Unpack a Collection __
-# If you have a collection of values in a list, tuple etc. Python allows you to extract the values into variables,
-# This is called unpacking.
-
+```
+### Unpack a Collection 
+> If you have a collection of values in a list, tuple etc. Python allows you to extract the values into variables, This is called unpacking.
+```python
 # Unpack a list:
 fruits = ["apple", "banana", "cherry"]
 x5, y5, z5 = fruits
 print(x5)
 print(y5)
 print(z5)
-
-# __ Output Variables __
-# In the print() function, you output multiple variables, separated by a comma:
+```
+### Output Variables
+> In the print() function, you output multiple variables, separated by a comma:
+```python
 x6 = "Python"
 y6 = "is"
 z6 = "awesome"
 print(x6, y6, z6)
+```
