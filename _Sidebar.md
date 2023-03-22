@@ -11,7 +11,7 @@
   + [Create-data-model](https://github.com/zamaniamin/python-family/wiki/Create-data-model)
   + [Admin panel](https://github.com/zamaniamin/python-family/wiki/Admin-panel)
   + [Routing](https://github.com/zamaniamin/python-family/wiki/Routing)
-  + []()
+  + [Views (Function-Based)](https://github.com/zamaniamin/python-family/wiki/Function-Based-Views)
   + []()
   + []()
   + []()
