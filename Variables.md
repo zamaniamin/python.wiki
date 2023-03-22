@@ -25,49 +25,50 @@ x2 = 4  # x is of type int
 x2 = "Sally"  # x is now of type str
 print(x2)
 ```
-# __ Casting __
-# If you want to specify the data type of a variable, this can be done with casting.
-
+### Casting 
+> If you want to specify the data type of a variable, this can be done with casting.
+```python
 x = str(3)  # x will be '3'
 y = int(3)  # y will be 3
 z = float(3)  # z will be 3.0
-
-# __ Get the Type __
-# You can get the data type of a variable with the type() function.
-
+```
+### Get the Type 
+> You can get the data type of a variable with the type() function.
+```python
 x3 = 5
 y3 = "John"
 print(type(x3))
 print(type(y3))
-
-# __ Case-Sensitive __
-# Variable names are case-sensitive.
-# This will create two variables:
-
+```
+### Case Sensitive
+> Variable names are case-sensitive.
+> This will create two variables:
+```python
 a = 4
 A = "Sally"
-# (A) will not overwrite (a)
+```
+ `A` will not overwrite `a`
 
-# __ Variable Names __
-# A variable can have a short name (like x and y) or a more descriptive name (age, car_name, total_volume).
-# Rules for Python variables:
-#   - A variable name must start with a letter or the underscore character.
-#   - A variable name cannot start with a number.
-#   - A variable name can only contain alpha-numeric characters and underscores (A-z, 0-9, and _ ).
-#   - Variable names are case-sensitive (age, Age and AGE are three different variables).
-#   - Don't use camelCase in variable names.
-#   - Use underscore in names (pythonic).
-#   - Don't use python keywords as variable names, see keywords using this command in interactive: help('keywords')
-#   - use lowercase letters in variable names (PEP8)
-
-# Legal variable names:
+### Variable Names 
+> A variable can have a short name (like x and y) or a more descriptive name (age, car_name, total_volume).
+> Rules for Python variables:
+* A variable name must start with a letter or the underscore character.
+* A variable name cannot start with a number.
+* A variable name can only contain alpha-numeric characters and underscores (A-z, 0-9, and _ ).
+* Variable names are case-sensitive (age, Age and AGE are three different variables).
+* Don't use camelCase in variable names.
+* Use underscore in names (pythonic).
+* Don't use python keywords as variable names, see keywords using this command in interactive: help('keywords')
+* use lowercase letters in variable names (PEP8)
+Legal variable names:
+```python
 myvar = "John"
 my_var = "John"
 _my_var = "John"
 myVar = "John"
 MYVAR = "John"
 myvar2 = "John"
-
+```
 # __ Multi Words Variable Names __
 # Variable names with more than one word can be difficult to read.
 # There are several techniques you can use to make them more readable:
