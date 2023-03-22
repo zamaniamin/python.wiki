@@ -13,7 +13,7 @@
   + [Routing](https://github.com/zamaniamin/python-family/wiki/Routing)
   + [Views (Function Based)](https://github.com/zamaniamin/python-family/wiki/Function-Based-Views)
   + [Views (Class Based)](https://github.com/zamaniamin/python-family/wiki/Class-Based-Views)
-  + []()
+  + [Django Template](https://github.com/zamaniamin/python-family/wiki/Django-Template)
   + []()
   + []()
   + []()
