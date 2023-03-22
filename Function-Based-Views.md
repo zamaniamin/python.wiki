@@ -1,6 +1,6 @@
 ### Function Views
+in `views.py`
 ```python
-# views.py
 from django.shortcuts import render, redirect
 from .models import Post
 from .forms import PostForm
@@ -10,11 +10,11 @@ def index(request):
     posts = Post.objects.all()
 
     # Render app template with context
-    return render(request, 'appfolder/index.html', {'posts': posts})
+    return render(request, '<templates-directory>/index.html', {'posts': posts})
 
 def show(request, id):
     post = Post.objects.get(id=id)
-    return render(request, 'appfolder/show.html', {'post': post})
+    return render(request, '<templates-directory>/show.html', {'post': post})
 
 def create(request):
     form = PostForm(request.POST or None)
@@ -25,7 +25,7 @@ def create(request):
         post.save()
         return redirect('/posts')
 
-    return render(request, 'appfolder/create.html', {'form': form)
+    return render(request, '<templates-directory>/create.html', {'form': form)
 
 def edit(request, id):
     post = Post.objects.get(id=id)
@@ -34,7 +34,7 @@ def edit(request, id):
         form.save()
         return redirect('/posts')
 
-    return render(request, 'appfolder/edit.html', {'form': form)
+    return render(request, '<templates-directory>/edit.html', {'form': form)
 
 def delete(request, id):
     post = Post.objects.get(id=id)
