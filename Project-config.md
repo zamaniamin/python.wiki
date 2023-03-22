@@ -16,7 +16,7 @@ create a directori in `app_name/templates/app_name`
 
 ### Project templates directory
 
-create directory `project_name/templates` and in settings.py for template config. do this:
+create directory `project_name/templates` and config `TEMPLATES` in settings.py
 ```python
 TEMPLATES = [
   { …
