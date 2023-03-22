@@ -10,9 +10,11 @@ cd project_name
 python3 -m venv venv
 ````
 ### Activate virtual env
+windows 
 ````
 venv/scripts/activate
 ````
+linux - mac
 ````
 venv/bin/activate
 ````
