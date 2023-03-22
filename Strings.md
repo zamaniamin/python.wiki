@@ -172,90 +172,97 @@ email.strip().lower()  # output: 'todd@gmail.com'
 ```
 ### Replace String
 > The replace() method replaces a string with another string.
-
+```python
 a = "Hello, World!"
 print(a.replace("H", "J"))
+```
+### Split String
+> The split() method returns a list where the text between the specified separator becomes the list items.
 
-# __ Split String __
-# The split() method returns a list where the text between the specified separator becomes the list items.
-# The split() method splits the string into substrings if it finds instances of the separator:
-
+The split() method splits the string into substrings if it finds instances of the separator:
+```python
 a = "Hello, World!"
 print(a.split(","))  # returns ['Hello', ' World!']
 
 birthday = '03/27/2020'
 birthday.split('/')  # return: ['03', '27', '2020']
+```
+### String Concatenation
+> To concatenate, or combine, two strings you can use the + operator.
 
-# __ String Concatenation __
-# To concatenate, or combine, two strings you can use the + operator.
-# Merge variable a with variable b into variable c:
-
+Merge variable `a` with variable `b` into variable `c` :
+```python
 a = "Hello"
 b = "World"
 c = a + b
 print(c)
-
-# To add a space between them, add a " ":
+```
+To add a space between them, add a `" "`:
+```python
 a = "Hello"
 b = "World"
 c = a + " " + b
 print(c)
-
-# You can use the * operator to repeat strings:
+```
+You can use the `*` operator to repeat strings:
+```python
 print('Lucas' * 3)
 
 a = 'hello'
 b = 'lucas'
 c = a + 5 * '.' + b
 print(c)  # hello.....lucas
-
-# __ f strings __
-# f-strings are an easy way to generate strings that contain interpolated
-# expressions. any code between curly braces {} will be evaluated and then
-# the result will be turned into a string and inserted into the overall string.
-
+```
+### f strings
+> f-strings are an easy way to generate strings that contain interpolated# expressions. any code between curly braces `{}` will be evaluated and then the result will be turned into a string and inserted into the overall string.
+```python
 f_string = f'there are {24 * 60 * 60} seconds in a day'
 print(f_string)
-
-# __ String Format __
-# As we learned in the Python Variables chapter, we cannot combine strings and numbers like this:
+```
+### String Format
+> As we learned in the Python Variables chapter, we cannot combine strings and numbers like this 
+```python
 age = 36
 txt = "My name is John, I am " + age
 print(txt)
+```
+> But we can combine strings and numbers by using the `format()` method!
 
-# But we can combine strings and numbers by using the format() method!
-# The format() method takes the passed arguments, formats them, and places them in the string where the
-# placeholders {} are:
+> The `format()` method takes the passed arguments, formats them, and places them in the string where the placeholders are `{}` .
 
-# Use the format() method to insert numbers into strings:
+Use the format() method to insert numbers into strings:
+```python
 age = 36
 print("My name is John, and I am {}".format(age))
-
-# The format() method takes unlimited number of arguments, and are placed into the respective placeholders:
+```
+The format() method takes unlimited number of arguments, and are placed into the respective placeholders:
+```python
 quantity = 3
 itemno = 567
 price = 49.95
 my_order = "I want {} pieces of item {} for {} dollars."
 print(my_order.format(quantity, itemno, price))
-
-# You can use index numbers {0} to be sure the arguments are placed in the correct placeholders:
+```
+You can use index numbers {0} to be sure the arguments are placed in the correct placeholders:
+```python
 quantity = 3
 itemno = 567
 price = 49.95
 my_order = "I want to pay {2} dollars for {0} pieces of item {1}."
 print(my_order.format(quantity, itemno, price))
-
-# Also, if you want to refer to the same value more than once, use the index number:
+```
+Also, if you want to refer to the same value more than once, use the index number:
+```python
 age = 36
 name = "John"
 txt = "His name is {1}. {1} is {0} years old."
 print(txt.format(age, name))
-
-# You can also use named indexes by entering a name inside the curly brackets {carname}, but then you must use
-# names when you pass the parameter values txt.format(carname = "Ford"):
+```
+You can also use named indexes by entering a name inside the curly brackets `{carname}`, but then you must use names when you pass the parameter values txt.format(carname = "Ford"):
+```python
 my_order = "I have a {carname}, it is a {model}."
 print(my_order.format(carname="Ford", model="Mustang"))
-
+```
 # __ Escape Character __
 # To insert characters that are illegal in a string, use an escape character.
 # An escape character is a backslash \ followed by the character you want to insert.
