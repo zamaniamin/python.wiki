@@ -12,11 +12,11 @@ INSTALLED_APPS = [
 ]
 ```
 ### App templates directory
-create a directori in `app_name/templates/app_name`
+create a directori in `<app_name>/templates/<app_name>`
 
 ### Project templates directory
 
-create directory `project_name/templates` and config `TEMPLATES` in settings.py
+create directory `<project_name>/templates` and config `TEMPLATES` in settings.py
 ```python
 TEMPLATES = [
   { …
@@ -25,7 +25,7 @@ TEMPLATES = [
 ]
 ```
 ### Static directory
-create a directory in `project_name/static` and in `settings.py` do this:
+create a directory in `<project_name>/static` and in `settings.py` do this:
 ```python
 STATIC_URL = '/static/'
 STATICFILES_DIRS = [ BASE_DIR / 'static' ] 
@@ -33,7 +33,7 @@ STATIC_ROOT = 'static_root'
 ```
 
 ### To use PostgresSQL
-first install `postgresSQL` then install this package:
+first install `postgresSQL` in your system, then install this package:
 ```
 pip install psycopg2
 ```
