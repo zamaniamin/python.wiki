@@ -1,15 +1,24 @@
+### Add app to settings.py
 ```python
-# Add app to settings.py
-INSTALLED_APPS = [ … , 'app_name' ]
+INSTALLED_APPS = [
+    # Django Packages
+    ...
 
-# App templates folder
-create folder appfolder/templates/appname
+    # External Packages
+    ...
 
-# Project templates folder: 
-create folder projectname/templates
+    # Local apps
+    'app_name',
+]
+```
+### App templates folder
+create a directori in `app_name/templates/app_name`
 
-# settings.py template config
+### Project templates directory:
+
+create directory `project_name/templates` and in settings.py for template config. do this:
 Project templates settings.py: 
+```python
     TEMPLATES = [
         { …
                 'DIRS': [BASE_DIR / 'templates', ],
