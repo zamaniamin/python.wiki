@@ -16,13 +16,11 @@
   + [Django Template](https://github.com/zamaniamin/python-family/wiki/Django-Template)
   + [Model Managers and Querysets](https://github.com/zamaniamin/python-family/wiki/Model-Managers-and-Querysets)
   + [Form](https://github.com/zamaniamin/python-family/wiki/Form-(forms.py))
-  + []()
-  + []()
-  + []()
-  + []()
-  + []()
-
-
+  + [User model](https://github.com/zamaniamin/python-family/wiki/User-model-(pre-created))
+  + [Authentification](https://github.com/zamaniamin/python-family/wiki/Authentification)
+  + [Send Email](https://github.com/zamaniamin/python-family/wiki/Send-Email)
+  + [Flash messages](https://github.com/zamaniamin/python-family/wiki/Flash-messages)
+  + [Seed](https://github.com/zamaniamin/python-family/wiki/Seed)
 * ### Django Rest Framework
 * ### Git
 * ### Docker
