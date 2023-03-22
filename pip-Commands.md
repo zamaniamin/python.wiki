@@ -55,10 +55,14 @@ pip list --outdated
 ```
 pip freeze
 ```
-### Create a requirements file
+### pip and requirements file
 `freeze ` is useful to create _requirements.txt_
 ```
 pip freeze > requirements.txt
+```
+Install packages with pip and requirements 
+```
+pip install -r requirements.txt
 ```
 ```
 pip install -r requirements.txt --upgrade
