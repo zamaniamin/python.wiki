@@ -132,23 +132,24 @@ Get the characters:
 
 b = "Hello, World!"
 print(b[-5:-2])
-``
-# __ Upper Case __
-# The upper() method returns the string in upper case:
-
+```
+### Upper Case
+> The upper() method returns the string in upper case.
+```python
 a = "Hello, World!"
 print(a.upper())
-
-# __ Lower Case __
-# The lower() method returns the string in lower case:
-
+```
+### Lower Case
+> The lower() method returns the string in lower case.
+```python
 a = "Hello, World!"
 print(a.lower())
+```
+### Remove Whitespace 
+> Whitespace is the space before and/or after the actual text, and very often you want to remove this space.
 
-# __ Remove Whitespace __
-# Whitespace is the space before and/or after the actual text, and very often you want to remove this space.
-# The strip() method removes any whitespace from the beginning or the end:
-
+The strip() method removes any whitespace from the beginning or the end:
+```python
 a = " Hello, World! "
 print(a.strip())  # returns "Hello, World!"
 
@@ -168,9 +169,9 @@ email.strip()  # output: 'TODD@gmail.com'
 email.lower()  # output: 'todd@gmail.com'
 
 email.strip().lower()  # output: 'todd@gmail.com'
-
-# __ Replace String __
-# The replace() method replaces a string with another string:
+```
+### Replace String
+> The replace() method replaces a string with another string.
 
 a = "Hello, World!"
 print(a.replace("H", "J"))
