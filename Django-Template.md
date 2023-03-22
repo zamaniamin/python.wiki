@@ -1,6 +1,6 @@
 ### Template
 Templates are store in `<project_directory>/templates` or in your `<app_name>/templates/<app_name>/*.html`
-```python
+```html
 {% extends 'base.html' %}
 {% block content %}     
 {% endblock %} 
