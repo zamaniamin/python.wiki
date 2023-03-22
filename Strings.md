@@ -50,81 +50,89 @@ a = "Hello, World!"
 print(a[1])
 ```
 ### Looping Through a String
-# Since strings are arrays, we can loop through the characters in a string, with a for loop.
+> Since strings are arrays, we can loop through the characters in a string, with a for loop.
 
-# Loop through the letters in the word "banana":
+Loop through the letters in the word "banana":
+```python
 for x in "banana":
     print(x)
+```
+### String Length
+> To get the length of a string, use the len() function.
 
-# __ String Length __
-# To get the length of a string, use the len() function.
-#
-# The len() function returns the length of a string:
-
+The len() function returns the length of a string:
+```python
 a = "Hello, World!"
 print(len(a))
+```
+### Check String
+> To check if a certain phrase or character is present in a string, we can use the keyword in.
 
-# __ Check String __
-# To check if a certain phrase or character is present in a string, we can use the keyword in.
-
-# Check if "free" is present in the following text:
+Check if "free" is present in the following text:
+```python
 txt = "The best things in life are free!"
 print("free" in txt)  # output: True
-
-# Use it in an if statement.Print only if "free" is present:
+```
+Use it in an if statement.Print only if "free" is present:
+```python
 txt = "The best things in life are free!"
 if "free" in txt:
     print("Yes, 'free' is present.")
+```
+### Check if NOT
+> To check if a certain phrase or character is NOT present in a string, we can use the keyword not in.
 
-# __ Check if NOT __
-# To check if a certain phrase or character is NOT present in a string, we can use the keyword not in.
-
-# Check if "expensive" is NOT present in the following text:
+Check if "expensive" is NOT present in the following text:
+```python
 txt = "The best things in life are free!"
 print("expensive" not in txt)
-
-# Use it in an if statement, print only if "expensive" is NOT present:
+```
+Use it in an if statement, print only if "expensive" is NOT present:
+```python
 txt = "The best things in life are free!"
 if "expensive" not in txt:
     print("No, 'expensive' is NOT present.")
+```
+### Slicing Strings
+> You can return a range of characters by using the slice syntax. Specify the start index and the end index, separated by a colon, to return a part of the string.
 
-# __ Slicing Strings __
-# You can return a range of characters by using the slice syntax.
-# Specify the start index and the end index, separated by a colon, to return a part of the string.
-
-# Get the characters from position 2 to position 5 (not included):
-
+Get the characters from position 2 to position 5 (not included):
+```python
 b = "Hello, World!"
 print(b[2:5])
-
-# I can't use "setitem" in str, so I will get TypeError.
+```
+I can't use "setitem" in str, so I will get TypeError.
+```python
 b[1] = 'i'  # TypeError:  'str' objects does not support item assignment
 b = b[:1] + 'i' + b[2:]  # Hillo, World!
+```
+### Slice From the Start
+> By leaving out the start index, the range will start at the first character:
 
-# __ Slice From the Start __
-# By leaving out the start index, the range will start at the first character:
-
-# Get the characters from the start to position 5 (not included):
+Get the characters from the start to position 5 (not included):
+```python
 b = "Hello, World!"
 print(b[:5])
+```
+### Slice To the End
+> By leaving out the end index, the range will go to the end.
 
-# __ Slice To the End __
-# By leaving out the end index, the range will go to the end:
-
-# Get the characters from position 2, and all the way to the end:
+Get the characters from position 2, and all the way to the end:
+```python
 b = "Hello, World!"
 print(b[2:])
+```
+### Negative Indexing
+> Use negative indexes to start the slice from the end of the string.
 
-# __ Negative Indexing __
-# Use negative indexes to start the slice from the end of the string:
-
-# Get the characters:
+Get the characters:
+```python
 # From: "o" in "World!" (position -5)
 # To, but not included: "d" in "World!" (position -2):
 
 b = "Hello, World!"
 print(b[-5:-2])
-
+``
 # __ Upper Case __
 # The upper() method returns the string in upper case:
 
