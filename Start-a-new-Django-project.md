@@ -1,6 +1,6 @@
 ### Create project folder
 ````
-mkdir ..project_name..
+mkdir <project_name>
 ````
 ````
 cd project_name
@@ -38,5 +38,5 @@ django-admin startproject config .
 ````
 ### Create new app (from project_name folder)
 ````
-python manage.py startapp ..app_name..
+python manage.py startapp <app_name>
 ````
