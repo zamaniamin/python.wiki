@@ -457,7 +457,7 @@ def change_main_list(main_list):
 def dont_change_main_list(main_list):
     copy_list = main_list.copy()
     print(main_list is copy_list)  # False
-```python
+```
 
 ## Join Lists
 > There are several ways to join, or concatenate, two or more lists in Python. One of the easiest ways are by using the `+` operator.
@@ -469,50 +469,57 @@ list2 = [1, 2, 3]
 list3 = list1 + list2
 print(list3)
 ```
-# __Multiplication__
-# Copy list and join again
+## Multiplication
+Copy list and join again:
+```python
 print([1, 2, 3] * 5)  # [1,2,3,1,2,3]
+```
+> Another way to join two lists is by appending all the items from `list2` into `list1`, one by one.
 
-# Another way to join two lists is by appending all the items from list2 into list1, one by one.
-# Append 'list2' into 'list1':
+Append 'list2' into 'list1':
+```python
 list1 = ["a", "b", "c"]
 list2 = [1, 2, 3]
 for x in list2:
     list1.append(x)
 print(list1)
+```
+> Or you can use the `extend()` method, which purpose is to add elements from one list to another list.
 
-# Or you can use the 'extend()' method, which purpose is to add elements from one list to another list.
-# Use the 'extend()' method to add 'list2' at the end of 'list1':
+Use the `extend()` method to add `list2` at the end of `list1`:
+```python
 list1 = ["a", "b", "c"]
 list2 = [1, 2, 3]
 list1.extend(list2)
 print(list1)
-
-# __ List Methods __
-# Python has a set of built-in methods that you can use on lists.
-
+```
+## List Methods
+> Python has a set of built-in methods that you can use on lists.
+```python
 #       Method	            Description
 
-#       append()	        Adds an element at the end of the list
+#       append()	    Adds an element at the end of the list
 #       clear()	            Removes all the elements from the list
 #       copy()	            Returns a copy of the list
 #       count()	            Returns the number of elements with the specified value
-#       extend()	        Add the elements of a list (or any iterable), to the end of the current list
+#       extend()	    Add the elements of a list (or any iterable), to the end of the current list
 #       index()	            Returns the index of the first element with the specified value
-#       insert()	        Adds an element at the specified position
+#       insert()	    Adds an element at the specified position
 #       pop()	            Removes the element at the specified position
-#       remove()	        Removes the item with the specified value
-#       reverse()	        Reverses the order of the list
+#       remove()	    Removes the item with the specified value
+#       reverse()	    Reverses the order of the list
 #       sort()	            Sorts the list
-
-# __ Nested List __
+```
+## Nested List
+```python
 nums = [1, 2, 3, 4, [5, 6]]
 print(nums[4])  # output: [5,6]
 print(nums[4][1])  # output: 6
 
 super_nested = [[[[[[[[]]]]]]]]
-
-# loop nested list
+```
+loop nested list:
+```python
 couples = [
     ['Beyonce', 'Jay-Z'],
     ['Johnny', 'June'],
@@ -522,24 +529,29 @@ couples = [
 for couple in couples:
     for person in couple:
         print(f'sending invite to "{person}"')
-
-# __ Comparing list __
-# Use == to compare the content inside two lists. do they hold same values?
+```
+## Comparing list
+Use `==` to compare the content inside two lists. do they hold same values? 
+```python
 print([1, 2, 3] == [1, 2, 3])  # output: True
-
-# use 'is' to compare the identity of two lists. are they the same "container" in memory?
+```
+> use `is` to compare the identity of two lists. are they the same "container" in memory?
+```python
 print([1, 2, 3] is [1, 2, 3])  # output: False
 
 evens = [1, 2, 3]
 evens2 = evens
 print(evens is evens2)  # output: True
+```
+## Unpacking 
+> We can use "unpacking" values from a list into specific variables.
 
-# __ Unpacking __
-# We can use "unpacking" values from a list into specific variables.
-# in this example, the first value in the list is stored in a variable called first.
-# the second value is stored in a variable called last.
-# the third value is stored in a variable called age.
+In this example, the first value in the list is stored in a variable called first.
 
+the second value is stored in a variable called last.
+
+the third value is stored in a variable called age.
+```python
 user = ['Lucas', 'Bucky', '42']
 first, last, age = user
 print(f'{first}  {last}  {age}')  # output: Lucas  Bucky  42
@@ -547,3 +559,4 @@ print(f'{first}  {last}  {age}')  # output: Lucas  Bucky  42
 user = ['Lucas', 'Bucky', '42']
 *name, age = user
 print(f'{name}  {age}')  # output: ['Lucas', 'Bucky']  42
+```
