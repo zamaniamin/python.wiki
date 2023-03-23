@@ -4,7 +4,7 @@ x = 1  # int
 y = 2.8  # float
 z = 1j  # complex
 ```
-### Int
+## Int
 > Int, or integer, is a whole number, positive or negative, without decimals, of unlimited length.
 > _they cant start with zero:  015_
 
@@ -16,7 +16,7 @@ whole_number3 = 11_05
 positive_number = 11
 negative_number = -11
 ```
-### Float
+## Float
 > Float, or "floating point number" is a number, positive or negative, containing one or more decimals.
 ```python
 float_number = 1.10
@@ -33,14 +33,14 @@ negative_float = -3.5
 float_number8 = 35e3
 float_number9 = 87.7e100
 ```
-### Complex
+## Complex
 > Complex numbers are written with a "j" as the imaginary part:
 ```python
 complex_number = 3 + 5j
 complex_number2 = 5j
 complex_number3 = -5j
 ```
-### Type Conversion
+## Type Conversion
 > You can convert from one type to another with the `int()` , `float()` , and `complex()` methods:
 
 > Note: You cannot convert complex numbers into another number type.
@@ -60,7 +60,7 @@ b = int(float_num)
 # convert from int to complex:
 c = complex(int_num)
 ```
-### Random Number
+## Random Number
 > Python does not have a random() function to make a random number, but Python has a built-in module called random that
 > can be used to make random numbers.
 
