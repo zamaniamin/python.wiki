@@ -33,88 +33,91 @@ Here, `4` and `5` are called `operands` and `+` is called an `operator`.
 
 # 5 - 2 = 3       5 - 2.5 = 2.5      4 - 1.0 = 3.0
 ```
-# __ Python Assignment Operators __
-# Assignment operators are used to assign values to variables:
+### Python Assignment Operators
+>  Assignment operators are used to assign values to variables.
+```python
+#       Operator	Example	            Same As
 
-#       Operator	        Example	            Same As
+#       =	        x = 5	            x = 5
+#       +=	        x += 3	            x = x + 3
+#       -=	        x -= 3	            x = x - 3
+#       *=	        x *= 3	            x = x * 3
+#       /=	        x /= 3	            x = x / 3
+#       %=	        x %= 3	            x = x % 3
+#       //=	        x //= 3	            x = x // 3
+#       **=	        x **= 3	            x = x ** 3
+#       &=	        x &= 3	            x = x & 3
+#       |=	        x |= 3	            x = x | 3
+#       ^=	        x ^= 3	            x = x ^ 3
+#       >>=	        x >>= 3	            x = x >> 3
+#       <<=	        x <<= 3	            x = x << 3
+```
 
-#       =	                x = 5	            x = 5
-#       +=	                x += 3	            x = x + 3
-#       -=	                x -= 3	            x = x - 3
-#       *=	                x *= 3	            x = x * 3
-#       /=	                x /= 3	            x = x / 3
-#       %=	                x %= 3	            x = x % 3
-#       //=	                x //= 3	            x = x // 3
-#       **=	                x **= 3	            x = x ** 3
-#       &=	                x &= 3	            x = x & 3
-#       |=	                x |= 3	            x = x | 3
-#       ^=	                x ^= 3	            x = x ^ 3
-#       >>=	                x >>= 3	            x = x >> 3
-#       <<=	                x <<= 3	            x = x << 3
+### Python Comparison Operators
+> Comparison operators are used to compare two values.
+```python
+#       Operator	Name	                    Example
 
-
-# __ Python Comparison Operators __
-# Comparison operators are used to compare two values:
-
-#       Operator	        Name	                    Example
-
-#       ==	                Equal	                    x == y
-#       !=	                Not equal	                x != y
-#       >	                Greater than	            x > y
-#       <	                Less than	                x < y
-#       >=	                Greater than or equal to    x >= y
-#       <=	                Less than or equal to	    x <= y
-
+#       ==	        Equal	                    x == y
+#       !=	        Not equal	            x != y
+#       >	        Greater than	            x > y
+#       <	        Less than	            x < y
+#       >=	        Greater than or equal to    x >= y
+#       <=	        Less than or equal to	    x <= y
+```
+an example for float:
+```python
 #  4.0 == 4      is True
 # -4.0 == -4     is True
+```
+### Python Logical Operators
+> Logical operators are used to combine conditional statements.
+```python
+#       Operator	 Description	                                            Example
 
-# __ Python Logical Operators __
-# Logical operators are used to combine conditional statements:
+#       and 	         Returns True if both statements are true	            x < 5 and  x < 10
+#       or	         Returns True if one of the statements is true	            x < 5 or x < 4
+#       not	         Reverse the result, returns False if the result is true    not(x < 5 and x < 10)
+```
+### Python Identity Operators 
+> Identity operators are used to compare the objects, not if they are equal, but if they are actually the same object, with the same memory location.
+```python
+#       Operator	 Description	                                            Example
 
-#       Operator	        Description	                                                Example
-
-#       and 	            Returns True if both statements are true	                x < 5 and  x < 10
-#       or	                Returns True if one of the statements is true	            x < 5 or x < 4
-#       not	                Reverse the result, returns False if the result is true	    not(x < 5 and x < 10)
-
-# __ Python Identity Operators __
-# Identity operators are used to compare the objects, not if they are equal, but if they are actually the same object,
-# with the same memory location:
-
-#       Operator	        Description	                                                Example
-
-#       is 	                Returns True if both variables are the same object	        x is y
-#       is not	            Returns True if both variables are not the same object	    x is not y
-
-# __ Python Membership Operators __
-# Membership operators are used to test if a sequence is presented in an object:
+#       is 	         Returns True if both variables are the same object	    x is y
+#       is not	         Returns True if both variables are not the same object	    x is not y
+```
+### Python Membership Operators
+> Membership operators are used to test if a sequence is presented in an object.
 
 #       Operator    Description	                                                                        Example
 
-#       in 	        Returns True if a sequence with the specified value is present in the object	    x in y
+#       in 	    Returns True if a sequence with the specified value is present in the object	x in y
 #       not in	    Returns True if a sequence with the specified value is not present in the object.   x not in y
 
 print('a' in 'bat')  # output: True
 print('a' in ['a', 'b', 'f'])  # output: True
 print(4 in [4, 5, 99])  # output: True
-
-# __ Python Bitwise Operators __
-# Bitwise operators are used to compare (binary) numbers:
-
+```
+### Python Bitwise Operators
+> Bitwise operators are used to compare (binary) numbers.
+```python
 #       Operator	Name	                    Description
-#       & 	        AND	                        Sets each bit to 1 if both bits are 1
-#       |	        OR	                        Sets each bit to 1 if one of two bits is 1
-#       ^	        XOR	                        Sets each bit to 1 if only one of two bits is 1
-#       ~	        NOT	                        Inverts all the bits
+
+#       & 	        AND	                    Sets each bit to 1 if both bits are 1
+#       |	        OR	                    Sets each bit to 1 if one of two bits is 1
+#       ^	        XOR	                    Sets each bit to 1 if only one of two bits is 1
+#       ~	        NOT	                    Inverts all the bits
 #       <<	        Zero fill left shift	    Shift left by pushing zeros in from the right and let the leftmost bits fall off
-#       >>	        Signed right shift	        Shift right by pushing copies of the leftmost bit in from the left, and let the rightmost bits fall off
+#       >>	        Signed right shift	    Shift right by pushing copies of the leftmost bit in from the left, and let the rightmost bits fall off
 
 age = 29
 name = l_name = 'lucas'
 if not (age <= 2 or name and l_name == 'Lucas'):
     pass
-
-# __ Order of operations __
+```
+### Order of operations
+```python
 # 1. Parentheses:                       ()
 # 2. Exponentiation                     **
 # 2. Multiplication and Division:       *       /       //    %
@@ -123,3 +126,4 @@ if not (age <= 2 or name and l_name == 'Lucas'):
 #                                       not
 #                                       and
 #                                       or
+```
