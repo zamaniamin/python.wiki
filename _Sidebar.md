@@ -16,7 +16,7 @@
   + [Functions](https://github.com/zamaniamin/python-family/wiki/Functions)
   + [Lambda](https://github.com/zamaniamin/python-family/wiki/Lambda)
   + [Classes](https://github.com/zamaniamin/python-family/wiki/Classes)
-  + []()
+  + [Inheritance](https://github.com/zamaniamin/python-family/wiki/Inheritance)
   + []()
   + []()
   + []()
