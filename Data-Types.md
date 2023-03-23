@@ -1,4 +1,4 @@
-### Built-in Data Types
+## Built-in Data Types
 In programming, data type is an important concept.
 Variables can store data of different types, and different types can do different things.
 Python has the following data types built-in by default, in these categories:
@@ -12,14 +12,14 @@ Python has the following data types built-in by default, in these categories:
 * Binary Types: `bytes`, `bytearray`, `memoryview`
 * None Type: `NoneType`
 
-### Getting the Data Type
+## Getting the Data Type
 >You can get the data type of any object by using the type() function:
 > Print the data type of the variable x:
 ```python
 x = 5
 print(type(x))
 ```
-### Setting the Data Type
+## Setting the Data Type
 > In Python, the data type is set when you assign a value to a variable:
 ```python
 x00 = "Hello World"  # str
@@ -38,7 +38,7 @@ x12 = bytearray(5)  # bytearray
 x13 = memoryview(bytes(5))  # memoryview
 x14 = None  # NoneType
 ```
-### Setting the Specific Data Type
+## Setting the Specific Data Type
 > If you want to specify the data type, you can use the following constructor functions:
 ```python
 x15 = str("Hello World")  # str
@@ -56,7 +56,7 @@ x26 = bytes(5)  # bytes
 x27 = bytearray(5)  # bytearray
 x28 = memoryview(bytes(5))  # memoryview
 ```
-### Python Collections (Arrays)
+## Python Collections (Arrays)
 > There are four collection data types in the Python programming language:
 * `List` is a collection which is ordered and changeable. Allows duplicate members.
 * `Tuple` is a collection which is ordered and unchangeable. Allows duplicate members.
@@ -66,13 +66,13 @@ x28 = memoryview(bytes(5))  # memoryview
 > When choosing a collection type, it is useful to understand the properties of that type. Choosing the right type for a particular data set could mean retention of meaning, and, it could mean an increase in efficiency or security.
 
 
-### Immutable Data types
+## Immutable Data types
 `Boolean` `Int` `Float` `Strings` `Tuples`  `Complex` `Frozenset`
 
-### Mutable Data types
+## Mutable Data types
 `List` `Dict` `Set`
 
-### Iterable Objects
+## Iterable Objects
 آبجکت های پیمایش پذیر در پایتون
 
 این پیمایشکردن با استفاده از حلقه ها صورت میگیره
