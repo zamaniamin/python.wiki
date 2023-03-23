@@ -359,9 +359,11 @@ new_list = [x if x != "banana" else "orange" for x in fruits]
 # The expression in the example above says:
 # Return the item if it is not banana, if it is banana return orange
 ```
-# __ Sort List Alphanumerically __
-# List objects have a sort() method that will sort the list alphanumerically, ascending, by default.
-# Sort the list alphabetically:
+## Sort List Alphanumerically
+> List objects have a `sort()` method that will sort the list alphanumerically, ascending, by default.
+
+Sort the list alphabetically:
+```python
 this_list = ["orange", "mango", "kiwi", "pineapple", "banana"]
 this_list.sort()
 print(this_list)
@@ -370,10 +372,12 @@ print(this_list)
 this_list = [100, 50, 65, 82, 23]
 this_list.sort()
 print(this_list)
+```
+## Sort Descending
+> To sort descending, use the keyword argument reverse = True.
 
-# __ Sort Descending __
-# To sort descending, use the keyword argument reverse = True.
-# Sort the list descending:
+Sort the list descending:
+```python
 this_list = ["orange", "mango", "kiwi", "pineapple", "banana"]
 this_list.sort(reverse=True)
 print(this_list)
@@ -381,89 +385,90 @@ print(this_list)
 this_list = [100, 50, 65, 82, 23]
 this_list.sort(reverse=True)
 print(this_list)
+```
+## Customize Sort Function
+> You can also customize your own function by using the keyword argument key = function. The function will return a number that will be used to sort the list (the lowest number first). 
 
-
-# __ Customize Sort Function __
-# You can also customize your own function by using the keyword argument key = function.
-# The function will return a number that will be used to sort the list (the lowest number first).
-# Sort the list based on how close the number is to 50:
-
+Sort the list based on how close the number is to 50:
+```python
 def my_func(n):
     return abs(n - 50)
-
 
 this_list = [100, 50, 65, 82, 23]
 this_list.sort(key=my_func)
 print(this_list)
+```
+## Case Insensitive Sort
+> By default the `sort()` method is case sensitive, resulting in all capital letters being sorted before lower case letters.
 
-# __ Case Insensitive Sort __
-# By default the sort() method is case sensitive, resulting in all capital letters being sorted before lower case
-# letters.
-# Case-sensitive sorting can give an unexpected result:
+Case-sensitive sorting can give an unexpected result:
+```python
 this_list = ["banana", "Orange", "Kiwi", "cherry"]
 this_list.sort()
 print(this_list)
+```
+> Luckily we can use built-in functions as key functions when sorting a list. So if you want a case-insensitive sort function, use `str.lower` as a key function.
 
-# Luckily we can use built-in functions as key functions when sorting a list.
-# So if you want a case-insensitive sort function, use str.lower as a key function.
-# Perform a case-insensitive sort of the list:
+Perform a case-insensitive sort of the list:
+```python
 this_list = ["banana", "Orange", "Kiwi", "cherry"]
 this_list.sort(key=str.lower)
 print(this_list)
+```
+## Reverse Order
+> What if you want to reverse the order of a list, regardless of the alphabet? The `reverse()` method reverses the current sorting order of the elements.
 
-# __ Reverse Order __
-# What if you want to reverse the order of a list, regardless of the alphabet?
-# The reverse() method reverses the current sorting order of the elements.
-# Reverse the order of the list items:
+Reverse the order of the list items:
+```python
 this_list = ["banana", "Orange", "Kiwi", "cherry"]
 this_list.reverse()
 print(this_list)
+```
+## Copy a List
+> You cannot copy a list simply by typing `list2 = list1`, because `list2` will only be a reference to `list1`, and changes made in `list1` will automatically also be made in `list2`. There are ways to make a copy, one way is to use the built-in List method `copy()`.
 
-# __ Copy a List __
-# You cannot copy a list simply by typing 'list2 = list1', because: 'list2' will only be a reference to 'list1',
-# and changes made in 'list1' will automatically also be made in 'list2'.
-# There are ways to make a copy, one way is to use the built-in List method 'copy()'.
-# Make a copy of a list with the copy() method:
+Make a copy of a list with the copy() method:
+```python
 this_list = ["apple", "banana", "cherry"]
 mylist = this_list.copy()
 print(mylist)
+```
+## Deep copy
+> The `deepcopy()` method will make a copy of a list and any nested objects contained inside that list.
 
-# __deep copy__
-# The deepcopy() method will make a copy of a list and any nested objects contained inside that list.
+```python
 import copy
 
 list1 = [1, 2, ['a', 'b'], 3]
 list2 = copy.deepcopy(list1)
+```
+> Another way to make a copy is to use the built-in method `list()`
 
-# Another way to make a copy is to use the built-in method list()
-# Make a copy of a list with the list() method:
+Make a copy of a list with the list() method:
+```python
 this_list = ["apple", "banana", "cherry"]
 mylist = list(this_list)
 print(mylist)
-
-# e.g.
-main_list = [1, 2]
-
 
 def change_main_list(main_list):
     copy_list = main_list
     print(main_list is copy_list)  # True
 
-
 def dont_change_main_list(main_list):
     copy_list = main_list.copy()
     print(main_list is copy_list)  # False
+```python
 
+## Join Lists
+> There are several ways to join, or concatenate, two or more lists in Python. One of the easiest ways are by using the `+` operator.
 
-# __ Join Lists __
-# There are several ways to join, or concatenate, two or more lists in Python.
-# One of the easiest ways are by using the + operator.
-# Join two list:
+Join two list:
+```python
 list1 = ["a", "b", "c"]
 list2 = [1, 2, 3]
 list3 = list1 + list2
 print(list3)
-
+```
 # __Multiplication__
 # Copy list and join again
 print([1, 2, 3] * 5)  # [1,2,3,1,2,3]
