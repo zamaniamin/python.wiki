@@ -10,7 +10,7 @@
   + [Lists](https://github.com/zamaniamin/python-family/wiki/Lists)
   + [Tuple](https://github.com/zamaniamin/python-family/wiki/Tuple)
   + [Sets](https://github.com/zamaniamin/python-family/wiki/Sets)
-  + []()
+  + [Dictionaries](https://github.com/zamaniamin/python-family/wiki/Dictionaries)
   + []()
   + []()
   + []()
