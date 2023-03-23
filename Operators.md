@@ -1,4 +1,4 @@
-### Operators
+## Operators
 > Operators are used to perform operations on variables and values.
 
 In the example below, we use the + operator to add together two values:
@@ -18,7 +18,7 @@ Here, `4` and `5` are called `operands` and `+` is called an `operator`.
 * Membership operators
 * Bitwise operators
 
-### Python Arithmetic Operators
+## Python Arithmetic Operators
 > Arithmetic operators are used with numeric values to perform common mathematical operations.
 ```python
 #       Operator	Name	            Example
@@ -33,7 +33,7 @@ Here, `4` and `5` are called `operands` and `+` is called an `operator`.
 
 # 5 - 2 = 3       5 - 2.5 = 2.5      4 - 1.0 = 3.0
 ```
-### Python Assignment Operators
+## Python Assignment Operators
 >  Assignment operators are used to assign values to variables.
 ```python
 #       Operator	Example	            Same As
@@ -53,7 +53,7 @@ Here, `4` and `5` are called `operands` and `+` is called an `operator`.
 #       <<=	        x <<= 3	            x = x << 3
 ```
 
-### Python Comparison Operators
+## Python Comparison Operators
 > Comparison operators are used to compare two values.
 ```python
 #       Operator	Name	                    Example
@@ -70,7 +70,7 @@ an example for float:
 #  4.0 == 4      is True
 # -4.0 == -4     is True
 ```
-### Python Logical Operators
+## Python Logical Operators
 > Logical operators are used to combine conditional statements.
 ```python
 #       Operator	 Description	                                            Example
@@ -79,7 +79,7 @@ an example for float:
 #       or	         Returns True if one of the statements is true	            x < 5 or x < 4
 #       not	         Reverse the result, returns False if the result is true    not(x < 5 and x < 10)
 ```
-### Python Identity Operators 
+## Python Identity Operators 
 > Identity operators are used to compare the objects, not if they are equal, but if they are actually the same object, with the same memory location.
 ```python
 #       Operator	 Description	                                            Example
@@ -87,7 +87,7 @@ an example for float:
 #       is 	         Returns True if both variables are the same object	    x is y
 #       is not	         Returns True if both variables are not the same object	    x is not y
 ```
-### Python Membership Operators
+## Python Membership Operators
 > Membership operators are used to test if a sequence is presented in an object.
 ```python
 #       Operator    Description	                                                                        Example
@@ -99,7 +99,7 @@ print('a' in 'bat')  # output: True
 print('a' in ['a', 'b', 'f'])  # output: True
 print(4 in [4, 5, 99])  # output: True
 ```
-### Python Bitwise Operators
+## Python Bitwise Operators
 > Bitwise operators are used to compare (binary) numbers.
 ```python
 #       Operator	Name	                    Description
@@ -116,7 +116,7 @@ name = l_name = 'lucas'
 if not (age <= 2 or name and l_name == 'Lucas'):
     pass
 ```
-### Order of operations
+## Order of operations
 ```python
 # 1. Parentheses:                       ()
 # 2. Exponentiation                     **
