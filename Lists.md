@@ -308,53 +308,57 @@ fruits = ["apple", "banana", "cherry", "kiwi", "mango"]
 new_list = [x for x in fruits if "a" in x]
 print(new_list)
 ```
-# __The Syntax__
-# new_list = [expression for item in iterable if condition == True]
-# The return value is a new list, leaving the old list unchanged.
+> The Syntax
 
-# __Condition__
-# The condition is like a filter that only accepts the items that valuate to True.
-# Only accept items that are not "apple":
+> new_list = [expression `for` item `in` iterable `if` condition == True]. The return value is a new list, leaving the old list unchanged.
+
+> Condition
+
+> The condition is like a filter that only accepts the items that valuate to True.
+
+Only accept items that are not "apple":
+```python
 new_list = [x for x in fruits if x != "apple"]
 print(new_list)
+```
+> The condition `if x != "apple"`  will return `True` for all elements other than `"apple"`, making the new list contain all fruits except `"apple"`.
 
-# The condition if x != "apple"  will return True for all elements other than "apple", making the new list contain
-# all fruits except "apple".
-# The condition is optional and can be omitted:
-# With no if statement:
+The condition is optional and can be omitted. With no if statement:
+```python
 new_list = [x for x in fruits]
 print(new_list)
-
-# __Iterable__
-# The iterable can be any iterable object, like a list, tuple, set etc.
-# You can use the range() function to create an iterable:
+```
+## Iterable
+> The iterable can be any iterable object, like a `list`, `tuple`, `set` etc. You can use the `range()` function to create an iterable:
+```python
 new_list = [x for x in range(10)]
 print(new_list)
-
-# Same example, but with a condition:
-# Accept only numbers lower than 5:
+```
+Same example, but with a condition, Accept only numbers lower than 5:
+```python
 new_list = [x for x in range(10) if x < 5]
 print(new_list)
+```
+## Expression
+> The expression is the current item in the iteration, but it is also the outcome, which you can manipulate before it ends up like a list item in the new list.
 
-# __Expression__
-# The expression is the current item in the iteration, but it is also the outcome, which you can manipulate before it
-# ends up like a list item in the new list
-
-# Set the values in the new list to upper case:
+Set the values in the new list to upper case:
+```python
 new_list = [x.upper() for x in fruits]
 print(new_list)
-
-# You can set the outcome to whatever you like:
-# Set all values in the new list to 'hello':
+```
+You can set the outcome to whatever you like, Set all values in the new list to 'hello':
+```python
 new_list = ['hello' for x in fruits]
 print(new_list)
-
-# The expression can also contain conditions, not like a filter, but as a way to manipulate the outcome:
+```
+The expression can also contain conditions, not like a filter, but as a way to manipulate the outcome:
+```python
 # Return "orange" instead of "banana":
 new_list = [x if x != "banana" else "orange" for x in fruits]
 # The expression in the example above says:
-"Return the item if it is not banana, if it is banana return orange"
-
+# Return the item if it is not banana, if it is banana return orange
+```
 # __ Sort List Alphanumerically __
 # List objects have a sort() method that will sort the list alphanumerically, ascending, by default.
 # Sort the list alphabetically:
