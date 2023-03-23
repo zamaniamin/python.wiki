@@ -24,7 +24,7 @@ empty_list2 = list()
 this_list = ["apple", "banana", "cherry", "apple", "cherry"]
 print(this_list)
 ```
-## Items - Data Types
+## Items Data Types
 > List items can be of any data type.
 
 string, int and boolean data types:
@@ -42,7 +42,7 @@ Print the number of items in the list:
 this_list = ["apple", "banana", "cherry"]
 print(len(this_list))
 ```
-## type()
+## Type
 > From Python's perspective, lists are defined as objects with the data type `list`
 ```python
 # <class 'list'>
@@ -50,7 +50,7 @@ print(len(this_list))
 mylist = ["apple", "banana", "cherry"]
 print(type(mylist))
 ```
-## list Constructor
+## List Constructor
 > It is also possible to use the `list()` constructor when creating a new list.
 
 Using the `list()` constructor to make a List:
@@ -194,56 +194,66 @@ tropical = ["mango", "pineapple", "papaya"]
 this_list.extend(tropical)
 print(this_list)
 ```
-# _Add Any Iterable__
-# extend() method does not have to append lists, you can add any iterable object (tuples, sets, dictionaries etc.).
-# Add elements of a tuple to a list:
+## Add Any Iterable
+> `extend()` method does not have to append lists, you can add any iterable object (tuples, sets, dictionaries etc.).
+
+Add elements of a tuple to a list:
+```python
 this_list = ["apple", "banana", "cherry"]
 this_tuple = ("kiwi", "orange")
 this_list.extend(this_tuple)
 print(this_list)
-
-# __ Remove Specified Item __
-# The remove() method removes the specified item.
+```
+## Remove Specified Item
+> The `remove()` method removes the specified item.
+```python
 # Remove "banana":
 this_list = ["apple", "banana", "cherry"]
 this_list.remove("banana")
 print(this_list)
-
-# __ Remove Specified Index __
-# The pop() method removes the specified index.
+```
+## Remove Specified Index
+> The `pop()` method removes the specified index.
+```python
 # Remove the second item:
 this_list = ["apple", "banana", "cherry"]
 this_list.pop(1)
 print(this_list)
-
-# If you do not specify the index, the pop() method removes the last item.
+```
+> If you do not specify the index, the `pop()` method removes the last item.
+```python
 # Remove the last item:
 this_list = ["apple", "banana", "cherry"]
 this_list.pop()
 print(this_list)
-
-# The del keyword also removes the specified index:
+```
+> The `del` keyword also removes the specified index.
+```python
 # Remove the first item:
 this_list = ["apple", "banana", "cherry"]
 del this_list[0]
 print(this_list)
-
-# The del keyword can also delete the list completely.
+```
+> The `del` keyword can also delete the list completely.
+```python
 # Delete the entire list:
 this_list = ["apple", "banana", "cherry"]
 del this_list
+```
+## Clear the List
+> The `clear()` method empties the list. The list still remains, but it has no content.
 
-# __ Clear the List __
-# The clear() method empties the list.
-# The list still remains, but it has no content.
-# Clear the list content:
+Clear the list content:
+```python
 this_list = ["apple", "banana", "cherry"]
 this_list.clear()
 print(this_list)
+```
+## Loop Through a List 
+> You can loop through the list items by using a `for` loop.
 
-# __ Loop Through a List __
-# You can loop through the list items by using a for loop:
-# Print all items in the list, one by one:
+Print all items in the list, one by one:
+```python
 this_list = ["apple", "banana", "cherry"]
 for x in this_list:
     print(x)
@@ -251,48 +261,53 @@ for x in this_list:
 evens = [1, 2, 3, 4]
 print(4 in evens)  # output: True
 print(5 in evens)  # output: False
+```
+## Loop Through the Index Numbers
+> You can also loop through the list items by referring to their index number. Use the `range()` and `len()` functions to create a suitable iterable.
 
-# __ Loop Through the Index Numbers __
-# You can also loop through the list items by referring to their index number.
-# Use the range() and len() functions to create a suitable iterable.
-# Print all items by referring to their index number:
+Print all items by referring to their index number:
+```python
 this_list = ["apple", "banana", "cherry"]
 for i in range(len(this_list)):
     print(this_list[i])
+```
+## Loop Using a While
+> You can loop through the list items by using a while loop. Use the `len()` function to determine the length of the list, then start at `0` and loop your way through the list items by referring to their indexes. Remember to increase the index by `1` after each iteration.
 
-# __ Loop Using a While __
-# You can loop through the list items by using a while loop.
-# Use the len() function to determine the length of the list, then start at 0 and loop your way through the list items
-# by referring to their indexes.
-# Remember to increase the index by 1 after each iteration.
-# Print all items, using a while loop to go through all the index numbers
+Print all items, using a while loop to go through all the index numbers:
+```python
 this_list = ["apple", "banana", "cherry"]
 i = 0
 while i < len(this_list):
     print(this_list[i])
     i = i + 1
+```
+## Looping Using List Comprehension
+> List Comprehension offers the shortest syntax for looping through lists.
 
-# __ Looping Using List Comprehension __
-# List Comprehension offers the shortest syntax for looping through lists.
-# A shorthand for loop that will print all items in a list:
+A shorthand for loop that will print all items in a list:
+```python
 this_list = ["apple", "banana", "cherry"]
 [print(x) for x in this_list]
+```
+## List Comprehension
+> List comprehension offers a shorter syntax when you want to create a new list based on the values of an existing list.
 
-# __ List Comprehension __
-# List comprehension offers a shorter syntax when you want to create a new list based on the values of an existing list.
-# Based on a list of fruits, you want a new list, containing only the fruits with the letter "a" in the name.
-# Without list comprehension you will have to write a for statement with a conditional test inside:
+Based on a list of fruits, you want a new list, containing only the fruits with the letter "a" in the name.
+Without list comprehension you will have to write a for statement with a conditional test inside:
+```python
 fruits = ["apple", "banana", "cherry", "kiwi", "mango"]
 new_list = []
 for x in fruits:
     if "a" in x:
         new_list.append(x)
-
-# With list comprehension you can do all that with only one line of code:
+```
+With list comprehension you can do all that with only one line of code:
+```python
 fruits = ["apple", "banana", "cherry", "kiwi", "mango"]
 new_list = [x for x in fruits if "a" in x]
 print(new_list)
-
+```
 # __The Syntax__
 # new_list = [expression for item in iterable if condition == True]
 # The return value is a new list, leaving the old list unchanged.
