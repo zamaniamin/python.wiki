@@ -89,7 +89,7 @@ an example for float:
 ```
 ### Python Membership Operators
 > Membership operators are used to test if a sequence is presented in an object.
-
+```python
 #       Operator    Description	                                                                        Example
 
 #       in 	    Returns True if a sequence with the specified value is present in the object	x in y
@@ -122,8 +122,8 @@ if not (age <= 2 or name and l_name == 'Lucas'):
 # 2. Exponentiation                     **
 # 2. Multiplication and Division:       *       /       //    %
 # 3. Addition and Subtraction:          +       -
-#                                       in, not in, is, is not, <, <=, >, >=, !=, ==
-#                                       not
-#                                       and
-#                                       or
+# 4.                                    in, not in, is, is not, <, <=, >, >=, !=, ==
+# 5.                                    not
+# 6.                                    and
+# 7.                                    or
 ```
