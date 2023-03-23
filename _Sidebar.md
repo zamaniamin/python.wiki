@@ -5,7 +5,7 @@
   + [Numbers](https://github.com/zamaniamin/python-family/wiki/Numbers)
   + [Casting](https://github.com/zamaniamin/python-family/wiki/Casting)
   + [Strings](https://github.com/zamaniamin/python-family/wiki/Strings)
-  + []()
+  + [Booleans](https://github.com/zamaniamin/python-family/wiki/Booleans)
   + []()
   + []()
   + []()
