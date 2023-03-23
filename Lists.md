@@ -1,4 +1,4 @@
-### List
+## List
 > Lists are used to store multiple items in a single variable. Lists are one of 4 built-in data types in Python used to store collections of data, the other 3 are Tuple, Set,and Dictionary, all with different qualities and usage. Lists are created using square brackets.
 
 Create a List:
@@ -9,23 +9,23 @@ print(this_list)
 empty_list = []
 empty_list2 = list()
 ```
-### List properties
+## List properties
 > List items are ordered, changeable, and allow duplicate values.
 > List items are indexed, the first item has index `[0]`, the second item has index `[1]` etc.
 
-### Ordered
+## Ordered
 > When we say that lists are ordered, it means that the items have a defined order, and that order will not change. If you add new items to a list, the new items will be placed at the end of the list.
 
-### Changeable
+## Changeable
 > The list is changeable, meaning that we can change, add, and remove items in a list after it has been created.
 
-### Allow Duplicates
+## Allow Duplicates
 > Since lists are indexed, lists can have items with the same value. Lists allow duplicate values.
 ```python
 this_list = ["apple", "banana", "cherry", "apple", "cherry"]
 print(this_list)
 ```
-### Items - Data Types
+## Items - Data Types
 > List items can be of any data type.
 
 string, int and boolean data types:
@@ -35,7 +35,7 @@ list2 = [1, 5, 7, 9, 3]
 list3 = [True, False, False]
 list4 = ["abc", 34, True, 40, "male"]
 ```
-### List Length 
+## List Length 
 > To determine how many items a list has, use the `len()` function:
 
 Print the number of items in the list:
@@ -43,7 +43,7 @@ Print the number of items in the list:
 this_list = ["apple", "banana", "cherry"]
 print(len(this_list))
 ```
-### type()
+## type()
 > From Python's perspective, lists are defined as objects with the data type `list`
 ```python
 # <class 'list'>
@@ -51,7 +51,7 @@ print(len(this_list))
 mylist = ["apple", "banana", "cherry"]
 print(type(mylist))
 ```
-### list Constructor
+## list Constructor
 > It is also possible to use the `list()` constructor when creating a new list.
 
 Using the `list()` constructor to make a List:
@@ -60,7 +60,7 @@ this_list = list(("apple", "banana", "cherry"))  # note the double round-bracket
 print(this_list)
 this_list2 = list(range(3, 10))  # [3,4,5,6,7,8,9]
 ```
-### Access List Items
+## Access List Items
 > List items are indexed and you can access them by referring to the index number.
 
 Print the second item of the list:
@@ -68,7 +68,7 @@ Print the second item of the list:
 this_list = ["apple", "banana", "cherry"]
 print(this_list[1])
 ```
-### Negative Indexing
+## Negative Indexing
 > Negative indexing means start from the end. `-1` refers to the last item, `-2` refers to the second last item etc.
 
 Print the last item of the list:
@@ -76,7 +76,7 @@ Print the last item of the list:
 this_list = ["apple", "banana", "cherry"]
 print(this_list[-1])
 ```
-### Range of Indexes (Slices)
+## Range of Indexes (Slices)
 > You can specify a range of indexes by specifying where to start and where to end the range. When specifying a range, the return value will be a new list with the specified items.
 
 > list[ _start_ : _stop_ : _step_ ]
@@ -116,77 +116,86 @@ nums[1:3] = ['a', 'b']  # returns: [4,'a','b',7]
 nums[1:3] = ['a', 'b', 'c', 'd']  # returns: [4, 'a', 'b', 'c', 'd', 7]
 nums[1:5] = [5]  # returns: [4, 5, 7]
 ```
-# __ Range of Negative Indexes __
-# Specify negative indexes if you want to start the search from the end of the list.
-# This example returns the items from "orange" (-4) to, but NOT including "mango" (-1):
+## Range of Negative Indexes
+> Specify negative indexes if you want to start the search from the end of the list.
+
+This example returns the items from "orange" (-4) to, but NOT including "mango" (-1):
+```python
 this_list = ["apple", "banana", "cherry", "orange", "kiwi", "melon", "mango"]
 print(this_list[-4:-1])
+```
 
-# __ Check if Item Exists __
-# To determine if a specified item is present in a list use the in keyword.
-# Check if "apple" is present in the list:
+## Check if Item Exists
+> To determine if a specified item is present in a list use the `in` keyword.
+
+Check if "apple" is present in the list:
+```python
 this_list = ["apple", "banana", "cherry"]
 if "apple" in this_list:
     print("Yes, 'apple' is in the fruits list")
+```
+## Change Item Value
+> To change the value of a specific item, refer to the index number.
 
-# __ Change Item Value __
-# To change the value of a specific item, refer to the index number.
-# Change the second item:
+Change the second item:
+```python
 this_list = ["apple", "banana", "cherry"]
 this_list[1] = "blackcurrant"
 print(this_list)
+```
+## Change a Range of Item Values
+> To change the value of items within a specific range, define a list with the new values, and refer to the range of index numbers where you want to insert the new values.
 
-# __ Change a Range of Item Values __
-# To change the value of items within a specific range, define a list with the new values, and refer to the range of
-# index numbers where you want to insert the new values.
-# Change the values "banana" and "cherry" with the values "blackcurrant" and "watermelon":
+Change the values "banana" and "cherry" with the values "blackcurrant" and "watermelon":
+```python
 this_list = ["apple", "banana", "cherry", "orange", "kiwi", "mango"]
 this_list[1:3] = ["blackcurrant", "watermelon"]
 print(this_list)
+```
+> If you insert more items than you replace, the new items will be inserted where you specified, and the remaining items will move accordingly.
 
-# If you insert more items than you replace, the new items will be inserted where you specified, and the remaining
-# items will move accordingly.
-
-# Change the second value by replacing it with two new values:
+Change the second value by replacing it with two new values:
+```python
 this_list = ["apple", "banana", "cherry"]
 this_list[1:2] = ["blackcurrant", "watermelon"]
 print(this_list)
+```
+> If you insert less items than you replace, the new items will be inserted where you specified, and the remaining items will move accordingly.
 
-# If you insert less items than you replace, the new items will be inserted where you specified, and the remaining
-# items will move accordingly.
-
-# Change the second and third value by replacing it with one value:
+Change the second and third value by replacing it with one value:
+```python
 this_list = ["apple", "banana", "cherry"]
 this_list[1:3] = ["watermelon"]
 print(this_list)
-
-# __ Insert Items __
-# To insert a new list item, without replacing any of the existing values, we can use the insert() method.
-# The insert() method inserts an item at the specified index.
-# Insert "watermelon" as the third item:
+```
+## Insert Items
+> To insert a new list item, without replacing any of the existing values, we can use the `insert()` method. The `insert()` method inserts an item at the specified index.
+```python
+Insert "watermelon" as the third item:
 this_list = ["apple", "banana", "cherry"]
 this_list.insert(2, "watermelon")
 print(this_list)
 # Note: As a result of the example above, the list will now contain 4 items.
-
-# __ Append Items __
-# To add an item to the end of the list, use the append() method.
-# Using the append() method to append an item:
+```
+## Append Items
+> To add an item to the end of the list, use the append() method.
+```python
 this_list = ["apple", "banana", "cherry"]
 print(this_list)
 this_list.append("orange")
 print(this_list)
+```
+## Extend List
+> To append elements from another list to the current list, use the `extend()` method. The elements will be added to the end of the list.
 
-# __ Extend List __
-# To append elements from another list to the current list, use the extend() method.
-# The elements will be added to the end of the list.
-# Add the elements of tropical to this_list:
+Add the elements of tropical to this_list:
+```python
 this_list = ["apple", "banana", "cherry"]
 tropical = ["mango", "pineapple", "papaya"]
 this_list.extend(tropical)
 print(this_list)
-
-# __Add Any Iterable__
+```
+# _Add Any Iterable__
 # extend() method does not have to append lists, you can add any iterable object (tuples, sets, dictionaries etc.).
 # Add elements of a tuple to a list:
 this_list = ["apple", "banana", "cherry"]
