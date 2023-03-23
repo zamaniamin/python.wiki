@@ -1,7 +1,7 @@
-### Booleans
+## Booleans
 > Booleans represent one of two values: `True` or `False`
 
-### Boolean Values
+## Boolean Values
 > In programming you often need to know if an expression is True or False.
 
 > You can evaluate any expression in Python, and get one of two answers, True or False.
@@ -24,7 +24,7 @@ if b > a:
 else:
     print("b is not greater than a")
 ```
-### Evaluate Values and Variables
+## Evaluate Values and Variables
 > The `bool()` function allows you to evaluate any value, and give you `True` or `False` in return.
 
 Evaluate a string and a number:
@@ -39,7 +39,7 @@ y = 15
 print(bool(x))
 print(bool(y))
 ```
-### Most Values are True
+## Most Values are True
 > Almost any value is evaluated to True if it has some sort of content.
 
 > Any string is True, except empty strings.
@@ -54,7 +54,7 @@ bool("abc")
 bool(123)
 bool(["apple", "cherry", "banana"])
 ```
-### Some Values are False
+## Some Values are False
 > In fact, there are not many values that evaluate to False, except empty values.
 
 > such as `()`, `[]`, `{}`, `""`, the number `0`, and the value `None`. And of course the value `False` evaluates to False.
@@ -73,7 +73,7 @@ bool({})
 bool(set())
 ```
 
-### Functions can Return a Boolean 
+## Functions can Return a Boolean 
 > You can create functions that returns a Boolean Value.
 
 Print the answer of a function:
