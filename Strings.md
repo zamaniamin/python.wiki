@@ -6,7 +6,7 @@ You can display a string literal with the print() function:
 ```python
 print('Hello')
 ```
-### Multiline Strings 
+## Multiline Strings 
 > You can assign a multiline string to a variable by using three quotes.
 
 You can use three double quotes:
@@ -23,7 +23,7 @@ sed do usermod tempor incident
 ut labor et do lore magna aliquot.'''
 print(a)
 ```
-### String Index 
+## String Index 
 ```python
 string = "I <3 Cats"
 ```
@@ -39,7 +39,7 @@ output2 = msg[5]  # output: 'C'
 
 print("hello"[1])  # output: h
 ```
-### Strings are Arrays
+## Strings are Arrays
 > Like many other popular programming languages, strings in Python are arrays of bytes representing unicode characters.
 
 > However, Python does not have a character data type, a single character is simply a string with a length of 1. Square brackets can be used to access elements of the string.
@@ -49,7 +49,7 @@ Get the character at position 1 (remember that the first character has the posit
 a = "Hello, World!"
 print(a[1])
 ```
-### Looping Through a String
+## Looping Through a String
 > Since strings are arrays, we can loop through the characters in a string, with a for loop.
 
 Loop through the letters in the word "banana":
@@ -57,7 +57,7 @@ Loop through the letters in the word "banana":
 for x in "banana":
     print(x)
 ```
-### String Length
+## String Length
 > To get the length of a string, use the len() function.
 
 The len() function returns the length of a string:
@@ -65,7 +65,7 @@ The len() function returns the length of a string:
 a = "Hello, World!"
 print(len(a))
 ```
-### Check String
+## Check String
 > To check if a certain phrase or character is present in a string, we can use the keyword in.
 
 Check if "free" is present in the following text:
@@ -79,7 +79,7 @@ txt = "The best things in life are free!"
 if "free" in txt:
     print("Yes, 'free' is present.")
 ```
-### Check if NOT
+## Check if NOT
 > To check if a certain phrase or character is NOT present in a string, we can use the keyword not in.
 
 Check if "expensive" is NOT present in the following text:
@@ -93,7 +93,7 @@ txt = "The best things in life are free!"
 if "expensive" not in txt:
     print("No, 'expensive' is NOT present.")
 ```
-### Slicing Strings
+## Slicing Strings
 > You can return a range of characters by using the slice syntax. Specify the start index and the end index, separated by a colon, to return a part of the string.
 
 Get the characters from position 2 to position 5 (not included):
@@ -106,7 +106,7 @@ I can't use "setitem" in str, so I will get TypeError.
 b[1] = 'i'  # TypeError:  'str' objects does not support item assignment
 b = b[:1] + 'i' + b[2:]  # Hillo, World!
 ```
-### Slice From the Start
+## Slice From the Start
 > By leaving out the start index, the range will start at the first character:
 
 Get the characters from the start to position 5 (not included):
@@ -114,7 +114,7 @@ Get the characters from the start to position 5 (not included):
 b = "Hello, World!"
 print(b[:5])
 ```
-### Slice To the End
+## Slice To the End
 > By leaving out the end index, the range will go to the end.
 
 Get the characters from position 2, and all the way to the end:
@@ -122,7 +122,7 @@ Get the characters from position 2, and all the way to the end:
 b = "Hello, World!"
 print(b[2:])
 ```
-### Negative Indexing
+## Negative Indexing
 > Use negative indexes to start the slice from the end of the string.
 
 Get the characters:
@@ -133,19 +133,19 @@ Get the characters:
 b = "Hello, World!"
 print(b[-5:-2])
 ```
-### Upper Case
+## Upper Case
 > The upper() method returns the string in upper case.
 ```python
 a = "Hello, World!"
 print(a.upper())
 ```
-### Lower Case
+## Lower Case
 > The lower() method returns the string in lower case.
 ```python
 a = "Hello, World!"
 print(a.lower())
 ```
-### Remove Whitespace 
+## Remove Whitespace 
 > Whitespace is the space before and/or after the actual text, and very often you want to remove this space.
 
 The strip() method removes any whitespace from the beginning or the end:
@@ -170,13 +170,13 @@ email.lower()  # output: 'todd@gmail.com'
 
 email.strip().lower()  # output: 'todd@gmail.com'
 ```
-### Replace String
+## Replace String
 > The replace() method replaces a string with another string.
 ```python
 a = "Hello, World!"
 print(a.replace("H", "J"))
 ```
-### Split String
+## Split String
 > The split() method returns a list where the text between the specified separator becomes the list items.
 
 The split() method splits the string into substrings if it finds instances of the separator:
@@ -187,7 +187,7 @@ print(a.split(","))  # returns ['Hello', ' World!']
 birthday = '03/27/2020'
 birthday.split('/')  # return: ['03', '27', '2020']
 ```
-### String Concatenation
+## String Concatenation
 > To concatenate, or combine, two strings you can use the + operator.
 
 Merge variable `a` with variable `b` into variable `c` :
@@ -213,13 +213,13 @@ b = 'lucas'
 c = a + 5 * '.' + b
 print(c)  # hello.....lucas
 ```
-### f strings
+## f strings
 > f-strings are an easy way to generate strings that contain interpolated# expressions. any code between curly braces `{}` will be evaluated and then the result will be turned into a string and inserted into the overall string.
 ```python
 f_string = f'there are {24 * 60 * 60} seconds in a day'
 print(f_string)
 ```
-### String Format
+## String Format
 > As we learned in the Python Variables chapter, we cannot combine strings and numbers like this 
 ```python
 age = 36
@@ -263,7 +263,7 @@ You can also use named indexes by entering a name inside the curly brackets `{ca
 my_order = "I have a {carname}, it is a {model}."
 print(my_order.format(carname="Ford", model="Mustang"))
 ```
-### Escape Character
+## Escape Character
 > To insert characters that are illegal in a string, use an escape character.
 
 > An escape character is a backslash `\` followed by the character you want to insert.
@@ -287,7 +287,7 @@ txt = "We are the so-called \"Vikings\" from the north."
 print("Lucas\nSacul")
 escape_name = "Lucas\nSacul"
 ```
-### String Methods
+## String Methods
 > Python has a set of built-in methods that you can use on strings.
 > Note: All string methods return new values. They do not change the original string.
 ```python
@@ -337,7 +337,7 @@ escape_name = "Lucas\nSacul"
 #   upper()	                Converts a string into upper case
 #   zfill()	                Fills the string with a specified number of 0 values at the beginning
 ```
-### Comparing Strings 
+## Comparing Strings 
 > Python use Unicode for encoding characters used in the string data type. The function `ord()` will return the number for any character.
 ```python
 print('a' == 'a')  # output: True
@@ -355,7 +355,7 @@ print(ord('C'))  # output: 67
 print(ord('9'))  # output: 57
 print(ord(' '))  # output: 32
 ```
-### Join
+## Join
 > `join()` is a string method that joins together the elements of an iterable into a single string. whatever string you call it on will be used as a separator.
 ```python
 fruits = ['apple', 'kiwi', 'pear']
@@ -363,7 +363,7 @@ fruits = ['apple', 'kiwi', 'pear']
 "!!!".join(fruits)  # output: 'apple!!!kiwi!!!pear'
 '!'.join('hello')  # output: 'h!e!l!l!o'
 ```
-### Reverse Indexing
+## Reverse Indexing
 ```python
 my_string = 'hello my name is lucas'
 print(my_string[::-1])  # 'sacul si eman ym olleh'
