@@ -12,7 +12,8 @@ print(10 > 9)
 print(10 == 9)
 print(10 < 9)
 ```
-> When you run a condition in an if statement, Python returns True or False.
+> When you run a condition in an `if` statement, Python returns `True` or `False`.
+
 Print a message based on whether the condition is True or False:
 ```python
 a = 200
@@ -24,7 +25,7 @@ else:
     print("b is not greater than a")
 ```
 ### Evaluate Values and Variables
-> The `bool()` function allows you to evaluate any value, and give you True or False in return.
+> The `bool()` function allows you to evaluate any value, and give you `True` or `False` in return.
 
 Evaluate a string and a number:
 ```python
@@ -58,7 +59,7 @@ bool(["apple", "cherry", "banana"])
 
 > such as `()`, `[]`, `{}`, `""`, the number `0`, and the value `None`. And of course the value `False` evaluates to False.
 
-The following will return False (Zero of all format):
+The following will return False (**Zero of all format**):
 ```python
 bool(False)
 bool(None)
