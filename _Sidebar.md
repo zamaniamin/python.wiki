@@ -18,17 +18,6 @@
   + [Classes](https://github.com/zamaniamin/python-family/wiki/Classes)
   + [Inheritance](https://github.com/zamaniamin/python-family/wiki/Inheritance)
   + [Iterators](https://github.com/zamaniamin/python-family/wiki/Iterators)
-  + []()
-  + []()
-  + []()
-  + []()
-  + []()
-  + []()
-  + []()
-  + []()
-  + []()
-  + []()
-  + []()
 * ### pip
   + [pip Commands](https://github.com/zamaniamin/python-family/wiki/pip-Commands)
 * ### Django
