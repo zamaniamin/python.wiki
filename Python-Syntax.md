@@ -86,3 +86,41 @@ def my_function():
     # function code here
 ```
 In this example, `my_decorator` is a function that will modify the behavior of `my_function` when it is called.
+
+## 21. How do you optimize Python code for better performance?
+> - Avoid using global variables
+> - Use built-in functions and libraries instead of writing your own code
+> - Use list comprehension instead of for loops where possible
+> - Avoid using unnecessary data structures
+> - Use generators instead of lists for large datasets
+> - Use caching and memoization techniques to avoid unnecessary computation
+> - Use the appropriate data structure for the problem at hand (e.g. use a set for membership testing)
+> - Use Cython or Numba to compile Python code for faster execution
+> - Avoid using recursion for large inputs, as it can cause a stack overflow
+> - Profile your code to identify bottlenecks and optimize accordingly
+
+## 22. What is the GIL (Global Interpreter Lock) in Python, and how does it impact multi-threaded programs?
+> The GIL is a mechanism in Python that allows only one thread to execute Python bytecode at a time, even on multi-core systems. This means that Python cannot take advantage of multiple CPU cores for a single program, and can impact the performance of multi-threaded programs. However, the GIL is necessary to ensure thread safety in Python, as without it, multiple threads could access and modify the same Python objects concurrently, leading to race conditions and other synchronization issues.
+
+## 23. How can you work around the limitations of the GIL in Python for multi-threaded programs?
+> - Use processes instead of threads, as processes have their own Python interpreter and therefore can take advantage of multiple CPU cores.
+> - Use asynchronous programming techniques such as coroutines and event loops, which allow for non-blocking I/O operations and can improve performance.
+> - Use specialized libraries such as NumPy and SciPy, which are written in C and bypass the GIL for certain operations.
+
+## 24. What is monkey patching in Python, and when should it be used?
+> Monkey patching is the practice of modifying or extending code at runtime, typically by replacing or adding new functions or classes to an existing module. Monkey patching can be useful for adding functionality to third-party libraries, debugging, and testing, but should be used with caution as it can make code harder to maintain and debug.
+
+## 25. How can you improve the performance of I/O-bound Python programs?
+> - Use asynchronous programming techniques such as coroutines and event loops, which allow for non-blocking I/O operations and can improve performance.
+> - Use multi-threading or multi-processing to perform I/O operations in parallel.
+> - Use the appropriate I/O function for the task at hand, such as readlines() for reading multiple lines, and readline() for reading a single line.
+> - Use caching to avoid unnecessary I/O operations.
+
+## 26. What are some common Python libraries for data analysis and scientific computing?
+> - NumPy: A library for numerical computing with support for multi-dimensional arrays and matrix operations.
+> - SciPy: A library for scientific computing with modules for optimization, signal processing, and statistics.
+> - Pandas: A library for data manipulation and analysis with support for tabular data structures and SQL-like queries.
+> - Matplotlib: A library for creating static, animated, and interactive visualizations in Python.
+> - Scikit-learn: A library for machine learning with support for classification, regression, clustering, and dimensionality reduction algorithms.
+> - TensorFlow: A library for machine learning and deep learning with support for building and training neural networks.
+> - PyTorch: A library for machine learning and deep learning with support for building and training neural networks, and a focus on dynamic computation graphs.
