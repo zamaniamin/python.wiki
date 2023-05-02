@@ -47,3 +47,4 @@
   + [Python Syntax](https://github.com/zamaniamin/python-family/wiki/Python-Syntax)
   + [Python OOP](https://github.com/zamaniamin/python-family/wiki/Python-OOP)
   + [Clean Code](https://github.com/zamaniamin/python-family/wiki/Clean-Code)
+  + [Database](https://github.com/zamaniamin/python-family/wiki/Clean-Code](https://github.com/zamaniamin/python-family/wiki/SQL-and-NoSQL)
