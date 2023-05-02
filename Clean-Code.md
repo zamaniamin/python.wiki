@@ -349,3 +349,148 @@ except ValueError:
     # handle the ValueError
 ```
 
+## 10. How can you optimize code for performance?
+
+> Answer: Here are some ways to optimize code for performance:
+> - Use algorithms and data structures that have the best time complexity for your use case
+> - Minimize the number of operations that the code performs
+> - Use built-in functions and libraries instead of reinventing the wheel
+> - Avoid unnecessary computations and operations
+> - Use lazy evaluation whenever possible
+> - Optimize the memory usage of the code
+> - Profile the code to identify bottlenecks and optimize those areas
+
+Example:
+
+```python
+# Use list comprehension instead of for loop
+my_list = [x**2 for x in range(1000)]
+
+# Use the built-in set function instead of manually creating a set
+my_set = set(my_list)
+
+# Use lazy evaluation with generators
+my_list = [1, 2, 3, 4, 5]
+my_generator = (x**2 for x in my_list)
+for value in my_generator:
+    print(value)
+
+# Optimize memory usage
+my_list = [1, 2, 3, 4, 5]
+my_sum = sum(my_list) # sum uses less memory than a for loop with a variable
+
+# Profile the code to identify bottlenecks
+import cProfile
+def my_func():
+    # some code
+cProfile.run('my_func()') # prints information about the code's performance
+```
+
+## 11. What is a code review, and why is it important?
+
+> Answer: A code review is the process of reviewing code written by someone else on your team. The goal of a code review is to ensure that the code meets the requirements and is of high quality. Code reviews are important because they can catch bugs and security vulnerabilities before the code is deployed, improve the overall quality of the codebase, and encourage knowledge sharing among team members.
+>
+> Example: A team could set up a process where every code change is reviewed by at least one other team member before it is merged into the main codebase. The reviewer would look for any issues with the code, such as logic errors, security vulnerabilities, or poor coding practices. The reviewer could provide feedback to the original author of the code, who could then make any necessary changes before the code is merged. This process could help catch any issues before they become larger problems and ensure that the codebase is of high quality. 
+
+## 12. What is a linter, and why is it useful?
+
+> Answer: A linter is a tool that analyzes code for potential errors, coding style issues, and other problems. Linters can be useful because they can catch issues before the code is even executed or reviewed, and they can help enforce coding standards and best practices.
+
+Example:
+
+```python
+# Using a linter to enforce coding style
+# pip install pylint
+# pylint my_script.py
+# This would analyze the code in my_script.py and provide feedback on any potential issues
+``` 
+
+## 13. What is a unit test, and why is it important?
+
+> Answer: A unit test is a type of test that tests individual units of code in isolation from the rest of the codebase. The goal of unit tests is to ensure that each individual unit of code works as expected. Unit tests are important because they can catch bugs and regressions before the code is deployed, and they can help ensure that the code is working as expected.
+
+Example:
+
+```python
+import unittest
+
+class TestMyFunction(unittest.TestCase):
+    def test_my_function(self):
+        self.assertEqual(my_function(2), 4)
+        self.assertEqual(my_function(3), 9)
+        self.assertEqual(my_function(4), 16)
+
+if __name__ == '__main__':
+    unittest.main()
+```
+In this example, we are testing the `my_function` function.
+
+## 14. What is the difference between black-box testing and white-box testing?
+
+> Answer: Black-box testing is a testing technique where the tester does not have access to the internal workings of the system being tested. The tester only knows what the system is supposed to do and tests that it does it correctly. White-box testing is a testing technique where the tester has access to the internal workings of the system being tested. The tester can see how the system is supposed to work and tests that it does so correctly.
+
+Example:
+
+```python
+# Black-box testing example
+def test_my_function():
+    assert my_function(2) == 4
+    assert my_function(3) == 9
+    assert my_function(4) == 16
+
+# White-box testing example
+def test_my_function():
+    assert my_function(2) == 4
+    assert my_function(3) == 9
+    assert my_function(4) == 16
+    
+    # Check that the function is implemented correctly
+    assert my_function.__code__.co_code == b't\x00|\x00\x17\x00S\x00'
+```
+
+> In the black-box testing example, we are testing the `my_function` function without knowing anything about its implementation. We only know what it is supposed to do and test that it does it correctly. In the white-box testing example, we are also testing the `my_function` function, but we are also checking that it is implemented correctly by checking its bytecode.
+
+## 15. What is continuous integration, and how does it improve code quality?
+
+> Answer: Continuous integration (CI) is the practice of frequently integrating code changes into a shared codebase and automatically building and testing the changes. The goal of CI is to catch any issues with the code changes as early as possible, before they are merged into the main codebase. CI can improve code quality by catching bugs and regressions early in the development process, ensuring that the codebase is always in a working state, and encouraging collaboration and communication among team members.
+
+Example:
+
+```python
+# Setting up continuous integration with GitHub Actions
+# https://docs.github.com/en/actions/guides/building-and-testing-python
+
+name: Python application
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v2
+    - name: Set up Python 3.8
+      uses: actions/setup-python@v2
+      with:
+        python-version: 3.8
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+    - name: Lint with pylint
+      run: |
+        pip install pylint
+        pylint my_script.py
+    - name: Test with unittest
+      run: |
+        python -m unittest discover -s tests
+```
+
+> In this example, we are setting up continuous integration with GitHub Actions. Whenever a push is made to the `main` branch or a pull request is made against the `main` branch, GitHub Actions will run a series of steps to build and test the code. These steps include setting up the Python environment, installing dependencies, running a linter, and running unit tests. If any of these steps fail, the CI process will fail, and the changes will not be merged into the main codebase.
+
