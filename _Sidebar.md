@@ -43,3 +43,5 @@
 * ### Django Rest Framework
 * ### Git
 * ### Docker
+* ### Interview Questions
+  + [Python Syntax](https://github.com/zamaniamin/python-family/wiki/Python-Syntax)
