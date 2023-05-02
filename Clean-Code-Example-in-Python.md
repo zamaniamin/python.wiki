@@ -51,10 +51,40 @@ def calc_salary(hours_worked, hourly_rate):
     # calculate the salary for an employee
     return hours_worked * hourly_rate
 ```
-## 4. Use consistent formatting and indentation throughout your code.
+## 4. Use consistent formatting and indentation throughout your code
+```python
+def calculate_area(radius):
+    # consistent indentation with 4 spaces
+    pi = 3.14159
+    area = pi * radius ** 2  # consistent use of spaces around operators
+    return area
 ```
-## 5. Avoid long and complex conditional statements.
+In the above example, the code uses consistent indentation with 4 spaces, which is the recommended standard for Python. Additionally, the code uses consistent use of spaces around operators for readability
+
+## 5. Avoid long and complex conditional statements
+```python
+# an example of a long and complex conditional statement:
+if x > 0 and y < 10 or (z == 5 and w != 2) and (a == True or b == False):
+    # do something
+
+# To make this code cleaner and easier to read, we can break up the conditional into smaller parts with descriptive variable names
+is_positive = x > 0
+is_y_small = y < 10
+is_z_five = z == 5
+is_w_not_two = w != 2
+is_a_true = a == True
+is_b_false = b == False
+
+if (is_positive and is_y_small) or (is_z_five and is_w_not_two) and (is_a_true or is_b_false):
+    # do something
+```
+By breaking up the conditional into smaller parts and using descriptive variable names, we can make the code more readable and easier to understand
+
 ## 6. Avoid deep nesting of code blocks.
+```python
+
+```
+
 ## 7. Use descriptive and well-structured error messages and exception handling.
 ## 8. Use consistent and clear naming conventions for classes, functions, and variables.
 ## 9. Write modular and reusable code by separating concerns and avoiding tight coupling.
