@@ -89,87 +89,13 @@ def test_calculate_average():
     assert calculate_average([0, 0, 0]) == 0.0
     assert calculate_average([-1, 1]) == 0.0
 ```
-
-The second part of "Clean Code" focuses on principles and practices that can help make code more maintainable, including functions, comments, and error handling. Here are some of the key points:
-
-1. Functions should be small and do one thing: Functions that do more than one thing can be hard to understand and maintain. A good rule of thumb is to make sure that each function is no longer than a page and that it has a clear, single responsibility.
-
-Example in Python:
-```
-# Bad example: function does multiple things
-def process_data(data):
-    # manipulate data
-    ...
-    # save data to file
-    ...
-    # send email
-    ...
-    
-# Good example: function does one thing
-def manipulate_data(data):
-    # manipulate data
-    ...
-    return manipulated_data
-```
-
-2. Functions should have descriptive names: The name of a function should describe what it does. A reader should be able to understand what a function does just by looking at its name.
-
-Example in Python:
-```
-# Bad example: unclear function name
-def foo(a, b):
-    ...
-
-# Good example: descriptive function name
-def calculate_sum(a, b):
-    ...
-```
-
-3. Comments should be used sparingly and should only explain why, not what: Comments should only be used to explain why something is being done, not what is being done. The code should be clear enough to explain what is happening.
-
-Example in Python:
-```
-# Bad example: unnecessary comment
-def calculate_sum(a, b):
-    # add a and b together
-    return a + b
-
-# Good example: helpful comment
-def calculate_sum(a, b):
-    # we need to calculate the sum of a and b because...
-    return a + b
-```
-
-4. Error handling should be centralized: Error handling code should be in one place, not scattered throughout the code. This makes it easier to maintain and update error handling logic.
-
-Example in Python:
-```
-# Bad example: error handling scattered throughout the code
-def process_data(data):
-    if len(data) == 0:
-        print("Error: empty data")
-        return
-    # more processing code
-    
-# Good example: centralized error handling
-def process_data(data):
-    try:
-        if len(data) == 0:
-            raise ValueError("Empty data")
-        # more processing code
-    except ValueError as e:
-        print("Error:", str(e))
-```
-
-These are just a few of the principles and practices covered in the second part of "Clean Code." By following these guidelines, you can write code that is easier to understand and maintain, and that will be more valuable to your team and organization.
-
 ## The Practices of Clean Code
 The second part of "Clean Code" focuses on principles and practices that can help make code more maintainable, including functions, comments, and error handling. Here are some of the key points:
 
 1. Functions should be small and do one thing: Functions that do more than one thing can be hard to understand and maintain. A good rule of thumb is to make sure that each function is no longer than a page and that it has a clear, single responsibility.
 
 Example in Python:
-```
+```python
 # Bad example: function does multiple things
 def process_data(data):
     # manipulate data
@@ -189,7 +115,7 @@ def manipulate_data(data):
 2. Functions should have descriptive names: The name of a function should describe what it does. A reader should be able to understand what a function does just by looking at its name.
 
 Example in Python:
-```
+```python
 # Bad example: unclear function name
 def foo(a, b):
     ...
@@ -202,7 +128,7 @@ def calculate_sum(a, b):
 3. Comments should be used sparingly and should only explain why, not what: Comments should only be used to explain why something is being done, not what is being done. The code should be clear enough to explain what is happening.
 
 Example in Python:
-```
+```python
 # Bad example: unnecessary comment
 def calculate_sum(a, b):
     # add a and b together
@@ -217,7 +143,7 @@ def calculate_sum(a, b):
 4. Error handling should be centralized: Error handling code should be in one place, not scattered throughout the code. This makes it easier to maintain and update error handling logic.
 
 Example in Python:
-```
+```python
 # Bad example: error handling scattered throughout the code
 def process_data(data):
     if len(data) == 0:
