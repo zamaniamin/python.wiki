@@ -125,12 +125,114 @@ except ZeroDivisionError as e:
 except Exception as e:
     print("An error occurred:", str(e))
 ```
-## 8. Use consistent and clear naming conventions for classes, functions, and variables.
-## 9. Write modular and reusable code by separating concerns and avoiding tight coupling.
-## 10. Avoid using magic numbers or hard-coded values in your code.
-## 11. Use version control to keep track of changes and collaborate with other developers.
-## 12. Write tests to ensure that your code is correct and behaves as expected.
-## 13. Refactor your code regularly to improve its readability and maintainability.
+## 8. Use consistent and clear naming conventions for classes, functions, and variables
+```python
+class Car:
+    def __init__(self, make, model, year, color):
+        self.make = make
+        self.model = model
+        self.year = year
+        self.color = color
+        
+    def start_engine(self):
+        print("Engine started")
+        
+    def stop_engine(self):
+        print("Engine stopped")
+        
+    def drive(self):
+        print("Driving")
+```
+In this example, we use the UpperCamelCase convention for the class name Car, and lowercase words separated by underscores for the function names and variable names. This makes the code more readable and consistent.
+
+## 9. Write modular and reusable code by separating concerns and avoiding tight coupling
+```python
+# example.py
+
+# define a function that reads data from a file
+def read_data(file_path):
+    with open(file_path, 'r') as file:
+        data = file.read()
+    return data
+
+# define a function that processes the data
+def process_data(data):
+    processed_data = data.upper()
+    return processed_data
+
+# define a function that writes data to a file
+def write_data(file_path, data):
+    with open(file_path, 'w') as file:
+        file.write(data)
+
+# define the main function that ties everything together
+def main(file_path):
+    data = read_data(file_path)
+    processed_data = process_data(data)
+    write_data(file_path, processed_data)
+
+# call the main function
+if __name__ == '__main__':
+    main('example.txt')
+```
+In this example, we have separated the concerns of reading, processing, and writing data into three separate functions. Each function is responsible for a specific task, and none of them depend on each other. This allows us to reuse these functions in other parts of our code without having to worry about how they interact with each other.
+
+The main function ties everything together by calling the read_data, process_data, and write_data functions in the appropriate order. This allows us to easily modify the behavior of the program by changing the implementation of these functions without having to modify the main logic of the program.
+
+## 10. Avoid using magic numbers or hard-coded values in your code
+In programming, "magic numbers" refer to hardcoded numeric values used in code without any explanation or context. These values are often used without being assigned to a named variable or constant, which makes the code difficult to understand and maintain. 
+
+For example, in the code `if x > 5 and x < 10:`, the numbers 5 and 10 are magic numbers because they are used without any explanation or context. A better approach would be to define them as constants or variables with descriptive names, like `LOWER_BOUND = 5` and `UPPER_BOUND = 10`.
+```python
+# Bad code with magic numbers
+def calculate_circle_area(radius):
+    # pi value as a magic number
+    return 3.14159 * radius * radius
+
+
+# Good code without magic numbers
+import math
+
+def calculate_circle_area(radius):
+    return math.pi * radius ** 2
+
+# Or
+def calculate_circle_area(radius):
+    PI = 3.14159
+    return PI * radius ** 2
+```
+In the bad code example, the value of pi is hardcoded as a magic number within the function, which can make it difficult to maintain and update in the future.
+
+In the improved code, we define a constant variable named PI outside the function and use it within the function, making it much easier to read, maintain and update the value of PI if necessary.
+
+## 11. Use version control to keep track of changes and collaborate with other developers
+By using version control, you can easily keep track of changes, collaborate with other developers, and revert to previous versions of your code if necessary.
+
+## 12. Write tests to ensure that your code is correct and behaves as expected
+```python
+import math
+
+def calculate_area(radius):
+    if radius <= 0:
+        raise ValueError("Radius must be positive")
+    area = math.pi * (radius ** 2)
+    return area
+
+def test_calculate_area():
+    assert calculate_area(0) == 0
+    assert calculate_area(1) == math.pi
+    assert calculate_area(2.5) == math.pi * (2.5 ** 2)
+    try:
+        calculate_area(-1)
+    except ValueError as e:
+        assert str(e) == "Radius must be positive"
+```
+In this example, the calculate_area() function takes in a radius as an argument, checks that it is a positive value, calculates the area of the circle using the math.pi constant and returns the result. The test_calculate_area() function tests the output of the calculate_area() function for several different input values and ensures that it returns the expected output.
+
+By writing tests for our code, we can catch bugs and errors early on and ensure that our code behaves correctly and consistently.
+
+## 13. Refactor your code regularly to improve its readability and maintainability
+
 ## 14. Use meaningful and consistent naming conventions for your files and directories.
 ## 15. Use a consistent style guide and adhere to it.
 ## 16. Avoid duplication of code by using functions and modules.
