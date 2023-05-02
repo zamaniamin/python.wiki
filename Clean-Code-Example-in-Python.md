@@ -80,12 +80,51 @@ if (is_positive and is_y_small) or (is_z_five and is_w_not_two) and (is_a_true o
 ```
 By breaking up the conditional into smaller parts and using descriptive variable names, we can make the code more readable and easier to understand
 
-## 6. Avoid deep nesting of code blocks.
+## 6. Avoid deep nesting of code blocks
 ```python
+def calculate_salary(employee):
+    if employee.is_full_time:
+        salary = calculate_full_time_salary(employee)
+    else:
+        if employee.is_contractor:
+            salary = calculate_contractor_salary(employee)
+        else:
+            if employee.is_intern:
+                salary = calculate_intern_salary(employee)
+            else:
+                salary = 0 # no salary if employee type not recognized
+    return salary
 
+# This code has three levels of nesting, which can be hard to read and maintain.
+# Here's a refactored version that avoids deep nesting:
+
+def calculate_salary(employee):
+    salary = 0
+    if employee.is_full_time:
+        salary = calculate_full_time_salary(employee)
+    elif employee.is_contractor:
+        salary = calculate_contractor_salary(employee)
+    elif employee.is_intern:
+        salary = calculate_intern_salary(employee)
+    return salary
+
+# This code uses elif statements to eliminate deep nesting, making it easier to read and maintain.
 ```
 
 ## 7. Use descriptive and well-structured error messages and exception handling.
+```python
+try:
+    num1 = int(input("Enter the first number: "))
+    num2 = int(input("Enter the second number: "))
+    result = num1 / num2
+    print("The result is:", result)
+except ValueError as e:
+    print("Please enter valid integers.")
+except ZeroDivisionError as e:
+    print("Cannot divide by zero.")
+except Exception as e:
+    print("An error occurred:", str(e))
+```
 ## 8. Use consistent and clear naming conventions for classes, functions, and variables.
 ## 9. Write modular and reusable code by separating concerns and avoiding tight coupling.
 ## 10. Avoid using magic numbers or hard-coded values in your code.
