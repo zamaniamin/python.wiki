@@ -494,3 +494,118 @@ jobs:
 
 > In this example, we are setting up continuous integration with GitHub Actions. Whenever a push is made to the `main` branch or a pull request is made against the `main` branch, GitHub Actions will run a series of steps to build and test the code. These steps include setting up the Python environment, installing dependencies, running a linter, and running unit tests. If any of these steps fail, the CI process will fail, and the changes will not be merged into the main codebase.
 
+## 16. What is code review, and why is it essential?
+
+> Answer: Code review is the process of reviewing code changes made by other developers before they are merged into the main codebase. Code review is essential because it can catch bugs and potential issues with the code changes, ensure that the code changes follow best practices and are maintainable, and encourage collaboration and communication among team members.
+
+Example:
+
+```python
+# Example code review checklist
+# https://www.codecademy.com/articles/code-review-checklist
+
+- Does the code follow the style guide?
+- Is the code easy to read and understand?
+- Is the code efficient and performant?
+- Does the code handle errors and edge cases appropriately?
+- Are there any security concerns with the code?
+- Are there any potential issues with the code changes?
+- Does the code have sufficient test coverage?
+- Are the code changes documented appropriately?
+- Are there any dependencies or compatibility issues with the code changes?
+```
+
+> This example shows a code review checklist that can be used to ensure that code changes follow best practices, are maintainable, and are bug-free.
+
+## 17. What is the difference between a bug and a feature request?
+
+> Answer: A bug is a problem with existing functionality that is not working as intended, whereas a feature request is a request for new functionality to be added to the system.
+
+Example:
+
+```python
+# Bug example
+def calculate_total(items):
+    total = 0
+    for item in items:
+        total += item.price
+    return total
+
+# Feature request example
+def calculate_total_with_discount(items, discount):
+    total = 0
+    for item in items:
+        total += item.price
+    total *= (1 - discount)
+    return total
+```
+
+> In this example, the `calculate_total` function has a bug where it is not calculating the total correctly. This is a problem with existing functionality. The `calculate_total_with_discount` function is a feature request to add a new feature that calculates the total with a discount. This is a request for new functionality to be added to the system.
+
+## 18. What is the DRY principle, and why is it essential?
+
+> Answer: The DRY (Don't Repeat Yourself) principle is a programming principle that states that code should not be duplicated. Instead, code should be abstracted and reused. The DRY principle is essential because it can reduce the amount of code that needs to be written, make the code easier to maintain and modify, and reduce the likelihood of bugs.
+
+Example:
+
+```python
+# Without DRY principle
+def calculate_area_of_square(side):
+    area = side * side
+    return area
+
+def calculate_perimeter_of_square(side):
+    perimeter = side * 4
+    return perimeter
+
+# With DRY principle
+def calculate_area_and_perimeter_of_square(side):
+    area = side * side
+    perimeter = side * 4
+    return area, perimeter
+```
+
+> In this example, the first implementation calculates the area and perimeter of a square separately, which results in code duplication. The second implementation uses the DRY principle and calculates both the area and perimeter in a single function, which eliminates code duplication.
+
+## 19. What is the difference between mutable and immutable objects in Python?
+
+> Answer: Mutable objects can be changed after they are created, while immutable objects cannot be changed after they are created. Examples of mutable objects in Python include lists, dictionaries, and sets, while examples of immutable objects include integers, floats, strings, and tuples.
+
+Example:
+
+```python
+# Mutable object example
+my_list = [1, 2, 3]
+my_list.append(4)
+print(my_list) # Output: [1, 2, 3, 4]
+
+# Immutable object example
+my_string = "Hello"
+my_string += " World"
+print(my_string) # Output: "Hello World"
+```
+
+> In this example, the `my_list` variable is a mutable object, so we can append a new element to the list. The `my_string` variable is an immutable object, so we cannot modify the string directly. Instead, we create a new string by concatenating two strings.
+
+## 20. What is the difference between a shallow copy and a deep copy in Python?
+
+> Answer: A shallow copy creates a new object that points to the same memory location as the original object, while a deep copy creates a new object with a new memory location that is a complete copy of the original object.
+
+Example:
+
+```python
+# Shallow copy example
+original_list = [[1, 2], [3, 4]]
+shallow_copy = original_list.copy()
+shallow_copy[0][0] = 5
+print(original_list) # Output: [[5, 2], [3, 4]]
+
+# Deep copy example
+import copy
+original_list = [[1, 2], [3, 4]]
+deep_copy = copy.deepcopy(original_list)
+deep_copy[0][0] = 5
+print(original_list) # Output: [[1, 2], [3, 4]]
+```
+
+> In this example, the `original_list` variable is a list of lists. When we create a shallow copy of the list, the new list points to the same memory location as the original list, so when we modify an element of the new list, the original list is also modified. When we create a deep copy of the list using the `deepcopy` method from the `copy` module, the new list is a complete copy of the original list with a new memory location, so modifying an element of the new list does not affect the original list.
