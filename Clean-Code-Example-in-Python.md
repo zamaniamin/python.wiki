@@ -270,7 +270,7 @@ def get_tax_rate(category):
 ```
 In this example, we have refactored the calculate_price function by extracting the logic for discount and tax rates into separate functions. This makes the code more modular and easier to read, as each function has a clear and specific purpose. Additionally, we have also used meaningful function and variable names to make the code more descriptive.
 
-## 14. Use meaningful and consistent naming conventions for your files and directories.
+## 14. Use meaningful and consistent naming conventions for your files and directories
 Suppose we have a project that involves building a web application using the Flask framework. We can follow these naming conventions:
 
 - Use lowercase letters and separate words with underscores for file names.
@@ -301,11 +301,125 @@ myapp/
 
 By using consistent and meaningful naming conventions, our code is more organized and easier to navigate, which improves its readability and maintainability.
 
-## 15. Use a consistent style guide and adhere to it.
-## 16. Avoid duplication of code by using functions and modules.
-## 17. Use meaningful and descriptive comments to document your code.
-## 18. Use the appropriate data structures and algorithms for the problem at hand.
-## 19. Write code that is easy to read and understand.
+## 15. Use a consistent style guide and adhere to it
+One popular style guide for Python is the PEP 8 style guide. Adhering to this style guide can help make your code more readable and consistent. Here's an example of using PEP 8 style conventions in Python:
+
+```python
+# Use lowercase with underscores for variable names
+first_name = "John"
+last_name = "Doe"
+
+# Use CamelCase for class names
+class Person:
+    def __init__(self, first_name, last_name):
+        self.first_name = first_name
+        self.last_name = last_name
+    
+    # Use lowercase with underscores for function names
+    def get_full_name(self):
+        return f"{self.first_name} {self.last_name}"
+    
+# Use four spaces for indentation and no tabs
+def print_person_info(person):
+    print(f"First Name: {person.first_name}")
+    print(f"Last Name: {person.last_name}")
+    print(f"Full Name: {person.get_full_name()}")
+
+# Use single quotes for string literals
+print('Printing person information:')
+print_person_info(Person(first_name, last_name))
+```
+
+In this example, we use lowercase with underscores for variable names, CamelCase for class names, lowercase with underscores for function names, four spaces for indentation, and single quotes for string literals, all in accordance with the PEP 8 style guide.
+
+
+## 16. Avoid duplication of code by using functions and modules
+
+```python
+# example.py
+import math
+
+def calculate_circle_area(radius):
+    """Calculate the area of a circle."""
+    return math.pi * radius ** 2
+
+def calculate_rectangle_area(length, width):
+    """Calculate the area of a rectangle."""
+    return length * width
+
+def main():
+    # Calculate the area of a circle with a radius of 5
+    circle_area = calculate_circle_area(5)
+    print(f"The area of the circle is {circle_area}")
+
+    # Calculate the area of a rectangle with length 6 and width 4
+    rectangle_area = calculate_rectangle_area(6, 4)
+    print(f"The area of the rectangle is {rectangle_area}")
+
+if __name__ == "__main__":
+    main()
+```
+
+In this example, we define two functions `calculate_circle_area()` and `calculate_rectangle_area()` that calculate the areas of a circle and a rectangle, respectively. We then use these functions in the `main()` function to calculate the areas of a circle with a radius of 5 and a rectangle with a length of 6 and a width of 4. By using functions to encapsulate the calculations, we avoid duplicating the code for the area calculations, which makes the code more maintainable and easier to read.
+
+## 17. Use meaningful and descriptive comments to document your code
+
+Bad code:
+
+```python
+# Define a function to calculate the sum of two numbers
+def sum_numbers(x, y):
+    # Add the numbers and return the result
+    return x + y
+
+# Check if a number is positive or negative
+def check_sign(num):
+    # If the number is greater than or equal to zero, it is positive
+    if num >= 0:
+        return "Positive"
+    # Otherwise, it is negative
+    else:
+        return "Negative"
+```
+
+In this example, the comments are not very helpful and do not provide any additional information beyond what is already evident in the code.
+
+Refactored code:
+
+```python
+def calculate_sum(x, y):
+    """
+    Calculates the sum of two numbers.
+
+    Args:
+    x (int): The first number.
+    y (int): The second number.
+
+    Returns:
+    int: The sum of the two numbers.
+    """
+    return x + y
+
+def check_sign(num):
+    """
+    Determines if a number is positive or negative.
+
+    Args:
+    num (int): The number to be checked.
+
+    Returns:
+    str: 'Positive' if the number is greater than or equal to zero, 'Negative' otherwise.
+    """
+    if num >= 0:
+        return "Positive"
+    else:
+        return "Negative"
+```
+
+In this refactored example, the comments provide clear and concise information about what each function does, the arguments it takes, and what it returns. The comments follow the PEP 8 style guide for documentation, making the code more readable and easier to understand.
+
+## 18. Use the appropriate data structures and algorithms for the problem at hand
+## 19. Write code that is easy to read and understand
 ## 20. Keep your code simple and concise, and avoid unnecessary complexity
 
 
