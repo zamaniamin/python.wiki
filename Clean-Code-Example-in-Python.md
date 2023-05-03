@@ -419,8 +419,91 @@ def check_sign(num):
 In this refactored example, the comments provide clear and concise information about what each function does, the arguments it takes, and what it returns. The comments follow the PEP 8 style guide for documentation, making the code more readable and easier to understand.
 
 ## 18. Use the appropriate data structures and algorithms for the problem at hand
+Using appropriate data structures and algorithms can significantly improve the performance of your code. Here's an example of using the appropriate data structure and algorithm to solve a problem:
+
+Let's say we have a list of integers and we want to find the maximum number in the list. One way to do this is by using a for loop to iterate through the list and keep track of the maximum number seen so far. However, this approach has a time complexity of O(n), where n is the length of the list.
+
+A more efficient approach would be to use the built-in `max()` function, which has a time complexity of O(nlogn) in the worst case. Here's an example:
+
+```python
+# Bad code
+numbers = [1, 5, 2, 8, 3]
+max_num = 0
+for num in numbers:
+    if num > max_num:
+        max_num = num
+print(max_num)
+
+# Good code
+numbers = [1, 5, 2, 8, 3]
+max_num = max(numbers)
+print(max_num)
+```
+
+In the bad code example, we are using a for loop to iterate through the list and keep track of the maximum number seen so far. This code works correctly, but it's not the most efficient way to solve the problem.
+
+In the good code example, we're using the built-in `max()` function to find the maximum number in the list. This code is more concise and easier to read, and it has better performance than the previous example, especially for larger lists.
+
 ## 19. Write code that is easy to read and understand
+
+```python
+# This program calculates the average of a list of numbers
+
+def calculate_average(numbers):
+    """
+    Calculates the average of a list of numbers.
+
+    Args:
+        numbers: A list of numbers.
+
+    Returns:
+        The average of the list of numbers.
+    """
+
+    if not numbers:
+        raise ValueError("Cannot calculate average of an empty list")
+
+    total = sum(numbers)
+    average = total / len(numbers)
+
+    return average
+
+
+# Example usage
+numbers = [2, 4, 6, 8, 10]
+average = calculate_average(numbers)
+print(f"The average of {numbers} is {average}")
+```
+
+In this example, the code is easy to read and understand because:
+
+- The function `calculate_average` is named descriptively and the input arguments and return value are well-defined in the function's docstring.
+- The code inside the function is easy to follow and understand, with clear and concise variable names.
+- The program includes a clear error message if an empty list is passed as an argument.
+- The example usage at the end of the code demonstrates how to use the function and includes a descriptive print statement to output the results.
+
+Overall, the code is easy to read and understand because it uses clear and consistent naming conventions, includes helpful comments, and follows best practices for code structure and organization.
+
 ## 20. Keep your code simple and concise, and avoid unnecessary complexity
+An example of how to keep code simple and concise by using list comprehensions in Python:
+
+```python
+# Bad code
+def square_numbers(nums):
+    result = []
+    for num in nums:
+        square = num ** 2
+        result.append(square)
+    return result
+
+# Good code
+def square_numbers(nums):
+    return [num ** 2 for num in nums]
+```
+
+In the bad code example, we are using a for loop to iterate through the list of numbers, create a new variable to store the square of each number, and then append that variable to a new list. This code is longer and more complex than necessary.
+
+In the good code example, we are using a list comprehension to achieve the same result in a more concise way. The code is easier to read and understand because we can see at a glance what it is doing.
 
 
 ## 21. Write unit tests for your code to ensure it works as expected and catch bugs early
