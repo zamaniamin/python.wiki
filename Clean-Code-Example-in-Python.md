@@ -232,8 +232,75 @@ In this example, the calculate_area() function takes in a radius as an argument,
 By writing tests for our code, we can catch bugs and errors early on and ensure that our code behaves correctly and consistently.
 
 ## 13. Refactor your code regularly to improve its readability and maintainability
+```python
+# Before refactoring:
+def calculate_price(product, quantity):
+    discount_rate = 0.1 if quantity > 10 else 0.05
+    price = product.price * quantity
+    if product.category == "electronics":
+        tax_rate = 0.15
+    elif product.category == "clothing":
+        tax_rate = 0.08
+    else:
+        tax_rate = 0.1
+    total_price = (price - (price * discount_rate)) * (1 + tax_rate)
+    return total_price
+
+# After refactoring:
+def calculate_price(product, quantity):
+    discount_rate = get_discount_rate(quantity)
+    tax_rate = get_tax_rate(product.category)
+    price = product.price * quantity
+    total_price = (price - (price * discount_rate)) * (1 + tax_rate)
+    return total_price
+
+def get_discount_rate(quantity):
+    if quantity > 10:
+        return 0.1
+    else:
+        return 0.05
+
+def get_tax_rate(category):
+    if category == "electronics":
+        return 0.15
+    elif category == "clothing":
+        return 0.08
+    else:
+        return 0.1
+```
+In this example, we have refactored the calculate_price function by extracting the logic for discount and tax rates into separate functions. This makes the code more modular and easier to read, as each function has a clear and specific purpose. Additionally, we have also used meaningful function and variable names to make the code more descriptive.
 
 ## 14. Use meaningful and consistent naming conventions for your files and directories.
+Suppose we have a project that involves building a web application using the Flask framework. We can follow these naming conventions:
+
+- Use lowercase letters and separate words with underscores for file names.
+- Use a consistent naming convention for module files, such as `app.py`, `config.py`, `utils.py`, etc.
+- Use a consistent naming convention for templates, such as `base.html`, `index.html`, `login.html`, etc.
+- Use a consistent naming convention for static assets, such as `style.css`, `script.js`, `logo.png`, etc.
+- Organize files and directories in a logical and consistent way, such as separating templates and static assets into separate directories.
+
+Here's an example directory structure:
+
+```python
+myapp/
+    app.py
+    config.py
+    utils.py
+    templates/
+        base.html
+        index.html
+        login.html
+    static/
+        css/
+            style.css
+        js/
+            script.js
+        img/
+            logo.png
+```
+
+By using consistent and meaningful naming conventions, our code is more organized and easier to navigate, which improves its readability and maintainability.
+
 ## 15. Use a consistent style guide and adhere to it.
 ## 16. Avoid duplication of code by using functions and modules.
 ## 17. Use meaningful and descriptive comments to document your code.
