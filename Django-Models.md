@@ -125,7 +125,7 @@ The `default` parameter in a Django model field is used to specify a default val
 
 For example, consider a `Person` model with a `birthdate` field:
 
-```
+```python
 class Person(models.Model):
     name = models.CharField(max_length=100)
     birthdate = models.DateField(default=datetime.date.today)
