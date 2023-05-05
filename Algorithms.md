@@ -370,7 +370,7 @@ Another way to think about it is that in a directed graph, each edge has a sourc
 ## 19. How do you implement Dijkstra's algorithm for finding the shortest path in a graph in Python?
 Here's an implementation of Dijkstra's algorithm in Python:
 
-```
+```python
 import heapq
 
 def dijkstra(graph, start):
