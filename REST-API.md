@@ -253,3 +253,66 @@ DNS (Domain Name System) - used for translating human-readable domain names into
 An API Gateway is a server that acts as a single entry point for clients (such as mobile devices or web browsers) to access multiple backend services or APIs (Application Programming Interfaces). The API Gateway acts as an intermediary between the client and the backend services, routing requests from the client to the appropriate service, and then returning the response from the service back to the client.
 
 API Gateways are often used in microservices architectures to provide a centralized point of access to multiple services, making it easier to manage and monitor the APIs. They can also provide additional functionality such as caching, rate limiting, authentication, and authorization, as well as handling tasks such as load balancing and service discovery.
+
+## 21. HTTP/1.1 vs HTTP/2 vs HTTP/3
+HTTP (Hypertext Transfer Protocol) is a protocol used for communication between a client and a server over the internet. There are three versions of HTTP: HTTP/1, HTTP/2, and HTTP/3. Here are some key differences between them:
+
+`HTTP/1`:
+- Uses a single request/response at a time
+- Requires a new connection to be established for each request
+- Has limited support for server push
+- Has no built-in support for request or response prioritization
+- Has no built-in support for header compression
+
+`HTTP/2`:
+- Allows multiple requests/responses to be sent concurrently on a single connection, improving performance
+- Introduces server push, which allows the server to send additional resources to the client before they are requested
+- Introduces request and response prioritization, which allows the client and server to prioritize certain requests and responses over others
+- Introduces header compression, which reduces the amount of data sent over the network
+
+`HTTP/3`:
+- Based on UDP (User Datagram Protocol), unlike HTTP/1 and HTTP/2 which are based on TCP (Transmission Control Protocol)
+- Uses QUIC (Quick UDP Internet Connections) as its underlying transport protocol
+- Provides enhanced security and performance over HTTP/2, particularly in unreliable network conditions
+
+Overall, HTTP/2 and HTTP/3 offer significant improvements over HTTP/1 in terms of performance and features, and HTTP/3 is expected to become more widely adopted in the coming years.
+
+## 22. What is swagger?
+Swagger is an open-source toolset that is used to design, build, document, and consume RESTful web services. It provides a user-friendly interface for developers to interact with RESTful APIs and also allows for automated testing and client code generation. 
+
+Swagger provides a standardized format called OpenAPI Specification, which is used to describe the API's structure and functionality. It includes details such as the available endpoints, parameters, expected responses, and error messages. This documentation can be used by developers, testers, and other stakeholders to understand the API and how to use it. 
+
+Swagger also includes tools to generate client libraries in a variety of programming languages, making it easier for developers to consume the API in their applications. Overall, Swagger is a popular tool for building and consuming RESTful APIs, and it has been widely adopted by developers and organizations around the world.
+
+## 23. What is swagger?
+OpenAPI, formerly known as Swagger, is an open-source specification for building and documenting RESTful web services. It provides a standardized way to describe the structure of an API and the available endpoints, as well as the expected requests and responses. OpenAPI allows developers to generate interactive documentation, client libraries, and server stubs based on the API definition. It supports a variety of programming languages and frameworks, making it easy to integrate with existing applications. OpenAPI is widely used in the industry for API development and documentation.
+
+## 24. What is TLS?
+TLS (Transport Layer Security) is a cryptographic protocol used to provide secure communication over a network. It is the successor to SSL (Secure Sockets Layer) and is commonly used to secure web traffic, email, instant messaging, and other types of network communication. 
+
+TLS works by encrypting the data being sent between two systems, so that it cannot be read by anyone who intercepts the traffic. It also provides mechanisms for verifying the identity of the parties involved in the communication, to prevent man-in-the-middle attacks and other security threats. TLS uses a combination of symmetric and asymmetric encryption algorithms to achieve its security goals. 
+
+In the context of web applications, TLS is commonly used to secure communication between a client's web browser and a web server, by encrypting the HTTP traffic using the HTTPS (HTTP Secure) protocol. This helps to protect sensitive user data such as login credentials, payment information, and other private data from interception and unauthorized access.
+
+## 25. What is SSL?
+SSL (Secure Sockets Layer) is a security protocol used for establishing an encrypted connection between a web server and a web browser. It was developed by Netscape in the mid-1990s and is now considered obsolete, having been replaced by its successor, TLS (Transport Layer Security).
+
+SSL uses a combination of asymmetric and symmetric encryption to ensure the confidentiality, integrity, and authenticity of data transmitted over the internet. When a web browser attempts to connect to a secure website using SSL, the server sends its SSL certificate to the browser, which contains the server's public key. The browser uses this key to encrypt a randomly generated symmetric key, which is then sent to the server. The server uses its private key to decrypt the symmetric key, and both the server and the browser use this key to encrypt and decrypt subsequent data.
+
+While SSL is no longer considered a secure protocol, the term "SSL" is still often used interchangeably with "TLS" to refer to the more modern protocol.
+
+## 26. What is TCP hand shake?
+TCP handshake, also known as a three-way handshake or SYN-SYN-ACK handshake, is a process that establishes a connection between two networked devices using the Transmission Control Protocol (TCP).
+
+When a client attempts to establish a TCP connection with a server, the following steps occur during the handshake:
+
+1. The client sends a SYN (synchronize) packet to the server with a random sequence number, and its initial value of the client's window size.
+2. The server receives the SYN packet and replies with a SYN-ACK (synchronize-acknowledgement) packet. The server sends a random sequence number that is used as an acknowledgment number for the SYN packet, and its own initial window size.
+3. The client receives the SYN-ACK packet, verifies the sequence number, and sends an ACK (acknowledgement) packet back to the server with the server's sequence number incremented by 1.
+
+Once the three-way handshake is complete, the connection is established and data can be transmitted between the client and server.
+
+## 27. What is SYN (synchronize) packet?
+In the TCP/IP protocol, SYN (synchronize) packet is the first packet that is sent from the client to initiate a connection with the server. It is also known as a SYN packet because it has the SYN flag set in the packet header. The SYN packet is the start of the three-way handshake process that is used to establish a reliable connection between the client and the server. 
+
+In the SYN packet, the client sends a request to the server to synchronize the sequence numbers for the data exchange. The SYN packet contains the initial sequence number (ISN) that is used for this synchronization. The server responds with a SYN-ACK (synchronize-acknowledge) packet that contains its own initial sequence number and acknowledges the receipt of the client's SYN packet. Finally, the client sends an ACK (acknowledge) packet to the server, which completes the three-way handshake and establishes a reliable connection for the data exchange.
