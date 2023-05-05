@@ -27,6 +27,15 @@ The key principles of REST (Representational State Transfer) include:
 By following these principles, RESTful APIs provide a simple and consistent way for clients to interact with a server, allowing for easy integration with a wide range of platforms and programming languages.
 
 ## 3. What are the HTTP methods used in RESTful web services?
+There are several HTTP methods that are commonly used in RESTful web services. The most common ones are:
+
+1. GET - retrieves a resource or a collection of resources
+2. POST - creates a new resource or adds a new member to a collection
+3. PUT - updates an existing resource or replaces it with a new one
+4. PATCH - updates a resource partially
+5. DELETE - deletes a resource
+
+These HTTP methods correspond to the CRUD (Create, Read, Update, Delete) operations that can be performed on resources in a RESTful web service.
 
 ## 4. What is the difference between PUT and POST methods?
 In RESTful API, both PUT and POST methods are used to submit data to a server, but they have different purposes and use cases.
