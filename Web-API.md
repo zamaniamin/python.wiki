@@ -1,3 +1,15 @@
+# When and for what purpose do we use Web API?
+Web API (Application Programming Interface) is used for creating and exposing a set of endpoints or URLs through which client applications can interact with a web application or service. It enables the exchange of data between two different applications over the internet, using HTTP(S) as the communication protocol. 
+
+Web APIs can be used for a variety of purposes, such as:
+
+1. Integrating different systems: Web APIs allow applications to share data and functionality, making it easier to integrate different systems and services.
+2. Building web and mobile applications: Web APIs are commonly used to build web and mobile applications, allowing developers to access and use data from other applications or services.
+3. Automating workflows: Web APIs can be used to automate workflows and processes, making it easier to manage and analyze data.
+4. Creating mashups: Web APIs can be used to create mashups, which combine data and functionality from multiple sources to create new applications or services. 
+
+Overall, web APIs are an important tool for building and integrating applications and services in today's interconnected digital world.
+
 ## 1. What is a web API?
 A web API, or web application programming interface, is a set of protocols and standards for accessing and manipulating data and resources over the internet. It allows different software applications to communicate with each other through a common interface, enabling developers to integrate different systems, services, and platforms. Web APIs are commonly used in web and mobile applications to retrieve, store, and modify data from remote servers, and to perform various operations and actions, such as authentication, validation, and data processing.
 
