@@ -1,3 +1,5 @@
+# When and for what purpose do we use serialization in Django Rest Framework?
+
 ## 1. What is serialization in Django Rest Framework?
 Serialization in Django Rest Framework is the process of converting complex data types, such as Django model instances, into simple data types, such as Python's built-in data types like lists, dictionaries, and strings, that can be easily rendered into different formats, such as JSON, XML, or YAML. This allows the data to be easily transmitted over the internet and consumed by different applications.
 
