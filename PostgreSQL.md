@@ -415,3 +415,6 @@ There are several ways to monitor the performance of a PostgreSQL database. Here
 6. Performance monitoring tools: There are several third-party tools that can be used to monitor the performance of a PostgreSQL database, including pgAdmin, Nagios, and Zabbix.
 
 By monitoring the performance of a PostgreSQL database, you can identify and diagnose performance issues, optimize queries and indexes, and improve the overall performance of the database.
+
+## 21. Why PostgreSQL is more popular in Django?
+PostgreSQL is often considered more popular in Django due to its advanced features, reliability, and ability to handle large amounts of data efficiently. Additionally, PostgreSQL supports advanced data types, indexing options, and query optimization techniques that make it well-suited for web applications. In contrast, MySQL has a simpler data model and is often preferred for smaller projects or those that require more flexible schema designs. However, both databases can be used effectively with Django, and the choice ultimately depends on the specific requirements and preferences of the project.
