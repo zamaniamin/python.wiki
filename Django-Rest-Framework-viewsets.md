@@ -1,3 +1,11 @@
+# When and for what purpose do we use ViewSets in Django Rest Framework?
+In Django REST framework, viewsets are a way to group related views into a single class based on the actions they perform on a model or a set of data. They provide a simple way to define the CRUD (Create, Read, Update, Delete) operations for a model or set of data. 
+
+Viewsets are commonly used in REST APIs to create a consistent interface for managing resources. They can handle complex serialization, deserialization, and validation logic, and can also provide authentication and permission checks. 
+
+Viewsets are particularly useful when working with related models, as they can provide a way to handle the different types of relationships between them. For example, you might have a viewset that handles the creation and retrieval of a user's orders, which would involve querying the order model and the user model. 
+
+Viewsets can also be used to define custom actions on a model or a set of data, such as sending a notification or performing a calculation. This provides a way to add custom functionality to an API without having to create a new endpoint.
 ## 1. What is a viewset in Django Rest Framework?
 A ViewSet in Django Rest Framework is a class that defines the CRUD (Create, Read, Update, and Delete) operations for a particular model or a group of related models. It provides an easy and consistent way to handle common API operations, allowing you to define how URLs should be mapped to different actions in a single place. ViewSets can be used with routers to automatically generate URL patterns, reducing the amount of boilerplate code required to set up an API endpoint.
 
