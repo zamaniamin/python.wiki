@@ -1,3 +1,17 @@
+# When and for what purpose do we use Celery?
+Celery is commonly used in distributed systems and web applications to handle background or asynchronous tasks. It allows developers to offload time-consuming or resource-intensive operations from the main application to worker processes running in the background. Celery can be used for a variety of purposes, such as:
+
+1. Sending emails or notifications asynchronously.
+2. Generating reports or processing large amounts of data.
+3. Indexing or searching data.
+4. Performing periodic tasks or scheduled jobs.
+5. Handling long-running or continuous tasks.
+6. Integrating with external services or APIs.
+7. Processing and transforming data in real-time.
+8. Implementing workflows or pipelines for data processing.
+
+In summary, Celery is a powerful tool for building scalable and efficient systems that can handle complex tasks asynchronously.
+
 ## 1. What is Celery, and how does it work?
 Celery is a distributed task queue system for asynchronous processing of tasks or jobs. It allows you to run time-consuming or resource-intensive tasks in the background, without affecting the performance of your main application. Celery works by having a central task queue, where tasks are added and processed by worker processes that can run on multiple machines.
 
