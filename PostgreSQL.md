@@ -1,3 +1,18 @@
+# When and for what purpose do we use PostgreSQL?
+PostgreSQL is a popular open-source relational database management system used for a variety of purposes, including:
+
+1. Web applications: PostgreSQL is commonly used for web applications that require a high degree of reliability, scalability, and performance. It supports a wide range of data types, including structured, semi-structured, and unstructured data, making it suitable for a wide range of applications.
+
+2. Geospatial applications: PostgreSQL provides robust support for geospatial data and can store, manage, and analyze spatial data such as maps, geolocation data, and other location-based data.
+
+3. Data warehousing: PostgreSQL is well-suited for data warehousing, which involves storing large volumes of data from multiple sources and then analyzing that data to extract insights and trends. PostgreSQL's support for complex data types and its ability to handle large data sets make it ideal for this purpose.
+
+4. Scientific applications: PostgreSQL is used in many scientific applications for storing and analyzing data, including astronomy, genetics, and physics. Its support for complex data types and arrays make it well-suited for scientific data.
+
+5. Financial applications: PostgreSQL is commonly used in financial applications such as trading systems, risk management, and fraud detection. Its reliability, scalability, and transactional integrity make it an ideal choice for these applications.
+
+Overall, PostgreSQL is a versatile and powerful database system that can be used for a wide range of applications. Its flexibility, reliability, and scalability make it a popular choice for developers and businesses alike.
+
 ## 1. What is PostgreSQL, and what are its features?
 PostgreSQL is a popular open-source relational database management system (RDBMS). It was originally developed at the University of California, Berkeley, in the 1980s and has since become one of the most advanced and powerful database management systems available.
 
