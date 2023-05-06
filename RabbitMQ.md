@@ -1,3 +1,17 @@
+# When and for what purpose do we use RabbitMQ ?
+We use RabbitMQ as a message broker or message-oriented middleware to enable communication between different applications or services in a distributed system. It is particularly useful in scenarios where multiple systems or components need to exchange data or messages asynchronously and reliably. RabbitMQ provides a flexible and scalable messaging platform that can handle different messaging patterns and protocols, including point-to-point, publish/subscribe, request/response, and routing. Some common use cases for RabbitMQ include:
+
+1. Microservices architecture
+2. Real-time data processing
+3. Distributed computing and parallel processing
+4. Event-driven systems and workflows
+5. Task scheduling and background processing
+6. Cloud-native applications and services
+7. IoT and sensor networks
+8. Chat and messaging applications
+9. Financial transactions and trading systems
+10. Enterprise application integration.
+
 ## 1. What is RabbitMQ, and what are its main features?
 RabbitMQ is an open-source message broker software that facilitates communication between distributed systems. It implements Advanced Message Queuing Protocol (AMQP) and can be used with various programming languages, including Python. Some of the main features of RabbitMQ are:
 
