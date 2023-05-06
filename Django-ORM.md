@@ -1,4 +1,17 @@
-Here are some popular Django ORM interview questions:
+# When and for what purpose do we use Django ORM?
+Django ORM (Object-Relational Mapping) is a component of the Django web framework that allows developers to interact with relational databases through Python code instead of SQL queries. It provides a high-level, intuitive, and Pythonic API for working with databases, which can simplify and speed up the development of web applications. 
+
+Django ORM can be used for a variety of purposes, such as:
+
+1. Data modeling: Developers can define data models in Python code using Django ORM's built-in model classes, which map to tables in the database. The model classes provide a high-level API for creating, reading, updating, and deleting records in the database, and support relationships between tables, such as one-to-one, one-to-many, and many-to-many relationships.
+
+2. Querying data: Developers can use Django ORM's query API to retrieve data from the database using Python code. The query API provides a wide range of methods for filtering, ordering, grouping, and aggregating data, and supports complex queries using Q objects and annotations.
+
+3. Database migrations: Developers can use Django ORM's migration framework to manage changes to the database schema over time. The migration framework generates SQL code to apply changes to the database schema based on changes made to the data models in Python code.
+
+4. Database administration: Django ORM includes a built-in admin site that provides a web-based interface for managing data in the database. The admin site allows developers to create, read, update, and delete records in the database, and provides tools for searching and filtering data.
+
+Overall, Django ORM is a powerful and flexible tool that can simplify and speed up the development of database-driven web applications, and can help developers avoid common pitfalls and errors associated with manual SQL queries.
 
 ## 1. What is Django ORM?
 Django ORM is a database access layer that allows you to interact with relational databases using Python objects instead of SQL statements.
