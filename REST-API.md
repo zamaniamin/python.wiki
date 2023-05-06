@@ -1,5 +1,17 @@
-Here are some popular interview questions related to REST API:
+# When and for what purpose do we use REST API?
+REST API (Representational State Transfer Application Programming Interface) is a type of web service that uses HTTP requests to perform various operations on data. REST APIs are used to build web and mobile applications that communicate with a server-side database. 
 
+REST APIs are commonly used for the following purposes:
+
+1. Building Web Applications: REST APIs allow web applications to interact with server-side databases by performing CRUD (Create, Read, Update, Delete) operations. This enables web applications to store and retrieve data from databases, and perform various other operations on the data.
+
+2. Building Mobile Applications: REST APIs are used to build mobile applications that communicate with server-side databases. Mobile applications can use REST APIs to perform CRUD operations, authenticate users, and perform various other operations.
+
+3. Integrating Systems: REST APIs can be used to integrate different systems by allowing them to communicate with each other. For example, a payment gateway can use a REST API to communicate with an e-commerce website to process payments.
+
+4. Building Microservices: REST APIs are commonly used to build microservices that perform specific tasks. Each microservice can have its own REST API that can be accessed by other services or applications.
+
+5. Building IoT Applications: REST APIs are used to build IoT (Internet of Things) applications that allow devices to communicate with each other. Devices can use REST APIs to exchange data and perform various operations.
 ## 1. What is REST API and how does it work?
 REST API stands for Representational State Transfer Application Programming Interface. It is an architectural style for designing web services that are lightweight, scalable, and maintainable. RESTful web services use HTTP protocol to communicate between client and server and operate on resources using standard HTTP methods such as GET, POST, PUT, DELETE, etc.
 
