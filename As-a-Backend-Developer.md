@@ -41,7 +41,7 @@ Overall, having a solid understanding of network concepts and protocols will hel
 
 Overall, as a backend developer, you should have a strong foundation in Python and be able to leverage the language and its libraries to build robust and scalable applications.
 
-As a web API developer, Here are some things that every web API developer should know:
+## As a web API developer, Here are some things that every web API developer should know:
 
 1. `HTTP Protocol`: A web API developer should have a good understanding of the HTTP protocol, including the request and response cycle, status codes, headers, and methods.
 
