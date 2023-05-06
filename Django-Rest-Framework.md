@@ -1,3 +1,13 @@
+# When and for what purpose do we use Django Rest Framework?
+Django REST Framework (DRF) is a powerful and flexible toolkit for building Web APIs in Python. It is built on top of the Django web framework and provides a set of components that help you build APIs quickly and easily. Here are some scenarios where you might use DRF:
+
+1. Building a web application that requires an API for mobile or front-end clients to access data and functionality.
+2. Creating an API for a mobile application that requires user authentication and authorization.
+3. Building a microservices architecture where different parts of the application communicate with each other using APIs.
+4. Developing a web service that needs to be consumed by external partners or third-party applications.
+5. Building a RESTful API for an IoT device or embedded system.
+
+In general, DRF is useful in any scenario where you need to build a web API quickly and efficiently using Python and Django.
 ## 1. What is Django Rest Framework?
 Django Rest Framework (DRF) is a powerful and flexible toolkit that enables developers to build web APIs quickly and easily using the Django framework. It provides a set of tools and utilities that allow developers to define API endpoints, serialize and deserialize data, handle requests and responses, and much more. DRF is widely used in the industry for building robust and scalable APIs for web and mobile applications.
 
