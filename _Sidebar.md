@@ -46,6 +46,7 @@
 * ### Django Rest Framework
 * ### Git
 * ### Docker
+* ### [As a Backend developer](https://github.com/zamaniamin/python-family/wiki/As-a-Backend-Developer)
 * ### Interview Questions
   + [Python Syntax](https://github.com/zamaniamin/python-family/wiki/Python-Syntax)
   + [Python OOP](https://github.com/zamaniamin/python-family/wiki/Python-OOP)
@@ -55,7 +56,9 @@
   + [Data Structures](https://github.com/zamaniamin/python-family/wiki/Data-Structures)
   + [Algorithms ](https://github.com/zamaniamin/python-family/wiki/Algorithms)
   + [Database](https://github.com/zamaniamin/python-family/wiki/SQL-and-NoSQL)
+  + [PostgreSQL](https://github.com/zamaniamin/python-family/wiki/PostgreSQL)
   + [Unit testing](https://github.com/zamaniamin/python-family/wiki/Unit-testing)
+  + [Web API](https://github.com/zamaniamin/python-family/wiki/Web-API)
   + [REST API](https://github.com/zamaniamin/python-family/wiki/REST-API)
   + [Django](https://github.com/zamaniamin/python-family/wiki/Django)
   + [Django Advance](https://github.com/zamaniamin/python-family/wiki/Django-Advance)
