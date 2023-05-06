@@ -21,6 +21,15 @@
 ## Clean Code
   + [Clean Code Book](https://github.com/zamaniamin/python-family/wiki/Clean-Code-Book)
   + [Clean Code Example in Python](https://github.com/zamaniamin/python-family/wiki/Clean-Code-Example-in-Python)
+## Algorithms
+  + [Introduction](https://github.com/zamaniamin/python-family/wiki/Algorithms-Introduction)
+  + [Sorting Algorithms]()
+  + [Search Algorithms]()
+  + [Regular Expressions]()
+  + [Graph Algorithms]()
+  + [Machine Learning Algorithms]()
+  + [Encryption Algorithms]()
+  + [Compression Algorithms]()
 ## pip
   + [pip Commands](https://github.com/zamaniamin/python-family/wiki/pip-Commands)
 ## Django
@@ -57,9 +66,13 @@
   + [Algorithms ](https://github.com/zamaniamin/python-family/wiki/Algorithms)
   + [Database](https://github.com/zamaniamin/python-family/wiki/SQL-and-NoSQL)
   + [PostgreSQL](https://github.com/zamaniamin/python-family/wiki/PostgreSQL)
+  + [Redis](https://github.com/zamaniamin/python-family/wiki/Redis)
+  + [Celery](https://github.com/zamaniamin/python-family/wiki/Celery)
+  + [RabbitMQ](https://github.com/zamaniamin/python-family/wiki/RabbitMQ)
   + [Unit testing](https://github.com/zamaniamin/python-family/wiki/Unit-testing)
   + [Web API](https://github.com/zamaniamin/python-family/wiki/Web-API)
   + [REST API](https://github.com/zamaniamin/python-family/wiki/REST-API)
+  + [API documentation](https://github.com/zamaniamin/python-family/wiki/API-documentation)
   + [Django](https://github.com/zamaniamin/python-family/wiki/Django)
   + [Django Advance](https://github.com/zamaniamin/python-family/wiki/Django-Advance)
   + [Django ORM](https://github.com/zamaniamin/python-family/wiki/Django-ORM)
