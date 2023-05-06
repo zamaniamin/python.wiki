@@ -1,3 +1,16 @@
+# When and for what purpose do we use Redis?
+Redis is used as a fast, in-memory data store that can be used for a wide range of purposes, such as:
+
+1. Caching frequently used data to reduce the load on a database or other backend systems
+2. Storing session data for web applications
+3. Storing and retrieving real-time data such as analytics or user behavior information
+4. Implementing message queues and other forms of inter-process communication
+5. Storing metadata or indexes for search engines
+6. Implementing leaderboards or ranking systems for games or other applications
+7. Implementing distributed locks and other synchronization primitives for coordinating distributed systems
+
+Overall, Redis is a versatile data store that can be used in a variety of contexts where fast, reliable data access is needed.
+
 ## 1. What is Redis, and how is it used?
 Redis is an open-source, in-memory data structure store that is often used as a database, cache, and message broker. It is a key-value store that supports a variety of data structures, including strings, hashes, sets, lists, and more. Redis is designed to be fast, scalable, and reliable, with support for high availability and automatic failover.
 
