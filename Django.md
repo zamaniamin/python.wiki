@@ -1,5 +1,19 @@
-Here are 20 popular Django interview questions:
+# When and for what purpose do we use Django?
+Django is a powerful web framework for building web applications using the Python programming language. It is designed to help developers build web applications quickly and efficiently, with a focus on scalability, reusability, and maintainability.
 
+Django is used for a wide range of web development tasks, including:
+
+1. Building database-driven web applications: Django comes with an ORM (Object-Relational Mapper) that makes it easy to work with databases. This allows developers to build complex, data-driven applications with ease.
+
+2. Rapid prototyping: Django's built-in admin interface allows developers to quickly create a web interface for managing data in their application. This makes it easy to prototype new ideas and experiment with different data models.
+
+3. Building RESTful APIs: Django provides powerful tools for building APIs that can be consumed by other applications or services. This makes it easy to build a backend for a mobile app or a web service.
+
+4. Building content management systems: Django comes with built-in tools for managing content, making it a popular choice for building blogs, news sites, and other content-driven websites.
+
+5. Building e-commerce sites: Django's flexible architecture makes it easy to build e-commerce sites with complex workflows and payment processing.
+
+Overall, Django is a versatile framework that can be used for a wide range of web development tasks. Its focus on best practices, security, and maintainability make it a popular choice for building large-scale web applications.
 ## 1. What is Django?
 Django is a high-level web framework written in Python that enables the rapid development of secure and maintainable websites and web applications. It follows the Model-View-Controller (MVC) architectural pattern and encourages the use of reusable code by providing a rich set of libraries and tools. Django is known for its "batteries included" philosophy, which means that it includes everything needed to build a web application, such as authentication, URL routing, template rendering, and database migrations.
 
