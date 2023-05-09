@@ -1,4 +1,4 @@
-# Is better write `validation` in Views or Serializers?
+## Is better write `validation` in Views or Serializers?
 In general, it's better to write validation in serializers rather than views. 
 
 Serializers are responsible for validating and deserializing input data, whereas views are responsible for handling HTTP requests and returning HTTP responses. By putting validation logic in the serializers, you keep the validation concerns separate from the view concerns. This makes the code more modular and easier to maintain.
