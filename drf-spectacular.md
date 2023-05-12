@@ -1,4 +1,15 @@
+# Usage
+
+drf-spectacular works pretty well out of the box. You might also want to set some metadata for your API. Just create a `SPECTACULAR_SETTINGS` dictionary in your `settings.py` and override the defaults. Have a look at the [available settings](https://drf-spectacular.readthedocs.io/en/latest/settings.html).
+
+The toy examples do not cover your cases? No problem, you can heavily customize how your schema will be rendered.
+
 # Customization by using `@extend_schema`
+Most customization cases should be covered by the `extend_schema` decorator. We usually get pretty far with specifying `OpenApiParameter` and splitting request/response serializers, but the sky is the limit.
+
+
+
+
 ```python
 from drf_spectacular.utils import extend_schema, OpenApiParameter, OpenApiExample
 from drf_spectacular.types import OpenApiTypes
