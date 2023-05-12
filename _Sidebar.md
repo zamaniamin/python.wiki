@@ -30,7 +30,16 @@
   + [Machine Learning Algorithms](https://github.com/zamaniamin/python-family/wiki/Machine-Learning-Algorithms)
   + [Encryption Algorithms](https://github.com/zamaniamin/python-family/wiki/Encryption-Algorithms)
   + [Compression Algorithms](https://github.com/zamaniamin/python-family/wiki/Compression-Algorithms)
-## [API](https://github.com/zamaniamin/python-family/wiki/API)
+## API
+  + [Introduction](https://github.com/zamaniamin/python-family/wiki/API)
+  + [API development](https://github.com/zamaniamin/python-family/wiki/API-development)
+  + [API architecture]()
+  + [lifecycle of APIs]()
+  + [API Designing]()
+  + [Implementing APIs]()
+  + [Defining the API specification]()
+  + [API Testing Tools]()
+  + [API documentation]()
 ## pip
   + [pip Commands](https://github.com/zamaniamin/python-family/wiki/pip-Commands)
 ## Django
@@ -54,6 +63,8 @@
   + [Flash messages](https://github.com/zamaniamin/python-family/wiki/Flash-messages)
   + [Seed](https://github.com/zamaniamin/python-family/wiki/Seed)
 ## Django Rest Framework
+  + [drf-spectacular](https://github.com/zamaniamin/python-family/wiki/drf-spectacular)
+  + [Serializers](https://github.com/zamaniamin/python-family/wiki/Serializers)
 ## Git
 ## Docker
 ## [As a Backend developer](https://github.com/zamaniamin/python-family/wiki/As-a-Backend-Developer)
@@ -83,3 +94,4 @@
   + [Django Rest Framework serializers](https://github.com/zamaniamin/python-family/wiki/Django-Rest-Framework-serializers)
   + [Django Rest Framework views](https://github.com/zamaniamin/python-family/wiki/Django-Rest-Framework-views)
   + [Django Rest Framework viewsets](https://github.com/zamaniamin/python-family/wiki/Django-Rest-Framework-viewsets)
+  + [Microservices](https://github.com/zamaniamin/python-family/wiki/Microservices)
