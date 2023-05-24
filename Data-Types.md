@@ -65,6 +65,37 @@ x28 = memoryview(bytes(5))  # memoryview
 
 > When choosing a collection type, it is useful to understand the properties of that type. Choosing the right type for a particular data set could mean retention of meaning, and, it could mean an increase in efficiency or security.
 
+## Sequence
+In Python, a sequence is an ordered collection of elements, where each element is identified by an index. Sequences are a fundamental data type in Python and provide a way to store and access multiple values.
+
+There are several built-in sequence types in Python, including:
+
+1. Strings: A sequence of characters, such as `"Hello"` or `'World'`. String values are immutable, meaning they cannot be changed once created.
+
+2. Lists: A sequence of elements enclosed in square brackets `[ ]`, such as `[1, 2, 3]` or `['apple', 'banana', 'orange']`. Lists are mutable, allowing you to modify, add, or remove elements.
+
+3. Tuples: A sequence of elements enclosed in parentheses `( )`, such as `(1, 2, 3)` or `('red', 'green', 'blue')`. Tuples are immutable like strings.
+
+4. Range: A sequence of numbers generated using the `range()` function, such as `range(0, 10)` or `range(5)`. The range represents an immutable sequence of numbers within a given range.
+
+5. Bytes and Bytearrays: Sequences of integers representing binary data. Bytes are immutable, while bytearrays are mutable.
+
+Sequences in Python can be indexed and sliced. Indexing allows you to access individual elements by their position, and slicing allows you to extract a portion of the sequence.
+
+For example, you can access elements in a sequence using square brackets, like `sequence[index]`, where `sequence` is the name of the sequence and `index` is the position of the element you want to access.
+
+```python
+my_string = "Hello, World!"
+print(my_string[0])  # Output: 'H'
+
+my_list = [1, 2, 3, 4, 5]
+print(my_list[2])  # Output: 3
+
+my_tuple = ('red', 'green', 'blue')
+print(my_tuple[1])  # Output: 'green'
+```
+
+Sequences provide a way to work with collections of data in Python, and each sequence type has its own characteristics and use cases.
 
 ## Immutable Data types
 `Boolean` `Int` `Float` `Strings` `Tuples`  `Complex` `Frozenset`
