@@ -1,3 +1,4 @@
+# Package [parameterized](https://github.com/wolever/parameterized)
 [Based on your code,](https://github.com/zamaniamin/store-engine/blob/catalog/users/tests.py) one package that can help reduce the code in your test scenarios is `parameterized` (also known as `@parameterized.expand`). It allows you to define test cases using parameterization, which can help eliminate repetitive code and generate multiple scenarios from a single test method.
 
 Here's an example of how you can use `parameterized` to reduce code duplication in your test cases:
