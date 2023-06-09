@@ -69,6 +69,8 @@
 ## Git
 ## [JSON](https://github.com/zamaniamin/python-family/wiki/JSON)
 ## Docker
+## Testing Methodology
+  + [End-to-end](https://github.com/zamaniamin/python-family/wiki/End-to-end-Testing)
 ## [As a Backend developer](https://github.com/zamaniamin/python-family/wiki/As-a-Backend-Developer)
 ## Interview Questions
   + [Python Syntax](https://github.com/zamaniamin/python-family/wiki/Python-Syntax)
