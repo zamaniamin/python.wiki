@@ -47,5 +47,36 @@ There are many ways to execute only a select group of tests. The specify source 
 ```shell
 $ python -m unittest discover -s tests/integration
 ```
+unittest will have given you the results of all the tests within the `tests/integration directory`.
+
+# Testing Data-Driven Applications
+Many integration tests will require backend data like a database to exist with certain values. For example, you might want to have a test that checks that the application displays correctly with more than 100 customers in the database, or the order page works even if the product names are displayed in Japanese.
+
+These types of integration tests will depend on different test `fixtures` to make sure they are repeatable and predictable.
+
+A good technique to use is to store the test data in a folder within your integration testing folder called fixtures to indicate that it contains test data. Then, within your tests, you can load the data and run the test.
+
+Here’s an example of that structure if the data consisted of JSON files:
+```
+project/
+│
+├── my_app/
+│   └── __init__.py
+│
+└── tests/
+    |
+    └── unit/
+    |   ├── __init__.py
+    |   └── test_sum.py
+    |
+    └── integration/
+        |
+        ├── fixtures/
+        |   ├── test_basic.json
+        |   └── test_complex.json
+        |
+        ├── __init__.py
+        └── test_integration.py
+```
 ***
 From [realpython.com](https://realpython.com/python-testing/#more-advanced-testing-scenarios)
