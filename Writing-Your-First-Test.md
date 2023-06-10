@@ -45,6 +45,53 @@ sum = target.sum
 > The benefit of using `__import__()` is that you don’t have to turn your project folder into a package, and you can specify the file name. This is also useful if your filename collides with any standard library packages. For example, `math.py` would collide with the `math` module.
 
 # How to Structure a Simple Test
+Before you dive into writing tests, you’ll want to first make a couple of decisions:
 
+1. What do you want to test?
+2. Are you writing a unit test or an integration test?
+
+Then the structure of a test should loosely follow this workflow:
+
+1. Create your inputs
+2. Execute the code being tested, capturing the output
+3. Compare the output with an expected result
+
+For this application, you’re testing `sum()`. There are many behaviors in `sum()` you could check, such as:
+
+
+* Can it sum a list of whole numbers (integers)?
+* Can it sum a tuple or set?
+* Can it sum a list of floats?
+* What happens when you provide it with a bad value, such as a single integer or a string?
+* What happens when one of the values is negative?
+
+The most simple test would be a list of integers. Create a file, `test.py` with the following Python code:
+```python
+import unittest
+
+from my_sum import sum
+
+
+class TestSum(unittest.TestCase):
+    def test_list_int(self):
+        """
+        Test that it can sum a list of integers
+        """
+        data = [1, 2, 3]
+        result = sum(data)
+        self.assertEqual(result, 6)
+
+if __name__ == '__main__':
+    unittest.main()
+
+```
+This code example:
+1. Imports `sum()` from the `my_sum` package you created
+2. Defines a new test case class called `TestSum`, which inherits from `unittest.TestCase`
+3. Defines a test method, `.test_list_int()`, to test a list of integers. The method `.test_list_int()` will:
+* Declare a variable `data` with a list of numbers `[1, 2, 3]`
+* Assign the result of `my_sum.sum(data)` to a `result` variable
+* Assert that the value of `result` equals `6` by using the `.assertEqual()` method on the `unittest.TestCase` class
+4. Defines a command-line entry point, which runs the `unittest` test-runner `.main()`
 ***
 From [realpython.com](https://realpython.com/python-testing/#writing-your-first-test)
