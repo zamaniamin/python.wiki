@@ -33,4 +33,18 @@ project/
 |
 └── test.py
 ```
-> You’ll find that, as you add more and more tests, your single file will become cluttered and hard to maintain, so you can create a folder called tests/ and split the tests into multiple files. It is convention to ensure each file starts with test_ so all test runners will assume that Python file contains tests to be executed. Some very large projects split tests into more subdirectories based on their purpose or usage.
+You’ll find that, as you add more and more tests, your single file will become cluttered and hard to maintain, so you can create a folder called tests/ and split the tests into multiple files. It is convention to ensure each file starts with test_ so all test runners will assume that Python file contains tests to be executed. Some very large projects split tests into more sub-directories based on their purpose or usage.
+
+> ### Note: What if your application is a single script?
+>
+> You can import any attributes of the script, such as classes, functions, and variables by using the built-in `__import__()` function. Instead of from my_sum import sum, you can write the following:
+```python 
+target = __import__("my_sum.py")
+sum = target.sum
+```
+> The benefit of using `__import__()` is that you don’t have to turn your project folder into a package, and you can specify the file name. This is also useful if your filename collides with any standard library packages. For example, `math.py` would collide with the `math` module.
+
+# How to Structure a Simple Test
+
+***
+From [realpython.com](https://realpython.com/python-testing/#writing-your-first-test)
