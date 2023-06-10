@@ -103,9 +103,16 @@ The last step of writing a test is to validate the output against a known respon
 `unittest` comes with lots of methods to assert on the values, types, and existence of variables. Here are some of the most commonly used methods:
 ```python
 --------------------------------------------------------
-Method
+# Method                           Equivalent to
 --------------------------------------------------------
+.assertEqual(a, b)                 a == b
+.assertTrue(x)                     bool(x) is True
+.assertFalse(x)                    bool(x) is False
+.assertIs(a, b)                    a is b
+.assertIsNone(x)                   x is None
+.assertIn(a, b)                    a in b
+.assertIsInstance(a, b)            isinstance(a, b)
 ```
-
+`.assertIs()`, `.assertIsNone()`, `.assertIn()`, and `.assertIsInstance()` all have opposite methods, named `.assertIsNot()`, and so forth.
 ***
 From [realpython.com](https://realpython.com/python-testing/#writing-your-first-test)
