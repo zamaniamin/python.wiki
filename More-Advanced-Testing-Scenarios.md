@@ -78,5 +78,41 @@ project/
         ├── __init__.py
         └── test_integration.py
 ```
+Within your test case, you can use the `.setUp()` method to load the test data from a fixture file in a known path and execute many tests against that test data. Remember you can have multiple test cases in a single Python file, and the unittest discovery will execute both. You can have one test case for each set of test data:
+```python
+import unittest
+
+
+class TestBasic(unittest.TestCase):
+    def setUp(self):
+        # Load test data
+        self.app = App(database='fixtures/test_basic.json')
+
+    def test_customer_count(self):
+        self.assertEqual(len(self.app.customers), 100)
+
+    def test_existence_of_customer(self):
+        customer = self.app.get_customer(id=10)
+        self.assertEqual(customer.name, "Org XYZ")
+        self.assertEqual(customer.address, "10 Red Road, Reading")
+
+
+class TestComplexData(unittest.TestCase):
+    def setUp(self):
+        # load test data
+        self.app = App(database='fixtures/test_complex.json')
+
+    def test_customer_count(self):
+        self.assertEqual(len(self.app.customers), 10000)
+
+    def test_existence_of_customer(self):
+        customer = self.app.get_customer(id=9999)
+        self.assertEqual(customer.name, u"バナナ")
+        self.assertEqual(customer.address, "10 Red Road, Akihabara, Tokyo")
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
 ***
 From [realpython.com](https://realpython.com/python-testing/#more-advanced-testing-scenarios)
