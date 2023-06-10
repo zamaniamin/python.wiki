@@ -93,5 +93,19 @@ This code example:
 * Assign the result of `my_sum.sum(data)` to a `result` variable
 * Assert that the value of `result` equals `6` by using the `.assertEqual()` method on the `unittest.TestCase` class
 4. Defines a command-line entry point, which runs the `unittest` test-runner `.main()`
+
+If you’re unsure what self is or how `.assertEqual()` is defined, you can brush up on your object-oriented programming with [Python 3 Object-Oriented Programming](https://realpython.com/python3-object-oriented-programming/).
+
+# How to Write Assertions
+The last step of writing a test is to validate the output against a known response. This is known as an `assertion`. There are some general best practices around how to write `assertions`:
+* Make sure tests are repeatable and run your test multiple times to make sure it gives the same result every time
+* Try and assert results that relate to your input data, such as checking that the result is the actual sum of values in the sum() example
+`unittest` comes with lots of methods to assert on the values, types, and existence of variables. Here are some of the most commonly used methods:
+```python
+--------------------------------------------------------
+Method
+--------------------------------------------------------
+```
+
 ***
 From [realpython.com](https://realpython.com/python-testing/#writing-your-first-test)
