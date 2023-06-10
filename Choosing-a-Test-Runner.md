@@ -62,5 +62,26 @@ FAILED (failures=1)
 You have just executed two tests using the unittest test runner.
 For more information on unittest, you can explore the [unittest Documentation](https://docs.python.org/3/library/unittest.html).
 
+# pytest
+[pytest](https://realpython.com/pytest-python-testing/) supports execution of unittest test cases. The real advantage of pytest comes by writing pytest test cases. pytest test cases are a series of functions in a Python file starting with the name `test_`.
+
+pytest has some other great features:
+
+* Support for the built-in assert statement instead of using special `self.assert*()` methods
+* Support for filtering for test cases
+* Ability to rerun from the last failing test
+* An ecosystem of hundreds of plugins to extend the functionality
+
+Writing the `TestSum` test case example for pytest would look like this:
+```python
+def test_sum():
+    assert sum([1, 2, 3]) == 6, "Should be 6"
+
+def test_sum_tuple():
+    assert sum((1, 2, 2)) == 6, "Should be 6"
+```
+You have dropped the TestCase, any use of classes, and the command-line entry point.
+
+More information can be found at the [Pytest Documentation Website](https://docs.pytest.org/en/latest/).
 ***
 _From [realpython.com](https://realpython.com/python-testing/#unittest)_
