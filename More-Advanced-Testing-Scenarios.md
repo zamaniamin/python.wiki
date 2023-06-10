@@ -18,5 +18,34 @@ In this case, you would expect `sum()` to throw an error. When it does throw an 
 
 There’s a special way to handle expected errors. You can use `.assertRaises()` as a context-manager, then inside the with block execute the test steps.
 
+# Isolating Behaviors in Your Application
+There are some simple techniques you can use to test parts of your application that have many side effects:
+
+* Refactoring code to follow the Single Responsibility Principle
+* Mocking out any method or function calls to remove side effects
+* Using integration testing instead of unit testing for this piece of the application
+
+If you’re not familiar with mocking, see [Python CLI Testing](https://realpython.com/python-cli-testing/#mocks) for some great examples.
+
+# Writing Integration Tests
+So far, you’ve been learning mainly about unit testing. Unit testing is a great way to build predictable and stable code. But at the end of the day, your application needs to work when it starts!
+
+Integration testing is the testing of multiple components of the application to check that they work together. Integration testing might require acting like a consumer or user of the application by:
+
+* Calling an HTTP REST API
+* Calling a Python API
+* Calling a web service
+* Running a command line
+
+Each of these types of integration tests can be written in the same way as a unit test, following the Input, Execute, and Assert pattern. The most significant difference is that integration tests are checking more components at once and therefore will have more side effects than a unit test. Also, integration tests will require more fixtures to be in place, like a database, a network socket, or a configuration file.
+
+This is why it’s good practice to separate your unit tests and your integration tests. The creation of fixtures required for an integration like a test database and the test cases themselves often take a lot longer to execute than unit tests, so you may only want to run integration tests before you push to production instead of once on every commit.
+
+A simple way to separate unit and integration tests is simply to put them in different folders.
+
+There are many ways to execute only a select group of tests. The specify source directory flag, -s, can be added to unittest discover with the path containing the tests:
+```shell
+$ python -m unittest discover -s tests/integration
+```
 ***
 From [realpython.com](https://realpython.com/python-testing/#more-advanced-testing-scenarios)
