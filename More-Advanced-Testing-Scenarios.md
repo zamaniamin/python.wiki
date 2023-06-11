@@ -113,6 +113,8 @@ class TestComplexData(unittest.TestCase):
 if __name__ == '__main__':
     unittest.main()
 ```
+If your application depends on data from a remote location, like a [remote API](https://realpython.com/python-api/), you’ll want to ensure your tests are repeatable. Having your tests fail because the API is offline or there is a [connectivity issue](https://realpython.com/site-connectivity-checker-python/) could slow down development. In these types of situations, it is best practice to store remote fixtures locally so they can be recalled and sent to the application.
 
+The requests library has a complimentary package called responses that gives you ways to create response fixtures and save them in your test folders. Find out more [on their GitHub Page](https://github.com/getsentry/responses).
 ***
 From [realpython.com](https://realpython.com/python-testing/#more-advanced-testing-scenarios)
