@@ -25,3 +25,7 @@ This configuration instructs Travis CI to:
 3. Run python -m unittest discover to run the tests
 
 Once you have committed and pushed this file, Travis CI will run these commands every time you push to your remote Git repository. You can check out the results on their website.
+
+
+***
+From [realpython.com](https://realpython.com/python-testing/#automating-the-execution-of-your-tests)
