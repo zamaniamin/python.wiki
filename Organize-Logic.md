@@ -138,3 +138,13 @@ class OrderService:
 In the above example, the `OrderService` class provides a `create_order` method that handles the creation of a new order. It takes various parameters such as the user, cart, billing address, and shipping address. Within the method, it performs multiple actions such as creating the order, adding products from the cart, calculating the total amount, and processing the payment.
 
 By using services, Saleor keeps the business logic separate from the models and views, promoting a more modular and maintainable code structure. Services help in encapsulating complex operations, improving code organization, reusability, and testability. They also allow for easier integration with external systems and APIs by providing a clear interface for interacting with them.
+
+# Fat Model and Thin View
+Saleor follows the principle of having a "fat model" and "thin view" architecture. This means that the majority of business logic and data manipulation is handled within the model layer, while the views remain lightweight and focused on handling HTTP requests and responses.
+
+In Saleor, the models contain the core business logic and handle operations such as creating orders, processing payments, managing inventory, and applying discounts. The models encapsulate the logic and provide methods for performing these operations, making them more self-contained and reusable.
+
+On the other hand, the views in Saleor are responsible for handling HTTP requests, validating input data, and returning appropriate responses. They act as an interface between the client and the models, delegating the actual business logic to the model methods. Views in Saleor are often implemented as Django's class-based views or Django REST Framework's viewsets.
+
+By adhering to the "fat model" and "thin view" principle, Saleor achieves a separation of concerns, improves code maintainability, and allows for easier testing and reusability of the model logic. It promotes a structured and organized codebase that is focused on the core domain logic of the application.
+
