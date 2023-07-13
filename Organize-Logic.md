@@ -46,22 +46,13 @@ Services in Django are typically used to encapsulate business logic and handle c
 
 Here are some scenarios where you might consider using a service:
 
-1. Complex Data Processing: If you need to perform complex calculations, data transformations, or other operations that go beyond simple database queries or model manipulations, a service can encapsulate this logic.
-2. Integration with External Systems: If your application needs to interact with external APIs, services can handle the communication, data transformation, and error handling related to those integrations.
-3. Orchestrating Model Interactions: When you have multiple models that need to be created, updated, or deleted in a specific sequence or with certain validations, a service can coordinate these interactions to ensure consistency and integrity.
-4. Business Rule Enforcement: If your application has specific business rules or policies that need to be enforced during data operations, services can encapsulate and enforce those rules.
-5. Reusability and Modularity: Services can be designed to be reusable across different parts of your application, promoting modularity and reducing code duplication.
+1. _**Complex Data Processing:**_ If you need to perform complex calculations, data transformations, or other operations that go beyond simple database queries or model manipulations, a service can encapsulate this logic.
+2. _**Integration with External Systems:**_ If your application needs to interact with external APIs, services can handle the communication, data transformation, and error handling related to those integrations.
+3. _**Orchestrating Model Interactions:**_ When you have multiple models that need to be created, updated, or deleted in a specific sequence or with certain validations, a service can coordinate these interactions to ensure consistency and integrity.
+4. _**Business Rule Enforcement:**_ If your application has specific business rules or policies that need to be enforced during data operations, services can encapsulate and enforce those rules.
+5. _**Reusability and Modularity:**_ Services can be designed to be reusable across different parts of your application, promoting modularity and reducing code duplication.
 
-Complex Data Processing: If you need to perform complex calculations, data transformations, or other operations that go beyond simple database queries or model manipulations, a service can encapsulate this logic.
-
-Integration with External Systems: If your application needs to interact with external APIs, services can handle the communication, data transformation, and error handling related to those integrations.
-
-Orchestrating Model Interactions: When you have multiple models that need to be created, updated, or deleted in a specific sequence or with certain validations, a service can coordinate these interactions to ensure consistency and integrity.
-
-Business Rule Enforcement: If your application has specific business rules or policies that need to be enforced during data operations, services can encapsulate and enforce those rules.
-
-Reusability and Modularity: Services can be designed to be reusable across different parts of your application, promoting modularity and reducing code duplication.
-
+When deciding whether to use a service, consider the complexity and scope of the operation, whether it involves multiple models or external systems, and whether it aligns with the responsibilities of your views and models. If the logic goes beyond the basic responsibilities of views and models and requires additional processing or coordination, a service can be a good fit.
 
 ## Best Practices
 
