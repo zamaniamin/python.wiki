@@ -66,3 +66,76 @@ When deciding whether to use a service, consider the complexity and scope of the
 Understanding when and where to use services, querysets, and managers in Django is crucial for building maintainable and scalable applications. By leveraging these tools effectively, you can achieve a separation of concerns, improve code organization, and enhance the overall flexibility and maintainability of your Django projects.
 
 Remember to carefully evaluate your application's requirements and choose the appropriate tool for each specific scenario. Following best practices will help you create clean and modular code that is easier to understand, test, and maintain.
+
+***
+# Example of Saleor way
+In Saleor, the `QuerySet` class is extended to provide custom query behavior similar to managers in Django. Saleor uses a pattern called "custom query sets" where custom methods are added to the `QuerySet` class to encapsulate specific query logic. This approach allows for a more expressive and reusable query API.
+
+Here's an example code snippet from Saleor to demonstrate the usage of custom query sets:
+
+```python
+from django.db import models
+
+
+class ProductQuerySet(models.QuerySet):
+    def available(self):
+        return self.filter(is_available=True)
+
+    def priced_under(self, price):
+        return self.filter(price__lt=price)
+
+
+class Product(models.Model):
+    name = models.CharField(max_length=255)
+    price = models.DecimalField(max_digits=10, decimal_places=2)
+    is_available = models.BooleanField(default=True)
+
+    objects = ProductQuerySet.as_manager()
+
+    def __str__(self):
+        return self.name
+```
+
+In the above example:
+- The `ProductQuerySet` class extends the `QuerySet` class and defines custom query methods `available` and `priced_under`.
+- The `Product` model includes the `objects` attribute, which is an instance of the `ProductQuerySet` class created with `as_manager()` method. This makes the custom query methods accessible directly from the model manager.
+
+Using custom query sets in Saleor allows for more concise and expressive queries, making it easier to work with complex filtering and retrieval requirements specific to the application. It provides a convenient way to encapsulate query logic and reuse it across different parts of the codebase.
+
+In Saleor, the concept of services is used to encapsulate business logic and handle complex operations that go beyond simple database queries. Services are typically used to orchestrate multiple actions, handle transactions, perform validations, and interact with external systems or APIs.
+
+The services in Saleor are usually implemented as separate modules or packages within the application. They are organized based on the domain or functionality they serve. Here's an example of a service in Saleor:
+
+```python
+from saleor.product.models import Product
+from saleor.order.models import Order
+from saleor.payment.models import Payment
+
+class OrderService:
+    @classmethod
+    def create_order(cls, user, cart, billing_address, shipping_address):
+        order = Order.objects.create(
+            user=user,
+            billing_address=billing_address,
+            shipping_address=shipping_address,
+            status=OrderStatus.NEW,
+        )
+
+        # Add products from the cart to the order
+        for item in cart.items:
+            product = item.product
+            order.lines.create(product=product, quantity=item.quantity, price=item.price)
+
+        # Calculate the total amount
+        order.total = order.get_total()
+
+        # Perform payment
+        payment = Payment.objects.create(order=order, amount=order.total)
+        payment.process()
+
+        return order
+```
+
+In the above example, the `OrderService` class provides a `create_order` method that handles the creation of a new order. It takes various parameters such as the user, cart, billing address, and shipping address. Within the method, it performs multiple actions such as creating the order, adding products from the cart, calculating the total amount, and processing the payment.
+
+By using services, Saleor keeps the business logic separate from the models and views, promoting a more modular and maintainable code structure. Services help in encapsulating complex operations, improving code organization, reusability, and testability. They also allow for easier integration with external systems and APIs by providing a clear interface for interacting with them.
