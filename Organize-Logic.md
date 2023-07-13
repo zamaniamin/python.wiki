@@ -107,7 +107,6 @@ In Saleor, the concept of services is used to encapsulate business logic and han
 The services in Saleor are usually implemented as separate modules or packages within the application. They are organized based on the domain or functionality they serve. Here's an example of a service in Saleor:
 
 ```python
-from saleor.product.models import Product
 from saleor.order.models import Order
 from saleor.payment.models import Payment
 
