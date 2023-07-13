@@ -33,9 +33,9 @@ Managers in Django are responsible for retrieving objects from the database and 
 # Where to use QuerySets and Managers?
 Both QuerySets and managers are used in Django to perform database queries, but they serve different purposes.
 
-`A QuerySet` is a collection of database objects (model instances) that can be queried and filtered. It represents the results of a database query and provides a chainable API for working with the data. You typically use QuerySets in your views, templates, and other parts of your code to retrieve, filter, and manipulate data from the database.
+A _**QuerySet**_ is a collection of database objects (model instances) that can be queried and filtered. It represents the results of a database query and provides a chainable API for working with the data. You typically use QuerySets in your views, templates, and other parts of your code to retrieve, filter, and manipulate data from the database.
 
-`A Manager`, on the other hand, is the interface through which you interact with the database at the model level. It provides methods for creating, retrieving, updating, and deleting model instances. Managers are defined in the model class and allow you to customize the way database queries are executed and results are returned. You can add custom methods to managers to encapsulate common query logic or create custom QuerySets.
+A _**Manager**_, on the other hand, is the interface through which you interact with the database at the model level. It provides methods for creating, retrieving, updating, and deleting model instances. Managers are defined in the model class and allow you to customize the way database queries are executed and results are returned. You can add custom methods to managers to encapsulate common query logic or create custom QuerySets.
 
 In summary, you use QuerySets when you want to perform database queries and retrieve data, while managers provide an interface for working with model-level operations and customizing query behavior. Managers can have methods that return QuerySets to provide a higher level of abstraction and encapsulate common query patterns.
 
