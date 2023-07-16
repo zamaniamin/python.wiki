@@ -1,6 +1,6 @@
 If a package is registered in the PyPI (the Python Package Index), you can specify its name and install the latest version.
 
-### Install package
+# Install package
 ```shell
 pip install <package_name>
 ```
@@ -12,7 +12,7 @@ You can also use `==` to specify a version, such as `1.0.0`
 ```shell
 pip install <package-name> == <version>
 ```
-### Install from local or GitHub
+# Install from local or GitHub
 If the latest or bug-fixed version is not yet registered in PyPI, you can install it from your local directory or GitHub repository.
 If you want to install it from local, specify the path of the directory that contains `setup.py`
 ```shell
@@ -40,11 +40,11 @@ On GitHub, you can download each version of the repository as a zip file from th
 ```shell
 pip install https://github.com/requests/requests/archive/v2.15.0.zip
 ```
-### Uninstall package
+# Uninstall package
 ```shell
 pip uninstall
 ```
-### List of installed packages
+# List of installed packages
 ```shell
 pip list
 ```
@@ -55,7 +55,7 @@ pip list --outdated
 ```shell
 pip freeze
 ```
-### Create or install requirements file
+# Create or install requirements file
 `freeze ` is useful to create _requirements.txt_
 ```shell
 pip freeze > requirements.txt
@@ -67,11 +67,11 @@ pip install -r requirements.txt
 ```shell
 pip install -r requirements.txt --upgrade
 ```
-### Details of installed package
+# Details of installed package
 ```shell
 pip show <package-name>
 ```
-### Update a package
+# Update a package
 To update installed packages to the latest version, run `pip install` with the `--upgrade` or `-U` option.
 ```shell
 pip install --upgrade <package-name>
@@ -79,7 +79,7 @@ pip install --upgrade <package-name>
 ```shell
 pip install -U <package-name>
 ```
-### Update pip itself
+# Update pip itself
 The pip itself is also managed by pip.
 If pip is not the latest version, the following message will be displayed when running the `pip` command.
 ```shell
@@ -89,7 +89,7 @@ For the `pip2` and `pip3` commands, only the first `pip` should be replaced with
 ```shell
 pip3 install --upgrade pip
 ```
-### Uninstall a package
+# Uninstall a package
 ```shell
 pip uninstall <package-name>
 ```
@@ -97,7 +97,7 @@ Multiple packages can be uninstalled at the same time.
 ```shell
 pip uninstall <package-name1> <package-name2> <package-name3> ...
 ```
-### Check for dependencies
+# Check for dependencies
 You can use pip check to verify that installed packages have compatible dependencies.
 If everything is fine:
 ```shell
