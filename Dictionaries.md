@@ -1,11 +1,12 @@
-> Dictionaries are used to store data values in `key : value` pairs.
->
-> A dictionary is a collection which is ordered*, changeable and do not allow duplicates.
->
-> Keys can be any immutable type: `numbers`, `strings`, `booleans`, etc.
->
-> Values can be whatever you want!
-> Dictionaries are written with curly brackets, and have keys and values:
+Dictionaries are used to store data values in `key : value` pairs.
+
+A dictionary is a collection which is ordered*, changeable and do not allow duplicates.
+
+Keys can be any immutable type: `numbers`, `strings`, `booleans`, etc.
+
+Values can be whatever you want!
+
+Dictionaries are written with curly brackets, and have keys and values:
 
 ```python
 empty_dict = {}
@@ -27,7 +28,6 @@ Using the dict() method to make a dictionary:
 
 ```python
 this_dict = dict(name="John", age=36, country="Norway")
-print(this_dict)
 ```
 
 ## Dictionary Properties
