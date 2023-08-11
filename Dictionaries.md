@@ -33,7 +33,7 @@ person_dict = dict(name="John", age=36, country="Norway")
 
 > Dictionaries are changeable, meaning that we can change, add or remove items after the dictionary has been created.
 
-### Duplicates Not Allowed
+#### Duplicates Not Allowed
 
 > Dictionaries cannot have two items with the same key.
 
@@ -64,7 +64,7 @@ car_dict = {
 
 ## Accessing Items
 
-> You can access the items of a dictionary by referring to its key name, inside square brackets.
+You can access the items of a dictionary by referring to its key name, inside square brackets.
 
 ```python
 car_dict = {
@@ -72,13 +72,14 @@ car_dict = {
     "model": "Mustang",
     "year": 1964
 }
-print(car_dict["model"])
+
+car_dict["model"]
 ```
 
 There is also a method called `get()` that will give you the `value`, otherwise it returns `None` :
 
 ```python
-car_dict.get("model"))
+car_dict.get("model")
 ```
 
 ## Dictionary Length
@@ -89,42 +90,48 @@ To determine how many items a dictionary has, use the `len()` function.
 len(car_dict)
 ```
 
-## type()
+## Type
 
 > From Python's perspective, dictionaries are defined as objects with the data type `dict`:
 >
 > <class 'dict'>
 
 ```python
-this_dict = {
+car_dict = {
     "brand": "Ford",
     "model": "Mustang",
     "year": 1964
 }
-print(type(this_dict))
+
+print(type(car_dict))
 ```
 
 ## Get Keys
 
-> The `keys()` method will return a list of all the keys in the dictionary.
+The `keys()` method will return a list of all the keys in the dictionary.
 
 ```python
-dict_keys = this_dict.keys()
-print(dict_keys)
+dict.keys()
 ```
 
 Add a new item to the original dictionary, and see that the keys list gets updated as well:
 
 ```python
-car = {
+car_dict = {
     "brand": "Ford",
     "model": "Mustang",
     "year": 1964
 }
-car_keys = car.keys()
-print(car_keys)  # before the change
-car["color"] = "white"
-print(car_keys)  # after the change
+
+keys = car_dict.keys()
+
+# before the change
+print(keys)  
+
+car_dict["color"] = "white"
+
+# after the change
+print(keys)  
 ```
 
 ## Get Values
@@ -132,215 +139,204 @@ print(car_keys)  # after the change
 Get a list of the values:
 
 ```python
-dict_values = this_dict.values()
-print(dict_values)
+dict.values()
 ```
 
-ake a change in the original dictionary, and see that the values list gets updated as well:
+Make a change in the original dictionary, and see that the values list gets updated as well:
 
 ```python
-car = {
+car_dict = {
     "brand": "Ford",
     "model": "Mustang",
     "year": 1964
 }
-car_values = car.values()
-print(car_values)  # before the change
-car["year"] = 2020
-car["color"] = "red"
-print(car_values)  # after the change
+
+values = car_dict.values()
+
+# before the change
+print(values)  
+
+car_dict["year"] = 2020
+car_dict["color"] = "red"
+
+# after the change
+print(values)  
 ```
 
 ## Get Items
 
-> The `items()` method will return each item in a dictionary, as tuples in a list.
+The `items()` method will return each item in a dictionary, as tuples in a list.
 
-Get a list of the key:value pairs
+Get a list of the `key : value` pairs
 
 ```python
-dict_items = this_dict.items()
+dict.items()
 ```
 
 Make a change in the original dictionary, and see that the items list gets updated as well:
 
 ```python
-car = {
+car_dict = {
     "brand": "Ford",
     "model": "Mustang",
     "year": 1964
 }
-car_items = car.items()
-print(car_items)  # before the change
-car["year"] = 2020
-car["color"] = "red"
-print(car_items)  # after the change
+
+car_items = car_dict.items()
+
+# before the change
+print(car_items)  
+
+car_dict["year"] = 2020
+car_dict["color"] = "red"
+
+# after the change
+print(car_items)  
 ```
 
 ## Check if Key Exists
 
-> To determine if a specified key is present in a dictionary use the `in` keyword. it will only look at the keys, not the values.
+To determine if a specified key is present in a dictionary use the `in` keyword. it will only look at the keys, not the values.
 
 Check if "model" is present in the dictionary:
 
 ```python
-this_dict = {
+car_dict = {
     "brand": "Ford",
     "model": "Mustang",
     "year": 1964
 }
-if "model" in this_dict:
-    print("Yes, 'model' is one of the keys in the this_dict dictionary")
+
+if "model" in car_dict:
+    print("Yes, 'model' is one of the keys in the car_dict dictionary")
 ```
 
 ## Change Values
 
-> You can change the value of a specific item by referring to its key name.
+You can change the value of a specific item by referring to its key name.
 
 Change the "year" to 2018:
 
 ```python
-this_dict = {
+car_dict = {
     "brand": "Ford",
     "model": "Mustang",
     "year": 1964
 }
-print()
-this_dict["year"] = 2018
+
+car_dict["year"] = 2018
 ```
 
 ## Update Dictionary
 
-> The `update()` method will update the dictionary with the items from the given argument.
->
-> The argument must be a dictionary, or an iterable object with `key:value` pairs.
+The `update()` method will update the dictionary with the items from the given argument.
+
+The argument must be a dictionary, or an iterable object with `key:value` pairs.
 
 Update the "year" of the car by using the `update()` method:
 
 ```python
-this_dict = {
+car_dict = {
     "brand": "Ford",
     "model": "Mustang",
     "year": 1964
 }
-this_dict.update({"year": 2020})
+
+car_dict.update({"year": 2020})
 ```
 
 ## Adding Items
 
-> Adding an item to the dictionary is done by using a new index key and assigning a value to it:
+Adding an item to the dictionary is done by using a new index key and assigning a value to it:
 
 ```python
-this_dict = {
+car_dict = {
     "brand": "Ford",
     "model": "Mustang",
     "year": 1964
 }
-print()
-this_dict["color"] = "red"
-print(this_dict)
+
+car_dict["color"] = "red"
 ```
 
 ## Removing Items
 
-> There are several methods to remove items from a dictionary.
+There are several methods to remove items from a dictionary.
 
 The `pop()` method removes the item with the specified key name:
 
 ```python
-this_dict = {
+car_dict = {
     "brand": "Ford",
     "model": "Mustang",
     "year": 1964
 }
-this_dict.pop("model")
-print(this_dict)
+
+car_dict.pop("model")
 ```
 
 The `popitem()` method removes the last inserted item:
 
 ```python
-this_dict = {
-    "brand": "Ford",
-    "model": "Mustang",
-    "year": 1964
-}
-this_dict.popitem()
-print(this_dict)
+car_dict.popitem()
 ```
 
 The `del` keyword removes the item with the specified key name:
 
 ```python
-this_dict = {
-    "brand": "Ford",
-    "model": "Mustang",
-    "year": 1964
-}
-del this_dict["model"]
-print(this_dict)
+del car_dict["model"]
 ```
 
 The `del` keyword can also delete the dictionary completely:
 
 ```python
-this_dict = {
-    "brand": "Ford",
-    "model": "Mustang",
-    "year": 1964
-}
-del this_dict
-print(this_dict)  # this will cause an error because "this_dict" no longer exists.
+del car_dict
+print(car_dict)  # this will cause an error because "car_dict" no longer exists.
 ```
 The `clear()` method empties the dictionary:
 
 ```python
-this_dict = {
-    "brand": "Ford",
-    "model": "Mustang",
-    "year": 1964
-}
-this_dict.clear()
-print(this_dict)
+car_dict.clear()
 ```
 
 ## Loop Dictionaries
 
-> You can loop through a dictionary by using a `for` loop.
->
-> When looping through a dictionary, the return value are the keys of the dictionary, but there are methods to return the values as well.
+You can loop through a dictionary by using a `for` loop.
 
-# Print all key names in the dictionary, one by one:
+When looping through a dictionary, the return value are the keys of the dictionary, but there are methods to return the values as well.
+
+Print all key names in the dictionary, one by one:
 
 ```python
-for key in this_dict:
+car_dict = {
+    "brand": "Ford",
+    "model": "Mustang",
+    "year": 1964
+}
+
+for key in car_dict:
+    print(key)
+
+# You can use the `keys()` method to return the keys of a dictionary:
+for key in car_dict.keys():
     print(key)
 ```
 
 Print all values in the dictionary, one by one:
 
 ```python
-for key in this_dict:
-    print(this_dict[key])
-```
+for key in car_dict:
+    print(car_dict[key])
 
-You can also use the `values()` method to return values of a dictionary:
-
-```python
-for value in this_dict.values():
+# You can also use the `values()` method to return values of a dictionary:
+for value in car_dict.values():
     print(value)
-```
-
-You can use the `keys()` method to return the keys of a dictionary:
-
-```python
-for key in this_dict.keys():
-    print(key)
 ```
 
 Loop through both keys and values, by using the `items()` method:
 
 ```python
-for key, value in this_dict.items():
+for key, value in car_dict.items():
     print(key, value)
 ```
 
@@ -348,6 +344,7 @@ last `for loop` works like this:
 
 ```python
 first, second = ['a', 'b']
+
 # like this
 first = 'a'
 second = 'b'
@@ -363,38 +360,43 @@ second = 'b'
 Make a copy of a dictionary with the `copy()` method:
 
 ```python
-this_dict = {
+car_dict = {
     "brand": "Ford",
     "model": "Mustang",
     "year": 1964
 }
-my_dict = this_dict.copy()
-print(my_dict)
+
+my_dict = car_dict.copy()
 ```
 
 Another way to make a copy is to use the built-in function `dict()`:
 
 ```python
-this_dict = {
+car_dict = {
     "brand": "Ford",
     "model": "Mustang",
     "year": 1964
 }
-my_dict = dict(this_dict)
-print(my_dict)
+
+my_dict = dict(car_dict)
 ```
 
-### test of dict id
+### Test of dict id
 
 ```python
 dict1 = {1: 'one'}
 dict2 = dict1
+
 id(dict1)
 id(dict2)
+
 dict2[2] = 'two'
+
 print(dict1)  # output: {1:'one',2:'two'}
 print(dict2)  # output: {1:'one',2:'two'}
+
 print(dict1 is dict2)  # True
+
 dict3 = dict1.copy()
 print(dict3)  # output: {1:'one',2:'two'}
 print(dict1 is dict3)  # False
@@ -403,9 +405,7 @@ print(dict1 == dict3)  # True
 
 ## Nested Dictionary
 
-> A dictionary can contain dictionaries, this is called nested dictionaries.
-
-Create a dictionary that contain three dictionaries:
+A dictionary can contain dictionaries, this is called nested dictionaries.
 
 ```python
 my_family = {
@@ -449,13 +449,14 @@ my_family = {
 
 ## `**` Trick
 
-> We can use two star `**` to combine multiple dictionaries into a new resulting dictionary.
+We can use two star `**` to combine multiple dictionaries into a new resulting dictionary.
 
 ```python
 dict1 = {'a': 1, 'b': 2}
 dict2 = {'c': 3, 'd': 4}
 dict3 = {**dict1, **dict2}
-print(dict3)  # output: {'a':1, 'b':2, 'c':3, 'd':4}
+print(dict3)  
+# output: {'a':1, 'b':2, 'c':3, 'd':4}
 ```
 
 ## Dict Union
@@ -466,15 +467,17 @@ print(dict3)  # output: {'a':1, 'b':2, 'c':3, 'd':4}
 ```python
 dict1 = {'a': 1, 'b': 2}
 dict2 = {'c': 3, 'd': 4}
+
 dict3 = dict1 | dict2
-print(dict3)  # output: {'a':1, 'b':2, 'c':3, 'd':4}
+# or
+dict1 |= dict2
+
+# output: {'a':1, 'b':2, 'c':3, 'd':4}
 ```
 
 ## Lambda in Dictionary
 
-> Python supports the concept of dictionary dispatch.
->
-> The dictionary is a hash table of keys mapped to functions.
+Python supports the concept of dictionary dispatch. The dictionary is a hash table of keys mapped to functions.
 
 Here's an example using some lambdas:
 
@@ -486,7 +489,7 @@ print(function_dict['sum'](13, 4))
 
 ## Dictionary Methods
 
-> Python has a set of built-in methods that you can use on dictionaries.
+Python has a set of built-in methods that you can use on dictionaries.
 >
 > `clear()`: Removes all the elements from the dictionary.
 >
