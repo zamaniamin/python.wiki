@@ -40,7 +40,7 @@ person_dict = dict(name="John", age=36, country="Norway")
 Duplicate values will overwrite existing values:
 
 ```python
-this_dict = {
+car_dict = {
     "brand": "Ford",
     "model": "Mustang",
     "year": 1964,
@@ -54,7 +54,7 @@ this_dict = {
 > The values in dictionary items can be of any data type.
 
 ```python
-this_dict = {
+car_dict = {
     "brand": "Ford",
     "electric": False,
     "year": 1964,
@@ -83,9 +83,7 @@ car_dict.get("model"))
 
 ## Dictionary Length
 
-> To determine how many items a dictionary has, use the `len()` function.
-
-Print the number of items in the dictionary:
+To determine how many items a dictionary has, use the `len()` function.
 
 ```python
 print(len(this_dict))
