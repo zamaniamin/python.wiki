@@ -78,7 +78,7 @@ print(car_dict["model"])
 There is also a method called `get()` that will give you the `value`, otherwise it returns `None` :
 
 ```python
->>> car_dict.get("model"))
+car_dict.get("model"))
 ```
 
 ## Dictionary Length
