@@ -13,7 +13,7 @@ empty_dict = {}
 
 empty_dict = dict()
 
-dict = {
+car_dict = {
     "brand": "Ford",
     "model": "Mustang",
     "year": 1964
@@ -22,12 +22,9 @@ dict = {
 
 ## The dict() Constructor
 
-> It is also possible to use the dict() constructor to make a dictionary.
-
-Using the dict() method to make a dictionary:
-
+It is also possible to use the dict() constructor to make a dictionary.
 ```python
-this_dict = dict(name="John", age=36, country="Norway")
+person_dict = dict(name="John", age=36, country="Norway")
 ```
 
 ## Dictionary Properties
