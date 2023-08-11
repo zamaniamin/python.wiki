@@ -29,12 +29,6 @@ person_dict = dict(name="John", age=36, country="Norway")
 
 ## Dictionary Properties
 
-### Ordered or Unordered?
-
-> When we say that dictionaries are ordered, it means that the items have a defined order, and that order will not
-> change.
-> Unordered means that the items does not have a defined order, you cannot refer to an item by using an index.
-
 ### Changeable
 
 > Dictionaries are changeable, meaning that we can change, add or remove items after the dictionary has been created.
@@ -52,7 +46,7 @@ this_dict = {
     "year": 1964,
     "year": 2020
 }
-print(this_dict)
+
 ```
 
 ## Dictionary Items Data Types
@@ -81,7 +75,7 @@ this_dict = {
 print(this_dict["model"])
 ```
 
-There is also a method called `get()` that will give you the value, otherwise it returns None:
+There is also a method called `get()` that will give you the `value`, otherwise it returns `None` :
 
 ```python
 print(this_dict.get("model"))
