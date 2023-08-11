@@ -67,18 +67,18 @@ this_dict = {
 > You can access the items of a dictionary by referring to its key name, inside square brackets.
 
 ```python
-this_dict = {
+car_dict = {
     "brand": "Ford",
     "model": "Mustang",
     "year": 1964
 }
-print(this_dict["model"])
+print(car_dict["model"])
 ```
 
 There is also a method called `get()` that will give you the `value`, otherwise it returns `None` :
 
 ```python
-print(this_dict.get("model"))
+>>> car_dict.get("model"))
 ```
 
 ## Dictionary Length
