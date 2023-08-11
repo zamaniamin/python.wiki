@@ -86,7 +86,7 @@ car_dict.get("model"))
 To determine how many items a dictionary has, use the `len()` function.
 
 ```python
-print(len(this_dict))
+len(car_dict)
 ```
 
 ## type()
