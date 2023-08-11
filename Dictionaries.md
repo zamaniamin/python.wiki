@@ -15,7 +15,6 @@ this_dict = {
     "model": "Mustang",
     "year": 1964
 }
-print(this_dict)
 ```
 
 ## The dict() Constructor
