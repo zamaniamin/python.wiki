@@ -9,8 +9,10 @@
 
 ```python
 empty_dict = {}
-empty_dict2 = dict()
-this_dict = {
+
+empty_dict = dict()
+
+dict = {
     "brand": "Ford",
     "model": "Mustang",
     "year": 1964
