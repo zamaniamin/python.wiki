@@ -51,7 +51,7 @@ car_dict = {
 
 ## Dictionary Items Data Types
 
-> The values in dictionary items can be of any data type.
+The values in dictionary items can be of any data type.
 
 ```python
 car_dict = {
