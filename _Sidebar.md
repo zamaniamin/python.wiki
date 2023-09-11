@@ -46,6 +46,8 @@
 ## SQLAlchemy
   + [Session](https://github.com/zamaniamin/Python/wiki/session)
 ## FastAPI
+## Pytest
+  + [set up test](https://github.com/zamaniamin/Python/wiki/Set-Up-Test)
 
 ## Django
   + [Start a New Django Project](https://github.com/zamaniamin/python-family/wiki/Start-a-new-Django-project)
@@ -111,5 +113,3 @@
   + [Django Rest Framework](https://github.com/zamaniamin/python-family/wiki/Django-Rest-Framework)
   + [Django Rest Framework serializers](https://github.com/zamaniamin/python-family/wiki/Django-Rest-Framework-serializers)
   + [Django Rest Framework views](https://github.com/zamaniamin/python-family/wiki/Django-Rest-Framework-views)
-  + [Django Rest Framework viewsets](https://github.com/zamaniamin/python-family/wiki/Django-Rest-Framework-viewsets)
-  + [Microservices](https://github.com/zamaniamin/python-family/wiki/Microservices)
