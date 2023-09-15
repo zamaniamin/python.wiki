@@ -114,3 +114,5 @@
   + [Django Rest Framework](https://github.com/zamaniamin/python-family/wiki/Django-Rest-Framework)
   + [Django Rest Framework serializers](https://github.com/zamaniamin/python-family/wiki/Django-Rest-Framework-serializers)
   + [Django Rest Framework views](https://github.com/zamaniamin/python-family/wiki/Django-Rest-Framework-views)
+## Fun
+  + [Download Files From Your Computer](https://github.com/zamaniamin/Python/wiki/Download-Files-From-Your-Computer-By-Your-Phone)
