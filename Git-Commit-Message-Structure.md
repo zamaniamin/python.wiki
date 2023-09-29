@@ -174,7 +174,7 @@ In this commit message:
 
 "Chore" commits are used for general tasks that are not related to adding new features, fixing bugs, or improving documentation or tests. These can include tasks such as updating build configurations, refactoring code for performance, or any other maintenance activities that don't fall into the specific categories of other commit types.
 
-### also:
+**Tip:**
 Removing a TODO comment from your code typically falls under the category of a "chore" commit. 
 
 A "chore" commit is used for maintenance or housekeeping tasks. These tasks include actions that do not affect the code's functionality but are necessary for the project's upkeep, organization, or overall improvement. Removing TODO comments falls into this category because it involves cleaning up the codebase and ensuring that it doesn't contain unnecessary or outdated comments, improving the code's readability and maintainability.
