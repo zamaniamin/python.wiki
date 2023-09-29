@@ -144,3 +144,32 @@ In this commit message:
 
 
 Following a consistent commit message structure makes it easier for team members to understand the purpose of each commit and navigate the project's history effectively. It also facilitates automated release notes generation and integration with issue tracking systems.
+
+## chore
+
+Here's an example of a Git commit message for a "chore" change:
+
+```markdown
+chore(build): Update build scripts and dependencies
+
+- Upgrade build tools to the latest versions for improved performance.
+- Update third-party dependencies to address security vulnerabilities.
+- Refactor build scripts to enhance build process efficiency.
+```
+another example:
+
+```markdown
+chore(ci): Update CI/CD configuration
+
+- Upgrade the CI/CD pipeline to use the latest version of the build and test tools.
+- Adjust environment variables to improve deployment automation.
+- Optimize build process for faster integration testing.
+```
+
+In this commit message:
+- `chore` specifies that it's a maintenance or housekeeping task.
+- `(build)` provides context about the specific area of the project related to the build process.
+- The description clearly states that the commit is focused on updating build scripts and dependencies.
+- Bullet points provide specific details about the changes made, such as upgrading tools, updating dependencies, and refactoring scripts.
+
+"Chore" commits are used for general tasks that are not related to adding new features, fixing bugs, or improving documentation or tests. These can include tasks such as updating build configurations, refactoring code for performance, or any other maintenance activities that don't fall into the specific categories of other commit types.
