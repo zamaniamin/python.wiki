@@ -112,3 +112,6 @@ $ pip check
 pyramid 1.5.2 has requirement WebOb>=1.3.1, but you have WebOb 0.8.
 ```
 If you see such a message, you should install the corresponding package with `pip install` or update it with `pip install -U`
+
+## pipdeptree
+see from doc https://pypi.org/project/pipdeptree/
