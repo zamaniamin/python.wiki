@@ -79,6 +79,10 @@ pip install --upgrade <package-name>
 ```shell
 pip install -U <package-name>
 ```
+To upgrade a pip package to a specific version, you can use the following command:
+```shell
+pip install --upgrade PackageName==desired_version
+```
 # Update pip itself
 The pip itself is also managed by pip.
 If pip is not the latest version, the following message will be displayed when running the `pip` command.
