@@ -77,7 +77,7 @@ Let's see:
 * fourth, the function `executes its code`, causes the desired effect (if any), evaluates the desired result(s) (if any) and finishes its task;
 * finally, Python `returns to your code` (to the place just after the invocation) and resumes its execution.
 
-## The escape and newline characters
+## The `print()` function - The escape and newline characters
 
 ```python
 print("The itsy bitsy spider\nclimbed up the waterspout.")
@@ -142,5 +142,10 @@ Two conclusions emerge from this example:
 * a print() function invoked with more than one argument outputs them all on one line;
 * the print() function puts a space between the outputted arguments on its own initiative.
 
+## The `print()` function - the positional way of passing the arguments
+
+The way in which we are passing the arguments into the `print()` function is the most common in Python, and is called the `positional way` (this name comes from the fact that the meaning of the argument is dictated by its position, e.g., the second argument will be outputted after the first, not the other way round).
+
+## The `print()` function - the keyword arguments
 
 
