@@ -12,6 +12,18 @@ There are two different ways of **transforming a program from a high-level progr
 
 > `INTERPRETATION` - you can translate the source program each time it has to be run; the program performing this kind of transformation is called an interpreter, as it interprets the code every time it is intended to be executed; it also means that you cannot just distribute the source code as-is, because the end-user also needs the interpreter to execute it.
 
+## What does the interpreter actually do?
+
+Let's assume once more that you have written a program. Now, it exists as a computer file: a computer program is actually a piece of text, so the source code is usually placed in text files.
+
+Note: it has to be pure text, without any decorations like different fonts, colors, embedded images or other media. Now you have to invoke the interpreter and let it read your source file.
+
+The interpreter reads the source code in a way that is common in Western culture: from top to bottom and from left to right.
+
+First of all, the interpreter checks if all subsequent lines are correct.
+
+If the interpreter finds an error, it finishes its work immediately. The only result in this case is an **error message**.
+
 
 ***
 source: [Python Institute](https://pythoninstitute.org/)
