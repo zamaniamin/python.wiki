@@ -24,3 +24,23 @@ Moreover, many of Python functions can do the above two things together.
 * you can `write them yourself`, placing as many functions as you want and need inside your program to make it simpler, clearer and more elegant.
 
 The name of the function should be `significant` (the name of the print function is self-evident).
+
+As we said before, a function may have:
+
+* an **effect**;
+* a **result**.
+
+There's also a third, very important, function component - the **argument(s)**. 
+
+Mathematical functions usually take one argument, e.g., sin(x) takes an x, which is the measure of an angle.
+
+Python functions, on the other hand, are more versatile. Depending on the individual needs, they may accept any number of arguments - as many as necessary to perform their tasks. Note: any number includes zero - some Python functions don't need any argument.
+
+```python
+print("Hello, World!")
+```
+
+In spite of the number of needed/provided arguments, Python functions strongly demand the presence of a pair of parentheses - opening and closing ones, respectively.
+
+If you want to deliver one or more arguments to a function, you place them **inside the parentheses**. If you're going to use a function which doesn't take any argument, you still have to have the parentheses.
+
