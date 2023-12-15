@@ -167,3 +167,20 @@ My name is Python. Monty Python.
 As you can see, the `end` keyword argument determines the characters the print() function sends to the output once it reaches the end of its positional arguments.
 
 The default behavior reflects the situation where the `end` keyword argument is implicitly used in the following way: `end="\n"`.
+
+The keyword argument that can separates its outputted arguments, this is named `sep` (like separator).
+
+```python
+print("My", "name", "is", "Monty", "Python.", sep="-")
+```
+
+The print() function now uses a dash, instead of a space, to separate the outputted arguments:
+
+```shell
+My-name-is-Monty-Python.
+```
+
+
+
+***
+source: [Python Institute](https://pythoninstitute.org/)
