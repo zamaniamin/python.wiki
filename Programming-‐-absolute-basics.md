@@ -22,8 +22,13 @@ The interpreter reads the source code in a way that is common in Western culture
 
 First of all, the interpreter checks if all subsequent lines are correct.
 
-If the interpreter finds an error, it finishes its work immediately. The only result in this case is an **error message**.
+If the interpreter finds an error, it finishes its work immediately. The only result in this case is an `error message`.
 
+The interpreter will inform you where the error is located and what caused it. However, these messages may be misleading, as the interpreter isn't able to follow your exact intentions, and may detect errors at some distance from their real causes.
+
+If the line looks good, the interpreter tries to execute it (note: each line is usually executed separately, so the trio "read-check-execute" can be repeated many times - more times than the actual number of lines in the source file, as some parts of the code may be executed more than once).
+
+You may ask now: which is better? The "compiling" model or the "interpreting" model? There is no obvious answer. If there had been, one of these models would have ceased to exist a long time ago. Both of them have their advantages and their disadvantages.
 
 ***
 source: [Python Institute](https://pythoninstitute.org/)
