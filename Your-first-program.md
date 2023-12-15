@@ -108,3 +108,39 @@ and washed the spider out.
 
 As you can see, two newlines appear in the nursery rhyme, in the places where the `\n` have been used.
 
+### This convention has two important consequences:
+1.  If you want to put just one backslash inside a string, don't forget its escaping nature - you have to double it, e.g., such an invocation will cause an error:
+
+```python
+print("\")
+```
+
+while this one won't:
+
+```python
+print("\\")
+```
+
+### Test `print()` with more than one argument
+
+```python
+print("The itsy bitsy spider" , "climbed up" , "the waterspout.")
+```
+
+There is one print() function invocation, but it contains three arguments. All of them are strings.
+
+The arguments are separated by commas. We've surrounded them with spaces to make them more visible, but it's not really necessary, and we won't be doing it anymore.
+
+The console should now be showing the following text:
+
+```shell
+The itsy bitsy spider climbed up the waterspout.
+```
+
+Two conclusions emerge from this example:
+
+* a print() function invoked with more than one argument outputs them all on one line;
+* the print() function puts a space between the outputted arguments on its own initiative.
+
+
+
