@@ -16,3 +16,11 @@ A function (in this context) is a separate part of the computer code able to:
 * **evaluate a value** (e.g., the square root of a value or the length of a given text) and **return it as the function's result**; this is what makes Python functions the relatives of mathematical concepts.
 
 Moreover, many of Python functions can do the above two things together.
+
+## Where do the functions come from?
+
+* They may come `from Python itself`; the print function is one of this kind; such a function is an added value received together with Python and its environment (it is built-in); you don't have to do anything special (e.g., ask anyone for anything) if you want to make use of it;
+* they may come from one or more of Python's add-ons named `modules`; some of the modules come with Python, others may require separate installation - whatever the case, they all need to be explicitly connected with your code (we'll show you how to do that soon);
+* you can `write them yourself`, placing as many functions as you want and need inside your program to make it simpler, clearer and more elegant.
+
+The name of the function should be `significant` (the name of the print function is self-evident).
