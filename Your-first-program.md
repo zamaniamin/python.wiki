@@ -44,3 +44,17 @@ In spite of the number of needed/provided arguments, Python functions strongly d
 
 If you want to deliver one or more arguments to a function, you place them **inside the parentheses**. If you're going to use a function which doesn't take any argument, you still have to have the parentheses.
 
+### The only argument delivered to the `print()` function in this example is a string:
+
+```python
+print("Hello, World!")
+```
+
+As you can see, the `string is delimited with quotes` - in fact, the quotes make the string - they cut out a part of the code and assign a different meaning to it.
+
+You can imagine that the quotes say something like: the text between us is not code. It isn't intended to be executed, and you should take it as is.
+
+Almost anything you put inside the quotes will be taken literally, not as code, but as `data`.
+
+So far, you have learned about two important parts of the code: the function and the string. We've talked about them in terms of syntax, but now it's time to discuss them in terms of semantics.
+
