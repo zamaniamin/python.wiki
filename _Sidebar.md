@@ -20,6 +20,7 @@
   + [Iterators](https://github.com/zamaniamin/python-family/wiki/Iterators)
 ## Python Essentials 1 
   + [Programming - absolute basics](https://github.com/zamaniamin/Python/wiki/Programming-%E2%80%90-absolute-basics)
+  + [Python ‐ a tool, not a reptile](https://github.com/zamaniamin/Python/wiki/Python-%E2%80%90-a-tool,-not-a-reptile)
 ## Clean Code
   + [Clean Code Book](https://github.com/zamaniamin/python-family/wiki/Clean-Code-Book)
   + [Clean Code Example in Python](https://github.com/zamaniamin/python-family/wiki/Clean-Code-Example-in-Python)
