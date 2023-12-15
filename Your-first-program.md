@@ -148,4 +148,22 @@ The way in which we are passing the arguments into the `print()` function is the
 
 ## The `print()` function - the keyword arguments
 
+The mechanism is called **_keyword arguments_**. The name stems from the fact that the meaning of these arguments is taken not from its location (position) but from the special word (keyword) used to identify them.
 
+The `print()` function has two keyword arguments that you can use for your purposes. The first of them is named `end`.
+
+```python
+print("My name is", "Python.", end=" ")
+```
+
+> any keyword arguments have to be put after the last positional argument (this is very important)
+
+The console should now be showing the following text:
+
+```shell
+My name is Python. Monty Python.
+```
+
+As you can see, the `end` keyword argument determines the characters the print() function sends to the output once it reaches the end of its positional arguments.
+
+The default behavior reflects the situation where the `end` keyword argument is implicitly used in the following way: `end="\n"`.
