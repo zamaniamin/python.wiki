@@ -46,5 +46,10 @@ You may ask now: which is better? The "compiling" model or the "interpreting" mo
 * don't expect interpretation to ramp up your code to high speed - your code will share the computer's power with the interpreter, so it can't be really fast;
 * both you and the end user have to have the interpreter to run your code.
 
+### What does this all mean for you?
+* Python is an **interpreted language**. This means that it inherits all the described advantages and disadvantages. Of course, it adds some of its unique features to both sets.
+* If you want to program in Python, you'll need the Python interpreter. You won't be able to run your code without it. Fortunately, Python is free. This is one of its most important advantages.
+
+Due to historical reasons, languages designed to be utilized in the interpretation manner are often called scripting languages, while the source programs encoded using them are called scripts.
 ***
 source: [Python Institute](https://pythoninstitute.org/)
