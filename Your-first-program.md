@@ -77,4 +77,34 @@ Let's see:
 * fourth, the function `executes its code`, causes the desired effect (if any), evaluates the desired result(s) (if any) and finishes its task;
 * finally, Python `returns to your code` (to the place just after the invocation) and resumes its execution.
 
+## The escape and newline characters
+
+```python
+print("The itsy bitsy spider\nclimbed up the waterspout.")
+print()
+print("Down came the rain\nand washed the spider out.")
+```
+There are two very subtle changes - we've inserted a strange pair of characters inside the rhyme. They look like this: `\n`.
+
+Interestingly, while _**you can see two characters**_, _**Python sees one**_.
+
+The backslash `\` has a very special meaning when used inside strings - this is called the `escape character`. 
+
+The word escape should be understood specifically - it means that the series of characters in the string escapes for the moment (a very short moment) to introduce a special inclusion.
+
+In other words, the backslash doesn't mean anything in itself, but is only a kind of announcement, that the next character after the backslash has a different meaning too.
+
+The letter `n` placed after the backslash comes from the word _**newline**_.
+
+Both the backslash and the _**n**_ form a special symbol named a _**newline character**_, which urges the console to start a **_new output line_**.
+
+```shell
+The itsy bitsy spider
+climbed up the waterspout.
+
+Down came the rain
+and washed the spider out.
+```
+
+As you can see, two newlines appear in the nursery rhyme, in the places where the `\n` have been used.
 
