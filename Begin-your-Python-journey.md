@@ -15,8 +15,7 @@ python3
 at the shell prompt, press Enter and wait. If you see something like this:
 
 ```shell
-Python 3.4.5 (default, Jan 12 2017, 02:28:40)
-[GCC 4.2.1 Compatible Clang 3.7.1 (tags/RELEASE_371/final)] on linux
+Python 3.11.5 (tags/v3.11.5:cce6ba9, Aug 24 2023, 14:38:34) on linux
 Type "help", "copyright", "credits" or "license" for more information.
 >>>
 ```
