@@ -53,6 +53,12 @@ To restart the service:
 sudo service postgresql restart
 ```
 
+To check if PostgreSQL is running in WSL, you can use the following commands:
+
+```shell
+sudo service postgresql status
+```
+
 Access the PostgreSQL Command Line:
 
 ```shell
