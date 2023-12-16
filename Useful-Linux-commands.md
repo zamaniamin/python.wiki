@@ -72,7 +72,10 @@ sudo service postgresql status
 ```
 
 Access the PostgreSQL Command Line:
-
+```shell
+sudo -u postgres
+```
+or:
 ```shell
 sudo -u postgres psql
 ```
