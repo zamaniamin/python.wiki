@@ -6,6 +6,33 @@ check linux version:
 lsb_release -a
 ```
 
+## Python
+
+Here's a step-by-step guide to creating a virtual environment using `venv`, the standard Python virtual environment module:
+
+1. Install python3-venv (if not already installed)
+```shell
+sudo apt update
+```
+
+```shell
+sudo apt install python3-venv
+```
+
+2. Create a Virtual Environment
+Choose or create a directory for your project, navigate to it in the terminal, and then create a virtual environment:
+
+```shell
+python3 -m venv .venv
+```
+
+3. Activate the Virtual Environment
+Activate the virtual environment using the following command:
+
+```shell
+source .venv/bin/activate
+```
+
 ## PostgreSQL 
 
 Start the PostgreSQL service manually using the following command:
