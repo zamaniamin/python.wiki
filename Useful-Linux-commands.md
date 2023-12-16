@@ -6,6 +6,12 @@ check linux version:
 lsb_release -a
 ```
 
+Update System Packages Index:
+
+```shell
+sudo apt update && sudo apt upgrade -y
+```
+
 ## Python
 
 Here's a step-by-step guide to creating a virtual environment using `venv`, the standard Python virtual environment module:
@@ -34,6 +40,12 @@ source .venv/bin/activate
 ```
 
 ## PostgreSQL 
+
+Install PostgreSQL on Ubuntu:
+
+```shell
+sudo apt install postgresql postgresql-contrib -y
+```
 
 Start the PostgreSQL service manually using the following command:
 
