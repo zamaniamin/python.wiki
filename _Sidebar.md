@@ -86,6 +86,8 @@
   + [Git Commit Message Structure](https://github.com/zamaniamin/Python/wiki/Git-Commit-Message-Structure)
   + [Best Practices For Git Commits](https://github.com/zamaniamin/Python/wiki/Best-Practices-For-Git-Commits)
 ## [JSON](https://github.com/zamaniamin/python-family/wiki/JSON)
+## Linux
+  + [Useful Linux commands](https://github.com/zamaniamin/Python/wiki/Useful-Linux-commands)
 ## Docker
 ## Python Testing
   + [Automated vs. Manual Testing](https://github.com/zamaniamin/python-family/wiki/Automated-vs.-Manual-Testing)
@@ -124,5 +126,5 @@
   + [Django Rest Framework](https://github.com/zamaniamin/python-family/wiki/Django-Rest-Framework)
   + [Django Rest Framework serializers](https://github.com/zamaniamin/python-family/wiki/Django-Rest-Framework-serializers)
   + [Django Rest Framework views](https://github.com/zamaniamin/python-family/wiki/Django-Rest-Framework-views)
-## Fun
+## wifi config
   + [Download Files From Your Computer](https://github.com/zamaniamin/Python/wiki/Download-Files-From-Your-Computer-By-Your-Phone)
