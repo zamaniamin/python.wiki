@@ -1,3 +1,11 @@
+## Ubuntu
+
+check linux version:
+
+```shell
+lsb_release -a
+```
+
 ## PostgreSQL 
 
 Start the PostgreSQL service manually using the following command:
