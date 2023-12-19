@@ -37,27 +37,6 @@
   + [Machine Learning Algorithms](https://github.com/zamaniamin/python-family/wiki/Machine-Learning-Algorithms)
   + [Encryption Algorithms](https://github.com/zamaniamin/python-family/wiki/Encryption-Algorithms)
   + [Compression Algorithms](https://github.com/zamaniamin/python-family/wiki/Compression-Algorithms)
-## API
-  + [Introduction](https://github.com/zamaniamin/python-family/wiki/API)
-  + [API development](https://github.com/zamaniamin/python-family/wiki/API-development)
-  + [API architecture]()
-  + [lifecycle of APIs]()
-  + [API Designing]()
-  + [Implementing APIs]()
-  + [Defining the API specification]()
-  + [API Testing Tools](https://github.com/zamaniamin/python-family/wiki/Testing-Tool)
-  + [API documentation]()
-  + [API version](https://github.com/zamaniamin/python-family/wiki/API-version)
-## pip
-  + [pip Commands](https://github.com/zamaniamin/python-family/wiki/pip-Commands)
-## SQLAlchemy
-  + [Session](https://github.com/zamaniamin/Python/wiki/session)
-## FastAPI
-  + [Naming Convention](https://github.com/zamaniamin/Python/wiki/Naming-Convention)
-## Pytest
-  + [set up test](https://github.com/zamaniamin/Python/wiki/Set-Up-Test)
-## TDD
-  + [What is Test-Driven Development?](https://github.com/zamaniamin/Python/wiki/What-is-Test%E2%80%90Driven-Development%3F)
 ## Django
   + [Start a New Django Project](https://github.com/zamaniamin/python-family/wiki/Start-a-new-Django-project)
   + [Migration](https://github.com/zamaniamin/python-family/wiki/Migration)
@@ -79,6 +58,28 @@
   + [Flash messages](https://github.com/zamaniamin/python-family/wiki/Flash-messages)
   + [Seed](https://github.com/zamaniamin/python-family/wiki/Seed)
   + [Organize Logic](https://github.com/zamaniamin/python-family/wiki/Organize-Logic)
+  + [Django's Business Logic Services and Managers](https://github.com/zamaniamin/Python/wiki/Django's-Business-Logic:-A-Comprehensive-Guide-to-Services-and-Managers)
+## API
+  + [Introduction](https://github.com/zamaniamin/python-family/wiki/API)
+  + [API development](https://github.com/zamaniamin/python-family/wiki/API-development)
+  + [API architecture]()
+  + [lifecycle of APIs]()
+  + [API Designing]()
+  + [Implementing APIs]()
+  + [Defining the API specification]()
+  + [API Testing Tools](https://github.com/zamaniamin/python-family/wiki/Testing-Tool)
+  + [API documentation]()
+  + [API version](https://github.com/zamaniamin/python-family/wiki/API-version)
+## pip
+  + [pip Commands](https://github.com/zamaniamin/python-family/wiki/pip-Commands)
+## SQLAlchemy
+  + [Session](https://github.com/zamaniamin/Python/wiki/session)
+## FastAPI
+  + [Naming Convention](https://github.com/zamaniamin/Python/wiki/Naming-Convention)
+## Pytest
+  + [set up test](https://github.com/zamaniamin/Python/wiki/Set-Up-Test)
+## TDD
+  + [What is Test-Driven Development?](https://github.com/zamaniamin/Python/wiki/What-is-Test%E2%80%90Driven-Development%3F)
 ## Django Rest Framework
   + [drf-spectacular](https://github.com/zamaniamin/python-family/wiki/drf-spectacular)
   + [Serializers](https://github.com/zamaniamin/python-family/wiki/Serializers)
