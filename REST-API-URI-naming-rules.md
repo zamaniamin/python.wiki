@@ -1,3 +1,6 @@
+
+![REST_REQUEST_2_1](https://github.com/zamaniamin/Python/assets/4989089/91cb1040-4e53-4ad4-a219-a3c7452c5370)
+
 REST API URI naming plays a crucial role in providing a clear and consistent representation of resources and operations. Here are some essential rules for naming REST API URIs:
 1. `Nouns for resources`: URIs should use nouns to represent resources, rather than verbs. This aligns with the RESTful principle of treating resources as nouns and actions as verbs. For example, instead of `/get-users`, use `/users` for retrieving a list of users.
 
