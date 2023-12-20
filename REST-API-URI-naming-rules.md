@@ -23,3 +23,10 @@ REST API URI naming plays a crucial role in providing a clear and consistent rep
 10. `Document URI naming conventions`: Clearly document your API's URI naming conventions in the API documentation to ensure consistency and clarity for developers.
 
 By adhering to these REST API URI naming rules, you can create a consistent, readable, and easy-to-use API that aligns with RESTful principles and enhances developer experience.
+
+## Components of a URL:
+![urldiag](https://github.com/zamaniamin/Python/assets/4989089/d3a3305b-ef62-4e0b-b7e4-40289f23166a)
+
+## Restful Endpoint:
+![1 XZ_C8CgA3v9HCZFLsQiyMQ](https://github.com/zamaniamin/Python/assets/4989089/84100520-5223-4542-865d-1349b75892fa)
+
