@@ -25,6 +25,7 @@
   + [Python ‐ a tool, not a reptile](https://github.com/zamaniamin/Python/wiki/Python-%E2%80%90-a-tool,-not-a-reptile)
   + [Begin your Python journey](https://github.com/zamaniamin/Python/wiki/Begin-your-Python-journey)
   + [Your first program](https://github.com/zamaniamin/Python/wiki/Your-first-program)
+  + [Python literals](https://github.com/zamaniamin/Python/wiki/Python-literals)
 ## Clean Code
   + [Clean Code Book](https://github.com/zamaniamin/python/wiki/Clean-Code-Book)
   + [Clean Code Example in Python](https://github.com/zamaniamin/python/wiki/Clean-Code-Example-in-Python)
