@@ -4,9 +4,9 @@ REST API stands for Representational State Transfer Application Programming Inte
 * `Client-server architecture`: The client and server are independent and communicate over HTTP.
 * `Statelessness`: Each request from the client to the server must contain all the information necessary to process the request.
 * `Cacheability`: Responses from the server can be cached by the client to improve performance.
-* Uniform interface: All resources are identified by URLs and manipulated using the HTTP methods (GET, POST, PUT, DELETE).
-* Layered system: The API can be layered to separate concerns and improve scalability.
-* Code on demand (optional): The server can provide executable code to the client for dynamic content.
+* `Uniform interface`: All resources are identified by URLs and manipulated using the HTTP methods (GET, POST, PUT, DELETE).
+* `Layered system`: The API can be layered to separate concerns and improve scalability.
+* `Code on demand (optional)`: The server can provide executable code to the client for dynamic content.
 
 ## Benefits of REST APIs
 * `Easy to understand and use`: REST APIs are based on common HTTP principles, making them easy for developers to understand and use.
