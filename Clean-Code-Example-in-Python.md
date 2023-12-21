@@ -21,6 +21,7 @@ In the bad example, the variable names `a` and `b` are not very descriptive, and
 In the good example, the variable names `width` and `height` clearly describe what they represent, and the function name `calculate_area` tells us exactly what the function does.
 
 ## 2. Keep functions and classes small and focused on a single responsibility
+Write functions that do just one thing
 ```python
 # bad example
 def process_data(data):
@@ -616,7 +617,7 @@ try:
 except ValueError as e:
     print("Error:", str(e))
 ```
-## 28. Don't repeat yourself (DRY)
+## 28. Keep code DRY (DRY)
 ```python
 # Bad example - duplicate code
 def calculate_area_of_circle(radius):
