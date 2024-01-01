@@ -43,17 +43,17 @@ print(0x123)
 ## Floats
 
 As you can probably imagine, the value of zero point four could be written in Python as:
-```
+```python
 0.4
 ```
 But don't forget this simple rule - you can omit zero when it is the only digit in front of or after the decimal point.
 
 In essence, you can write the value `0.4` as:
-```
+```python
 .4
 ```
 For example: the value of `4.0` could be written as:
-```
+```python
 4.
 ```
 This will change neither its type nor its value.
@@ -65,11 +65,38 @@ To avoid writing out so many zeros, physics textbooks use an abbreviated form, w
 It reads: three times ten to the power of eight.
 
 In Python, the same effect is achieved in a slightly different way - take a look:
-```
+```python
 3E8
 ```
 The letter `E` (you can also use the lower-case letter `e` - it comes from the word _**exponent**_) is a concise record of the phrase times ten to the power of.
-```
+```python
 print(3E8)
 # 300000000.0
+
+print(0.0000000000000000000001)
+# 1e-22
+```
+Python always chooses the more economical form of the number's presentation, and you should take this into consideration when creating literals.
+
+## Strings
+Strings are used when you need to process text (like names of all kinds, addresses, novels, etc.), not numbers.
+
+You already know a bit about them, e.g., that strings need quotes the way floats need points.
+
+This is a very typical string: `"I am a string."`
+```python
+
+print("I'm Monty Python.")
+print('I like "Monty Python"')
+```
+As you can see, the backslash is a very powerful tool - it can escape not only quotes, but also apostrophes.
+```python
+print("I like \"Monty Python\"")
+print('I\'m Monty Python.')
+```
+A string can be empty - it may contain no characters at all.
+An empty string still remains a string:
+```python
+''
+""
 ```
