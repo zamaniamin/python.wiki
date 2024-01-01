@@ -17,3 +17,5 @@
     * and, finally, the lowest priority: the binary `+` and `-`.
 7. Subexpressions in parentheses are always calculated first, e.g., `15 - 1 * (5 * (1 + 2)) = 0`.
 8. The exponentiation operator uses right-sided binding, e.g., `2 ** 2 ** 3 = 256`.
+
+Remember: Data and operators when connected together form expressions. The simplest expression is a literal itself.
