@@ -10,7 +10,7 @@
 
 4. _**Floating-point**_ numbers (or simply _**float**_ ) are another one of the numerical types supported by Python. They are numbers that contain (or are able to contain) a fractional component, e.g., `1.27`. 
 
-## Integers
+# Integers
 
 Python does allow, though, is the use of _**underscores**_ in numeric literals.*
 
@@ -20,7 +20,7 @@ And how do we code negative numbers in Python? As usual `-` by adding a minus. Y
 
 Positive numbers do not need to be preceded by the plus sign, but it's permissible, if you wish to do it. The following lines describe the same number: `+11111111` and `11111111`.
 
-## Integers: octal and hexadecimal numbers
+# Integers: octal and hexadecimal numbers
 
 If an integer number is preceded by an `0O` or `0o` prefix (zero-o), it will be treated as an octal value. This means that the number must contain digits taken from the [0..7] range only.
 
@@ -40,7 +40,7 @@ print(0x123)
 # 291
 ```
 
-## Floats
+# Floats
 
 As you can probably imagine, the value of zero point four could be written in Python as:
 ```python
@@ -78,7 +78,7 @@ print(0.0000000000000000000001)
 ```
 Python always chooses the more economical form of the number's presentation, and you should take this into consideration when creating literals.
 
-## Strings
+# Strings
 Strings are used when you need to process text (like names of all kinds, addresses, novels, etc.), not numbers.
 
 You already know a bit about them, e.g., that strings need quotes the way floats need points.
@@ -99,4 +99,15 @@ An empty string still remains a string:
 ```python
 ''
 ""
+```
+
+# Boolean values
+ in Python, `True` and `False` are literals representing the Boolean values:
+
+```python 
+print(True > False)
+# True
+
+print(True < False)
+# False
 ```
