@@ -41,8 +41,9 @@ print(0x123)
 ```
 
 ## Floats
+
 As you can probably imagine, the value of zero point four could be written in Python as:
-``
+```
 0.4
 ```
 But don't forget this simple rule - you can omit zero when it is the only digit in front of or after the decimal point.
@@ -68,3 +69,7 @@ In Python, the same effect is achieved in a slightly different way - take a look
 3E8
 ```
 The letter `E` (you can also use the lower-case letter `e` - it comes from the word _**exponent**_) is a concise record of the phrase times ten to the power of.
+```
+print(3E8)
+# 300000000.0
+```
