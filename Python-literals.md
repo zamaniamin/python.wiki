@@ -39,3 +39,21 @@ The second convention allows us to use hexadecimal numbers. Such numbers should 
 print(0x123)
 # 291
 ```
+
+## Floats
+As you can probably imagine, the value of zero point four could be written in Python as:
+``
+0.4
+```
+But don't forget this simple rule - you can omit zero when it is the only digit in front of or after the decimal point.
+
+In essence, you can write the value `0.4` as:
+```
+.4
+```
+For example: the value of `4.0` could be written as:
+```
+4.
+```
+This will change neither its type nor its value.
+
