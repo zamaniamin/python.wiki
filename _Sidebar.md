@@ -19,7 +19,6 @@
   + [Inheritance](https://github.com/zamaniamin/python/wiki/Inheritance)
   + [Iterators](https://github.com/zamaniamin/python/wiki/Iterators)
   + [How can I check all the installed Python versions on Windows?](https://github.com/zamaniamin/Python/wiki/How-can-I-check-all-the-installed-Python-versions-on-Windows%3F)
-
 ## Python Essentials 1 (PCEP)
   + [Programming - absolute basics](https://github.com/zamaniamin/Python/wiki/Programming-%E2%80%90-absolute-basics)
   + [Python ‐ a tool, not a reptile](https://github.com/zamaniamin/Python/wiki/Python-%E2%80%90-a-tool,-not-a-reptile)
@@ -63,6 +62,9 @@
   + [Organize Logic](https://github.com/zamaniamin/python/wiki/Organize-Logic)
   + [Django's Business Logic Services and Managers](https://github.com/zamaniamin/Python/wiki/Django-Business-Logic-A-Comprehensive-Guide-to-Services-and-Managers)
   + [TestCase](https://github.com/zamaniamin/Python/wiki/TestCase-setUpTestData-vs-setUp)
+## Django Rest Framework
+  + [drf-spectacular](https://github.com/zamaniamin/python/wiki/drf-spectacular)
+  + [Serializers](https://github.com/zamaniamin/python/wiki/Serializers)
   + [DRF Tips and Tricks](https://github.com/zamaniamin/Python/wiki/DRF-Tips-and-Tricks)
 ## API
   + [Introduction](https://github.com/zamaniamin/python/wiki/API)
@@ -87,9 +89,6 @@
   + [set up test](https://github.com/zamaniamin/Python/wiki/Set-Up-Test)
 ## TDD
   + [What is Test-Driven Development?](https://github.com/zamaniamin/Python/wiki/What-is-Test%E2%80%90Driven-Development%3F)
-## Django Rest Framework
-  + [drf-spectacular](https://github.com/zamaniamin/python/wiki/drf-spectacular)
-  + [Serializers](https://github.com/zamaniamin/python/wiki/Serializers)
 ## Git
   + [Git Commit Message Structure](https://github.com/zamaniamin/Python/wiki/Git-Commit-Message-Structure)
   + [Best Practices For Git Commits](https://github.com/zamaniamin/Python/wiki/Best-Practices-For-Git-Commits)
@@ -134,5 +133,4 @@
   + [Django Rest Framework](https://github.com/zamaniamin/python/wiki/Django-Rest-Framework)
   + [Django Rest Framework serializers](https://github.com/zamaniamin/python/wiki/Django-Rest-Framework-serializers)
   + [Django Rest Framework views](https://github.com/zamaniamin/python/wiki/Django-Rest-Framework-views)
-## wifi config
-  + [Download Files From Your Computer](https://github.com/zamaniamin/Python/wiki/Download-Files-From-Your-Computer-By-Your-Phone)
+  + [Django Rest Framework viewsets](https://github.com/zamaniamin/python/wiki/Django-Rest-Framework-viewsets)
