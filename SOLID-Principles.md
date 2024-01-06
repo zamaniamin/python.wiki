@@ -39,6 +39,8 @@ class InvoiceSystem:
 
 ## 2. Open/Closed Principle (OCP)
 
+The Open/Closed Principle encourages the creation of code that is open for extension but closed for modification. This principle promotes the addition of new features through extensions rather than modifying existing code. This approach enhances code stability and reduces the risk of unintended side effects.
+
 ### Bad Example:
 ```python
 class GraphicEditor:
@@ -70,9 +72,9 @@ class Rectangle(Shape):
 
 ```
 
-The Open/Closed Principle encourages the creation of code that is open for extension but closed for modification. This principle promotes the addition of new features through extensions rather than modifying existing code. This approach enhances code stability and reduces the risk of unintended side effects.
-
 ## 3. Liskov Substitution Principle (LSP)
+
+The Liskov Substitution Principle states that objects of a superclass should be replaceable with objects of a subclass without affecting the correctness of the program. In practical terms, this principle ensures that derived classes adhere to the behavior expected by the base class.
 
 ### Bad Example:
 ```python
@@ -100,10 +102,9 @@ class Penguin(Bird):
 
 ```
 
-
-The Liskov Substitution Principle states that objects of a superclass should be replaceable with objects of a subclass without affecting the correctness of the program. In practical terms, this principle ensures that derived classes adhere to the behavior expected by the base class.
-
 ## 4. Interface Segregation Principle (ISP)
+
+The Interface Segregation Principle emphasizes that a class should not be forced to implement interfaces it does not use. By breaking down interfaces into smaller, focused units, this principle prevents classes from being burdened with unnecessary responsibilities, promoting a more modular and maintainable design.
 
 ### Bad Example:
 ```python
@@ -131,10 +132,9 @@ class Robot(Workable):
 
 ```
 
-
-The Interface Segregation Principle emphasizes that a class should not be forced to implement interfaces it does not use. By breaking down interfaces into smaller, focused units, this principle prevents classes from being burdened with unnecessary responsibilities, promoting a more modular and maintainable design.
-
 ## 5. Dependency Inversion Principle (DIP)
+
+The Dependency Inversion Principle suggests that high-level modules should not depend on low-level modules but instead on abstractions. This principle promotes the use of interfaces or abstract classes to decouple components, making the system more flexible and adaptable to change.
 
 ### Bad Example:
 ```python
@@ -172,9 +172,6 @@ class Car:
         self.engine.start()
 
 ```
-
-
-The Dependency Inversion Principle suggests that high-level modules should not depend on low-level modules but instead on abstractions. This principle promotes the use of interfaces or abstract classes to decouple components, making the system more flexible and adaptable to change.
 
 ## Conclusion
 
