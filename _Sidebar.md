@@ -69,6 +69,7 @@
   + [Django's Business Logic Services and Managers](https://github.com/zamaniamin/Python/wiki/Django-Business-Logic-A-Comprehensive-Guide-to-Services-and-Managers)
   + [TestCase](https://github.com/zamaniamin/Python/wiki/TestCase-setUpTestData-vs-setUp)
   + [ASGI and WSGI](https://github.com/zamaniamin/Python/wiki/ASGI-and-WSGI)
+  + [Celery Framework](https://github.com/zamaniamin/Python/wiki/Celery-Framework)
 ## Django Rest Framework
   + [DRF Tips and Tricks](https://github.com/zamaniamin/Python/wiki/DRF-Tips-and-Tricks)
   + [Serializers](https://github.com/zamaniamin/python/wiki/Serializers)
