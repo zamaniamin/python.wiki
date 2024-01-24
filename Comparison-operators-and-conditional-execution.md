@@ -3,11 +3,11 @@
 | Operator | Description | Example |
 |----------|----------|----------|
 | `==` | returns `True` if operands' values are equal, and `False` otherwise | ` x == z  # True ` |
-| `!=` | returns `True` if operands' values are not equal, and `False` otherwise | `x != y  # True` , `x != z  # False` |
-| `>` | `True` if the left operand's value is greater than the right operand's value, and `False` otherwise | `x > y  # False` , `y > z  # True` |
-| `<` | `True` if the left operand's value is less than the right operand's value, and `False` otherwise | `x < y  # True` , `y < z  # False` |
-| `>=` | `True` if the left operand's value is greater than or equal to the right operand's value, and `False` otherwise | `x >= y  # False` , `y >= z  # True` |
-| `<=` | `True` if the left operand's value is less than or equal to the right operand's value, and `False` otherwise | `x <= y  # True` , `y <= z  # False` |
+| `!=` | returns `True` if operands' values are not equal, and `False` otherwise | `x != y  # True` |
+| `>` | `True` if the left operand's value is greater than the right operand's value, and `False` otherwise | `x > y  # False` |
+| `<` | `True` if the left operand's value is less than the right operand's value, and `False` otherwise | `x < y  # True` |
+| `>=` | `True` if the left operand's value is greater than or equal to the right operand's value, and `False` otherwise | `x >= y  # False` |
+| `<=` | `True` if the left operand's value is less than or equal to the right operand's value, and `False` otherwise | `x <= y  # True` |
 
 2. When you want to execute some code only if a certain condition is met, you can use a _**conditional statement**_:
 
