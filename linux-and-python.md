@@ -11,7 +11,13 @@ or install a specific Python version, e.g., Python 3.11
 ```shell
 sudo apt-get install python3.11
 ```
-Verify the installation
+
+## Install the python3-venv package
+```shell
+sudo apt-get install python3-venv
+```
+
+## Verify the installations 
 ```shell
 python3.11 --version
 ```
