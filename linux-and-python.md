@@ -21,3 +21,17 @@ python3.11 --version
 sudo ln -s /usr/bin/<python3.11> /usr/local/bin/python
 ```
 > Note: Changing the default Python command can lead to compatibility issues with some scripts or programs that rely on specific Python versions. Use this with caution and ensure that your system and applications are compatible with the desired Python version.
+
+## Install pip
+```shell
+sudo apt-get install python3-pip
+```
+Verify the installation
+
+```shell
+pip3 --version
+```
+List installed packages on Debian
+```shell
+dpkg --list
+```
