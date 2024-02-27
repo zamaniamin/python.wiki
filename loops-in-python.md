@@ -1,5 +1,6 @@
 1. There are two types of loops in Python: `while` and `for`:
 * the `while` loop executes a statement or a set of statements as long as a specified boolean condition is true, e.g.:
+
 ```python
 # Example 1
 while True:
@@ -11,6 +12,7 @@ while counter > 2:
     print(counter)
     counter -= 1
 ```
+* If you notice some similarities to the `if` instruction, that's quite all right. Indeed, the syntactic difference is only one: you use the word `while` instead of the word `if`. The semantic difference is more important: when the condition is met, `if` performs its statements only once; `while` repeats the execution as long as the condition evaluates to `True`.
 
 * the `for` loop executes a set of statements many times; it's used to iterate over a sequence (e.g., a list, a dictionary, a tuple, or a set - you will learn about them soon) or other objects that are iterable (e.g., strings). You can use the `for` loop to iterate over a sequence of numbers using the built-in `range` function. Look at the examples below:
 ```python
@@ -24,6 +26,9 @@ for i in range(1, 10):
     if i % 2 == 0:
         print(i)
 ```
+
+* any variable after the `for` keyword is the `control variable` of the loop; it counts the loop's turns, and does it automatically;
+* the `in` keyword introduces a syntax element describing the range of possible values being assigned to the `control variable`;
 
 2. You can use the `break` and `continue` statements to change the flow of a loop:
 * You use `break` to exit a loop, e.g.:
@@ -77,6 +82,3 @@ for i in range(6, 1, -2):
     print(i, end=" ")  # Outputs: 6, 4, 2
 ```
 
-If you notice some similarities to the `if` instruction, that's quite all right. Indeed, the syntactic difference is only one: you use the word `while` instead of the word `if`.
-
-The semantic difference is more important: when the condition is met, `if` performs its statements only once; `while` repeats the execution as long as the condition evaluates to `True`.
