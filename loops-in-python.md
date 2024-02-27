@@ -67,7 +67,7 @@ else:
     print(i, "else")
 ```
 
-4. The `range()` function generates a sequence of numbers. It accepts integers and returns range objects. The syntax of `range()` looks as follows: `range(start, stop, step)`, where:
+4. The `range()` function generates a sequence of numbers. (we can even say that it will **_feed_** the loop with) It accepts integers and returns range objects. The syntax of `range()` looks as follows: `range(start, stop, step)`, where:
 
 * `start` is an optional parameter specifying the starting number of the sequence (0 by default)
 * `stop` is an optional parameter specifying the end of the sequence generated (it is not included),
