@@ -1,3 +1,33 @@
+
+# Semantic versioning
+Semantic versioning, also known as SemVer, is a popular version numbering scheme used in software development to communicate the nature of changes in a project's releases. It provides a standardized way to describe the compatibility between different versions. Here's a breakdown of the key concepts:
+
+**Version format:**
+
+* SemVer uses a three-part version number separated by dots, typically denoted as `X.Y.Z`.
+    * **Major (X):** This signifies backward-incompatible changes. Incrementing the major version indicates significant changes that might break existing code relying on the previous API.
+    * **Minor (Y):** This represents new features that generally maintain backward compatibility. You can introduce new functionalities without affecting existing functionality.
+    * **Patch (Z):** This denotes bug fixes and other minor, non-breaking changes. Patch versions address issues without introducing new features or breaking existing code.
+
+**Compatibility:**
+
+* **Major version bump:**  Incompatible changes. Code written for a previous major version might not work with the new release.
+* **Minor version bump:**  Backward compatible. New features are added, but existing functionality should still work as expected.
+* **Patch version bump:**  Backward compatible. Bug fixes and minor improvements without breaking changes.
+
+**Benefits:**
+
+* **Clear communication:** SemVer helps developers and users understand the nature of changes introduced in a new release.
+* **Dependency management:** Libraries and frameworks can specify compatible version ranges based on SemVer, simplifying dependency management.
+* **Stability and predictability:** Users can upgrade with confidence, knowing the impact of version changes on their applications.
+
+**Here are some additional points to consider:**
+
+* **Pre-release and build identifiers:** SemVer allows optional pre-release tags (e.g., `-beta.1`) and build metadata (e.g., `+build.1`) appended to the version number. These are used for denoting pre-release versions or specific builds.
+* **Semantic versioning specification:** The official specification for SemVer can be found at [https://semver.org/](https://semver.org/).
+
+By following semantic versioning principles, developers can create a clear and predictable versioning scheme, simplifying development workflows and improving communication within the developer community.
+
 # Most Common Methods
 
 There are several ways to implement versioning for a Django API. Here are a few of the most common methods:
@@ -21,16 +51,6 @@ Here are some additional tips for versioning a Django API:
 
 By following these tips, you can create a Django API that is easy to use and maintain.
 
-# Semantic versioning
-You can use URL versioning like this `v1.0.2`. This is called semantic versioning, and it is a common way to version software. When you use semantic versioning, each API version is assigned a unique version number. The version number is made up of three parts:
-
-* **Major version:** This number is incremented when there are major changes to the API. For example, if you add a new endpoint to the API, you would increment the major version number.
-* **Minor version:** This number is incremented when there are minor changes to the API. For example, if you change the way that an endpoint works, you would increment the minor version number.
-* **Patch version:** This number is incremented when there are bug fixes to the API. For example, if you fix a bug in the way that an endpoint works, you would increment the patch version number.
-
-By using semantic versioning, you can make it easier for clients to understand the changes that have been made to your API. This will help to ensure that clients are using the correct version of the API.
-
-It is important to note that you do not have to use semantic versioning for your Django API. You can use any method of versioning that you want. However, semantic versioning is a common and well-understood method of versioning, so it is a good option to consider.
 
 # Control versioning using Nginx Proxy, containers, and GitHub tags
 Sure, here are some ways to control version by Nginx proxy, container, and GitHub tag:
