@@ -1,6 +1,6 @@
 There are two main ways to access your Django site on localhost from your mobile device:
 
-**1. Local Network Access:**
+## 1. Local Network Access:
 
 This method works if your mobile device and your computer are connected to the same Wi-Fi network.
 
@@ -34,7 +34,7 @@ Here's what you need to do:
   *  **Open the site on your mobile:**
       * Open your phone's web browser and enter the IP address of your computer followed by the port number (e.g., `http://192.168.1.100:8070`).
 
-**2. Development Server with Internal Network Exposure (Not recommended for production):**
+## 2. Development Server with Internal Network Exposure (Not recommended for production):
 
 This method exposes your development server to the internet, allowing access from any device connected. This is not recommended for production due to security concerns. 
 
