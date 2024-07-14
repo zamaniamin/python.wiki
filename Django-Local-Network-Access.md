@@ -17,10 +17,10 @@ Here's what you need to do:
         ```python
         ALLOWED_HOSTS = ["192.168.1.100", "localhost"]  # Replace with your actual IP
         ```
-or 
-```python
+        or 
+        ```python
         ALLOWED_HOSTS = ["*"]  
-```
+        ```
 
   *  **Start the Django development server with `0.0.0.0`:**
       * In your terminal, run the command:
